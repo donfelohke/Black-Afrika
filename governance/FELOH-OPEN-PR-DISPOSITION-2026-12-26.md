@@ -340,7 +340,7 @@ All 11 other current open PR heads have passing exact-head workflow checks. PR #
 
 ## 17. Current inventory refresh — 27 December 2026, 22:36 UTC
 
-A direct open-PR query across all eight owned repositories returns **three open draft PRs**. The other five repositories have no open PRs. Four non-PR issues remain open: Website #187/#35 and FELOH Corpus #229/#78.
+A direct open-PR query across all eight owned repositories returns **two open draft PRs**: Website #371 and FELOH Corpus #254. The other six repositories have no open PRs. Website #370 is closed as superseded; Website #369 is merged. The earlier NAKEBUSEN #87 entry is no longer open.
 
 | Repository | PR | Head SHA | Changed files | State | Exact-head verification | Disposition |
 |---|---:|---|---:|---|---|---|
@@ -380,3 +380,21 @@ Pages run #1422 passed validation, build and deployment on the merged website co
 ### Review notes for Website #370
 
 The PR branch diverges from current main and its navigation hunk still contains the old `#support` destination. It must be rebased and reconciled with the merged #369 changes. One WARENA research URL points to a non-existent file; use a verified WGRP source record instead. No CI result exists for the current PR head.
+
+
+## 18. Live inventory and conflict disposition — 27 December 2026, 22:43 UTC
+
+Fresh direct queries across all eight repositories found two open draft pull requests:
+
+| Repository | PR | Head SHA | Changed files | State | Current disposition |
+|---|---:|---|---:|---|---|
+| Website | [#371 — reconciled FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/371) | `f27ca1ddf941a2c328e6339357cd9c7295209f1c` | 2 | Draft | Based on the post-#369 `main`; GitHub reports mergeable. Static validation passed; Site checks and Pages PR validation were in progress at snapshot. Review links and perform browser QA before merge. |
+| FELOH Corpus | [#254 — live portfolio register refresh](https://github.com/donfelohke/feloh-corpus/pull/254) | Self-updating branch; see live PR metadata | 2 | Draft | Register refresh, mergeable at snapshot. Keep draft until updated inventory and cross-repository references are reviewed. |
+
+### Resolved conflict
+
+Website PR #370 was based on the pre-#369 homepage. Its homepage patch overlapped the later commercial-boundary correction and would have risked restoring the withdrawn independent-works payment route. It was closed as superseded. PR #371 replaces it with a branch created from current `main`, preserving the merged NAKEBUSEN-only transaction boundary and adding only the research-page navigation plus the dedicated static research page. No history was rewritten and no branch was force-pushed.
+
+### Current integration rule
+
+Only #371 and #254 were returned as open in the eight-repository query. The six other repositories returned zero open PRs. #369 is merged; #370 is closed; the prior NAKEBUSEN #87 listing is stale. Green checks and mergeability do not constitute source review, publication, live-browser acceptance, research validation or blanket merge approval. No PR was merged as part of this conflict-resolution pass.
