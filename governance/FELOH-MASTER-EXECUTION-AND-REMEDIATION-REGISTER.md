@@ -721,3 +721,53 @@ The Pages workflow for website commit `86b03d331046924b39eeaa0ac57fc93e7d6da7c3`
 7. Keep research, proposal, prototype, tested implementation and deployment labels distinct.
 
 **Status:** focused cross-repository implementation is materially integrated; recursive audit and several acceptance gates remain open.
+
+
+## Execution correction — final 27 December link and PR reconciliation
+
+This addendum updates the post-merge inventory after the canonical-doctrine link correction and closure of the superseded execution-register branch.
+
+### Canonical doctrine links
+
+The specialist repositories and public profile now link to the merged Corpus `main` document rather than the temporary doctrine feature branch. The documentation-only corrections merged as:
+
+- WARENA #124
+- IKAI #90
+- NAKEBUSEN #86
+- Gallery #60
+- GENJE #87
+- Profile #68
+- Public website #368
+
+Each repository's relevant README, documentation index and communication-doctrine application were updated where applicable. Reported repository checks passed; IKAI build and validation passed, deployment skipped; website static validation and publication regression checks passed, deployment skipped because the PR changed documentation only.
+
+### Execution-register branch disposition
+
+- PR #242 merged the current-mainline post-integration correction.
+- PR #240 was closed as superseded by #242; its branch and history remain preserved.
+- No force-push, destructive history rewrite or branch deletion was performed.
+
+### Current open research work
+
+After closure of #240, the refreshed Corpus open-PR inventory contains **five research drafts**:
+
+- #222 — Johannesburg symposium and AU–REC governance context.
+- #224 — East Africa 2026 country evidence.
+- #225 — epistemic sovereignty and African knowledge systems.
+- #226 — African Union institutional capacity and productive transformation.
+- #232 — Africa and the future international order, stacked on #226.
+
+The branches #222, #224, #225 and #226 were based on earlier mainline snapshots and reported dirty merge states; #232 is dependent on #226. Their historical CI successes do not remove these integration dependencies. Keep them in draft until source/claim review and current-mainline reconciliation are completed serially. No bulk merge is authorised.
+
+### Remaining portfolio gates
+
+- Website issue #187 remains open: Pages deployment succeeded on website main commit `86b03d331046924b39eeaa0ac57fc93e7d6da7c3`, but public crawler output remains inconsistent and clean real-browser/accessibility acceptance is unverified.
+- Recursive path-level audit across all eight repositories remains incomplete.
+- Branch protections/security controls remain NOT VERIFIED.
+- WARENA reproducible host build, backup/restore and hardware/workload qualification remain unverified.
+- IKAI Compute Mirror remains research; no physical prototype or validated optical performance is claimed.
+- Gallery asset rights, consent and publication approval remain asset-specific; no asset was cleared by these documentation changes.
+- NAKEBUSEN payment instructions are documented; no payment API or automated verification is claimed.
+- Proposed institutional instruments remain proposed until formally adopted.
+
+**Status:** all eight repository documentation surfaces have received the current communication-doctrine reference correction. Five Corpus research drafts and the above evidence/acceptance gates remain open.
