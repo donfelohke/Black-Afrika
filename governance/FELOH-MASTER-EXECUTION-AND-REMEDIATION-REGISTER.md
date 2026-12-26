@@ -852,13 +852,11 @@ These updates preserve specialist repository authority. The shared doctrine is a
 
 ### Current pull-request state
 
-A direct query of all eight owned repositories on 27 December 2026 returned **zero open pull requests**. Superseded PRs were closed only after current-mainline replacements merged or their content was verified already integrated. No history was rewritten or branch deleted.
-
-Zero open PRs means the current review queue is clear; it does **not** mean the recursive audit, technical qualification or release acceptance is complete.
+A direct query of all eight owned repositories on 27 December 2026 returned **two open draft pull requests** at the latest inventory: Website #372 (Research Atlas architecture extension) and FELOH Corpus #254 (the prior register refresh, now superseded by this replacement refresh). Website #371 and #369 are merged; Website #370 is closed as superseded. The other six repositories returned no open PRs. This queue snapshot is separate from release, browser acceptance, technical qualification and research validation.
 
 ### Website publication and acceptance
 
-The public website's current `main` commit is `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459`. GitHub Pages push run [#52016093012](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52016093012) completed validation, build and deployment successfully on that commit. The current source contains the passive-first **Compute Mirror** research card, the intentional independent-works support section and no home-visit offer.
+The public website's current `main` commit is `9dd21713b75880e853f3b4d2bc2cc9d36440deba`. It includes merged PR #369 (NAKEBUSEN-only commercial transaction boundary) and merged PR #371 (initial FELOH Research Atlas). Website PR #372 is the current draft extending the Atlas with a discipline taxonomy, knowledge infrastructure and research-maturity lifecycle. Its Site checks (#609), static validation (#1728) and Pages PR validation (#1425) were in progress at the latest check. PR validation does not deploy the site; post-merge Pages deployment and live-browser acceptance remain pending.
 
 A fresh public-page text extraction still returned the older **Mirror M1** card. The cause is not established; this is a source-versus-public-extraction discrepancy, not proof of a failed deployment. Website issue #187 remains open for clean-browser comparison, customer-link checks, mobile/keyboard/accessibility testing and recorded human acceptance. No browser acceptance is claimed.
 
@@ -875,3 +873,58 @@ A fresh public-page text extraction still returned the older **Mirror M1** card.
 9. Preserve human decision authority, community consent, privacy, attribution, reciprocity and benefit-sharing.
 
 **Final status:** the approved documentation and research integration tranche is merged across the eight repositories and the open-PR queue is clear. The full portfolio audit and the gates above remain in progress.
+
+
+## Live eight-repository inventory and execution gates — 27 December 2026
+
+This section is the current execution snapshot and supersedes earlier current-state counts and membership lists. Earlier dated inventories remain historical evidence, not live instructions.
+
+### Eight-repository inventory
+
+All eight owned repositories use `main` as the default branch:
+
+| Repository | Current open PRs |
+|---|---|
+| [Website](https://github.com/donfelohke/donfelohke.github.io) | None |
+| [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) | [#255 — current register reconciliation](https://github.com/donfelohke/feloh-corpus/pull/255) |
+| [WARENA](https://github.com/donfelohke/WARENA) | None |
+| [GENJE](https://github.com/donfelohke/Genje) | None |
+| [IKAI](https://github.com/donfelohke/Ikai) | None |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | None |
+| [Gallery](https://github.com/donfelohke/Gallery) | None |
+| [Founder profile](https://github.com/donfelohke/donfelohke) | None |
+
+**Current total: one open PR across eight repositories.** Website #372 merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`; Website #374 merged as `8bbf18eafe7565d6cd540416e2eeff6300857de1`. Website #373 is closed as superseded by #374. Corpus #254 is closed as superseded by #255. Website #371 is merged and #370 is closed as superseded.
+
+### Exact-head verification observed
+
+- Website #372: Site checks, static site validation and GitHub Pages PR validation passed before merge.
+- Website #374: based on current main after #372; Site checks, static validation and GitHub Pages PR validation all passed on exact head `7bc10a7c38755885f9f0e64f19c6b6eb0966ae43`. The change stages `research.html`, adds it to the sitemap and tests both.
+- Website post-merge Pages workflow: the available commit-run lookup returned no run for merge commit `8bbf18eafe7565d6cd540416e2eeff6300857de1`; post-merge deployment therefore remains **NOT VERIFIED** here. Direct public URL extraction was inaccessible in this session.
+- Corpus #255: Knowledge base documentation validation and Ecosystem link integrity baseline both passed on the observed head before this final inventory refresh. This register update changes the head; re-fetch both checks before integration.
+- No unresolved inline review threads were returned for #255, #372 or #374 at the latest inspection.
+
+### Current programme issues
+
+Four programme/acceptance issues remain open:
+
+- Website #187 — deployed-page and real-browser acceptance.
+- Website #35 — public website audit and implementation.
+- Corpus #229 — recursive file-level documentation, workflow and evidence audit.
+- Corpus #78 — coordinated ecosystem revamp programme.
+
+Do not close these issues based on repository inventory or documentation updates alone. Preserve each issue's acceptance criteria and evidence.
+
+### Remaining gates and explicit non-claims
+
+1. Verify the post-merge Pages workflow for #374, the deployed artifact contents and the public `/research.html` route, including sitemap publication.
+2. Complete Corpus #255 exact-head documentation and link-integrity checks after this update; review the refreshed records and integrate only after both pass.
+3. Complete Website #187 desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff acceptance against an identified deployed commit. No connected real-browser acceptance is claimed.
+4. Continue Corpus #229's path-level audit across all eight repositories. Tree enumeration and index checks do not equal recursive content review.
+5. Verify effective branch rules/security controls through an authorised route; do not infer settings from a protected-branch flag.
+6. Retain WARENA reproducibility/restore qualification, IKAI prototype/optical validation, Gallery asset-specific rights and consent, and research source-level verification as outstanding until evidence exists.
+7. Keep the proposed FELOH institutional charter and Communication & Design Doctrine's formal ratification status distinct from owner approval and working-standard publication.
+
+**Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS.**
+
+**Status:** Research Atlas architecture and Pages publication-source fix are merged. Post-merge deployment and browser acceptance remain unverified. Corpus register refresh is under validation. No full portfolio audit, browser acceptance, security assurance, technical qualification, research validation or institutional ratification is claimed.

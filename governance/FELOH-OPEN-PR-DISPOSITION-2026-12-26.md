@@ -336,3 +336,48 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 6. Website issue #187 remains open until deployed-commit and real-browser/accessibility acceptance is recorded.
 
 All 11 other current open PR heads have passing exact-head workflow checks. PR #234's latest-head validation is queued; its prior head passed both jobs (runs 1059 and 579). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
+
+
+## 20. Live inventory and PR disposition — 27 December 2026
+
+This section supersedes earlier current-queue tables. Historical snapshots remain preserved as dated provenance.
+
+### Current open pull requests
+
+Fresh per-repository queries across all eight owned repositories return one open draft PR:
+
+| Repository | PR | State | Exact-head status | Disposition |
+|---|---|---|---|---|
+| FELOH Corpus | [#255 — reconcile current eight-repository PR inventory](https://github.com/donfelohke/feloh-corpus/pull/255) | Draft, mergeable | Documentation validation and ecosystem link-integrity passed on the prior head; the latest inventory correction requires fresh exact-head checks. | Keep open pending fresh checks and review. |
+
+The other seven repositories returned zero open PRs. Website #372 merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`; Website #374 merged as `8bbf18eafe7565d6cd540416e2eeff6300857de1`. Website #373 is closed as superseded by #374. Corpus #254 is closed as superseded by #255. Website #371 is merged; Website #370 is closed as superseded.
+
+### Conflict and review disposition
+
+- Website #372: the six-discipline Research Atlas extension is merged. Site checks, static validation and GitHub Pages PR validation passed before merge.
+- Website #373/#374: #373 was based on pre-#372 main and diverged (three commits ahead, one behind). It was closed as superseded with its changes preserved in #374, a replacement branch based on current main. #374 stages `research.html`, adds it to the sitemap and adds regression assertions. All three exact-head PR workflows passed before merge.
+- Website #374 merge: merged as `8bbf18eafe7565d6cd540416e2eeff6300857de1`. The available commit-run lookup returned no post-merge push run and direct public URL extraction was inaccessible; Pages deployment and live publication are therefore not verified.
+- Corpus #254/#255: #254 was closed after its inventory became stale; #255 is the current replacement based on Corpus main. No unresolved inline review threads were returned for #255.
+- Do not describe a closed superseded PR as merged. Preserve its discussion and commit history.
+
+### Open programme and acceptance issues
+
+- Website #187 — deployed artifact, real-browser and accessibility acceptance.
+- Website #35 — website audit and implementation.
+- Corpus #229 — recursive file-level documentation, workflow and evidence audit.
+- Corpus #78 — coordinated ecosystem revamp programme.
+
+All four remain open until their own acceptance criteria are met.
+
+### Remaining controls
+
+1. Verify post-merge Pages deployment, artifact contents, `/research.html` and sitemap publication; retain #187 until browser acceptance is recorded.
+2. Re-run Corpus #255 exact-head documentation and link-integrity checks after this inventory correction; integrate only if both pass.
+3. Keep #187 open for actual desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff testing. Workflow success and static text extraction are not browser acceptance.
+4. Continue the recursive eight-repository audit under #229 with exact file paths, findings, evidence, severity, remediation and acceptance criteria.
+5. Verify branch rules/security, licences/dependencies, reproducibility/restore, research provenance and Gallery rights/consent only against direct evidence.
+6. Keep proposed institutional governance distinct from ratified governance.
+
+**Commercial boundary:** **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
+
+**No blanket merge approval, browser acceptance, full audit completion, security assurance, research validation or institutional ratification is implied by this inventory.**
