@@ -881,14 +881,13 @@ This is the current dated execution snapshot. Earlier inventories remain histori
 
 ### Current eight-repository PR inventory
 
-A fresh per-repository query returns two open drafts:
+A fresh per-repository query returns one open draft PR:
 
 | Repository | PR | Current head | Disposition |
 |---|---|---|---|
-| Website | [#376 — canonical NAKEBUSEN payment-policy link](https://github.com/donfelohke/donfelohke.github.io/pull/376) | `02724470ab694dde65cbdef58947cae4eb555dac` | One-file documentation correction; exact-head validation pending. |
 | FELOH Corpus | [#257 — this register reconciliation](https://github.com/donfelohke/feloh-corpus/pull/257) | Self-updating branch | Current register and disposition refresh; exact-head checks required. |
 
-The other six owned repositories have no open PRs at this snapshot. Website #375 is closed as superseded by #376. Corpus #256 is closed as superseded by this current-main replacement #257. Website #372 and #374, Corpus #255, WARENA #125 and GENJE #88 are merged.
+The other seven owned repositories have no open PRs at this snapshot. Website #376 merged as `4469185dd11ce5729b01b9c74822756a6ac9b1f9`. Website #375 is closed as superseded by #376. Corpus #256 is closed as superseded by #257. Website #372 and #374, Corpus #255, WARENA #125 and GENJE #88 are merged.
 
 ### Verified integrations
 
@@ -896,6 +895,7 @@ The other six owned repositories have no open PRs at this snapshot. Website #375
 |---|---:|---|
 | Website | #372 | `2dedf4f2e70522d2740ebe69075ad8ba5e39de10` — six-discipline Research Atlas architecture |
 | Website | #374 | `8bbf18eafe7565d6cd540416e2eeff6300857de1` — Pages staging, sitemap and regression test for `research.html` |
+| Website | #376 | `4469185dd11ce5729b01b9c74822756a6ac9b1f9` — canonical NAKEBUSEN service-payment policy link |
 | FELOH Corpus | #255 | `cb14f98a662563010a0160886046b224058f6889` — live portfolio register and PR disposition reconciliation |
 | WARENA | #125 | `4582466945eaffd5edb9c3d28ba5d09c2968327b` — removed duplicated documentation-index block |
 | GENJE | #88 | `6540e1a0f9d14d860f441fb706ee226cdf68647d` — clarified the second African history research heading |
@@ -908,6 +908,7 @@ Website #373 and #375 were closed unmerged as superseded; their histories and di
 - Post-merge main Site checks run 612 and static validation run 1732 passed on `8bbf18eafe7565d6cd540416e2eeff6300857de1`.
 - GitHub Pages run [#1429](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52020538674) completed validation, build, artifact staging/upload and deployment successfully.
 - The Pages workflow now explicitly stages `research.html`; the regression test verifies the staged file, programme headings and sitemap entry.
+- Website #376 exact-head Site checks, static validation and Pages PR validation passed before merge.
 - Actual visitor-facing browser acceptance remains outstanding. No clean desktop/mobile, keyboard/focus, EN/SW or screen-reader acceptance is claimed.
 
 ### Fresh recursive-tree and index audit
@@ -932,7 +933,7 @@ All four remain open until their own acceptance criteria are met.
 
 ### Remaining gates and explicit non-claims
 
-1. Complete exact-head validation and review for Website #376 and Corpus #257 before integration.
+1. Complete exact-head validation and review for Corpus #257 before integration.
 2. Verify actual public `/research.html` route and sitemap in a real browser; keep #187 open for desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff acceptance.
 3. Continue Corpus #229's path-level review across all 874 tracked files, prioritising docs, workflows, licences, dependencies, tests, source provenance and release evidence.
 4. Verify effective branch rules/security controls through an authorised route; do not infer settings from branch-protection metadata alone.
@@ -941,4 +942,4 @@ All four remain open until their own acceptance criteria are met.
 
 **Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS.**
 
-**Status:** Research Atlas architecture and publication source fix are merged; Pages deployment passed. Two focused documentation-index corrections and the Corpus register reconciliation are merged. Real-browser acceptance and the recursive audit remain in progress. No full security assurance, technical qualification, research validation or institutional ratification is claimed.
+**Status:** Research Atlas architecture and publication source fix are merged; Pages deployment passed. The canonical NAKEBUSEN payment-policy link and two focused documentation-index corrections are integrated. Real-browser acceptance and the recursive audit remain in progress. No full security assurance, technical qualification, research validation or institutional ratification is claimed.
