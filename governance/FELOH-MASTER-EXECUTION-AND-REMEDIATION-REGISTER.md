@@ -752,3 +752,22 @@ The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke
 - Founder profile #66 — distinct practices, evidence-linked highlights and no unsupported credentials or maturity claims.
 
 Each specialist application passed its repository's reported validation workflow. These merges establish documentation guidance, not policy ratification, asset clearance, public browser acceptance or new technical capability.
+
+
+### Canonical doctrine-link reconciliation — 27 December 2026
+
+After the shared doctrine and local applications merged, a follow-up consistency pass replaced temporary feature-branch links with the canonical Corpus `main` URL in the root README, documentation index and local application record for each affected repository:
+
+| Repository | PR | Result |
+|---|---:|---|
+| WARENA | #123 | Merged; documentation-baseline passed |
+| GENJE | #86 | Merged; documentation-baseline passed |
+| IKAI | #89 | Merged; build and validation passed; deployment skipped |
+| NAKEBUSEN | #85 | Merged; documentation-baseline passed |
+| Gallery | #59 | Merged; documentation-baseline passed |
+| Public website | #367 | Merged; source validation and publication regression passed; deploy/build skipped for documentation-only changes |
+| Founder profile | #67 | Merged; local documentation-link validation passed |
+
+This is a navigation-integrity correction only. The shared doctrine remains an owner-directed working standard pending formal institutional ratification. Specialist repositories remain authoritative for their facts and decisions. No content maturity, product capability, rights clearance or policy status changed.
+
+**Verification boundary:** checks were inspected on the exact PR heads before merge. This does not establish a new Pages deployment or live browser acceptance; website issue #187 remains open.
