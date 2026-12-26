@@ -234,3 +234,9 @@ The following current records extend the research map. Their status is stated in
 - [Country and Continental Implementation Tracker](docs/world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — country intake for all 55 AU Member States plus implementation tracking for Agenda 2063, NAFAD, water, AfCFTA, AI, peace/security and health.
 - **Evidence boundary:** institutional targets and announcements are not treated as delivered outcomes; IMF and World Bank estimates are not collapsed into one figure; dated health and conflict reporting retains its reporting-period limits.
 - Status: INITIAL YEAR-END SYNTHESIS; country audits and implementation tracking remain outstanding.
+
+## Africa and the international order research · 26 December 2026
+
+- `docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md` — UN partnership, African representation, Security Council reform, Resolution 2719, development finance and Global South cooperation.
+- Evidence: `docs/source-register.md` (SRC-UNAFR-20261226-001–008); `docs/claim-register.md` (CLM-UNAFR-20261226-001–009).
+- Existing topic authorities: T-03, T-13, T-14, T-16 and T-17. No new canonical topic or dossier IDs.
