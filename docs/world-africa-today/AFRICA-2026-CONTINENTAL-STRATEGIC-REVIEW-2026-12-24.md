@@ -261,3 +261,7 @@ Use the [Africa 2026 Country and Continental Implementation Tracker](AFRICA-2026
 - a reusable country evidence template and source rules.
 
 The tracker is a scaffold, not a completed country audit. Specialist country records remain authoritative.
+
+## East Africa country evidence — 24 December 2026
+
+The first country-level evidence batch is now documented separately in the [East Africa country evidence dossier](AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md). It adds Kenya and Uganda country records and a regional layer for selected UNECA, EAC, IGAD and OCHA reporting. The batch is an initial evidence intake, not a complete East Africa survey or a substitute for national statistical and sector-agency records.
