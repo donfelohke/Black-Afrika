@@ -852,13 +852,11 @@ These updates preserve specialist repository authority. The shared doctrine is a
 
 ### Current pull-request state
 
-A direct query of all eight owned repositories on 27 December 2026 returned **zero open pull requests**. Superseded PRs were closed only after current-mainline replacements merged or their content was verified already integrated. No history was rewritten or branch deleted.
-
-Zero open PRs means the current review queue is clear; it does **not** mean the recursive audit, technical qualification or release acceptance is complete.
+A direct query of all eight owned repositories on 27 December 2026 returned **two open draft pull requests** at the latest inventory: Website #372 (Research Atlas architecture extension) and FELOH Corpus #254 (the prior register refresh, now superseded by this replacement refresh). Website #371 and #369 are merged; Website #370 is closed as superseded. The other six repositories returned no open PRs. This queue snapshot is separate from release, browser acceptance, technical qualification and research validation.
 
 ### Website publication and acceptance
 
-The public website's current `main` commit is `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459`. GitHub Pages push run [#52016093012](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52016093012) completed validation, build and deployment successfully on that commit. The current source contains the passive-first **Compute Mirror** research card, the intentional independent-works support section and no home-visit offer.
+The public website's current `main` commit is `9dd21713b75880e853f3b4d2bc2cc9d36440deba`. It includes merged PR #369 (NAKEBUSEN-only commercial transaction boundary) and merged PR #371 (initial FELOH Research Atlas). Website PR #372 is the current draft extending the Atlas with a discipline taxonomy, knowledge infrastructure and research-maturity lifecycle. Its Site checks (#609), static validation (#1728) and Pages PR validation (#1425) were in progress at the latest check. PR validation does not deploy the site; post-merge Pages deployment and live-browser acceptance remain pending.
 
 A fresh public-page text extraction still returned the older **Mirror M1** card. The cause is not established; this is a source-versus-public-extraction discrepancy, not proof of a failed deployment. Website issue #187 remains open for clean-browser comparison, customer-link checks, mobile/keyboard/accessibility testing and recorded human acceptance. No browser acceptance is claimed.
 
@@ -875,3 +873,28 @@ A fresh public-page text extraction still returned the older **Mirror M1** card.
 9. Preserve human decision authority, community consent, privacy, attribution, reciprocity and benefit-sharing.
 
 **Final status:** the approved documentation and research integration tranche is merged across the eight repositories and the open-PR queue is clear. The full portfolio audit and the gates above remain in progress.
+
+
+## Live eight-repository inventory — 27 December 2026, 22:46 UTC
+
+All eight repositories use `main` as their default branch. Current heads:
+
+| Repository | Current main HEAD |
+|---|---|
+| [donfelohke](https://github.com/donfelohke/donfelohke) | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | `9dd21713b75880e853f3b4d2bc2cc9d36440deba` |
+| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` |
+| [WARENA](https://github.com/donfelohke/WARENA) | `3325e85d5a2b3ac02551e735237586a28a82e3be` |
+| [Ikai](https://github.com/donfelohke/Ikai) | `7230f72036a20ef9a0431a85d6b452cb743929b3` |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | `99695dc4746a35d575a212364ad69b77ae7ed56e` |
+| [Genje](https://github.com/donfelohke/Genje) | `f36b7ef5783f52226a6ef86f448147898b7c8611` |
+| [Gallery](https://github.com/donfelohke/Gallery) | `34dec4708950912b1c2f0ea8dbb713465684ea4b` |
+
+### Current open PRs
+
+| Repository | PR | State | Head / verification |
+|---|---:|---|---|
+| Website | [#372 — deepen FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/372) | Draft | `0b07081c8d1c1237dc523803f0a7a785d46a3c7e`; mergeable; three PR workflows were in progress at snapshot. |
+| FELOH Corpus | This register refresh | Draft | Replaces stale PR #254 inventory; self-updating branch. |
+
+The other six repositories returned no open PRs. Website #371 and #369 are merged; Website #370 is closed. The prior Corpus register PR #254 is superseded by this refresh. No blanket merge approval is implied.
