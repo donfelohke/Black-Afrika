@@ -360,3 +360,18 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 **Boundary:** This programme does not establish a new canonical topic or dossier ID, assert that proposed facilities exist, or claim that announced funding has been disbursed. Existing AU, REC, PAU, AfDB, Afreximbank, national research-council and specialist mandates remain distinct. Canonical records: SRC-AUIC-20261226-001–009 and CLM-AUIC-20261226-001–008.
 
 | 2026-12-26 | Added source-bounded African Union institutional-capacity dossier covering AU financing, STISA-2034/AESTIF, youth organisation support, PAU and intellectual cooperation, AfCFTA-linked industrialisation, knowledge governance and implementation controls. Registered existing-topic routes, sources and bounded claims. |
+
+## Epistemic sovereignty and colonial knowledge hierarchies · 25 December 2026
+
+The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) extends existing programme domains; it creates no new topic or dossier identifier.
+
+- **I. History & Human Civilisation / T-01, T-02:** colonial knowledge institutions, archives, scientific collections, African civilisations and historical representation.
+- **III. Philosophy & Intellectual History / T-07:** coloniality of knowledge, epistemic injustice, African philosophies and scientific authority.
+- **VIII. Colonialism, Imperialism & Liberation / T-03:** epistemic domination, research extraction, intellectual liberation and self-determination.
+- **IV / T-18 / T-19:** education, language policy, oral knowledge transmission and intellectual authority.
+- **T-04 / T-20 / T-21:** African science and technology, medicine, agriculture, pastoralism and ecological knowledge.
+- **T-15:** Kenya Constitution Article 11 and the Protection of Traditional Knowledge and Cultural Expressions Act, 2016; implementation remains unassessed.
+- **Sources and claims:** SRC-EPI-20261225-001–009 and CLM-EPI-20261225-001–010.
+- **Next gates:** full-text and methods review; country-specific colonial education and scientific-collection case studies; Kenyan statutory implementation research; community-led East African case studies; Africa-specific research funding and publication analysis.
+
+**Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The existence of this dossier does not establish completion of any case study or implementation programme.
