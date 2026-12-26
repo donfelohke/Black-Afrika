@@ -817,3 +817,61 @@ The eight-repository inventory and recursive trees have been observed, but the f
 
 This authorisation does not permit destructive history rewriting, unreviewed merges, changes to permissions/secrets/settings/branch protection, licence changes, publication of restricted assets or participant data, or deployment without the applicable release gate.
 
+
+
+## Final portfolio-state correction — 27 December 2026
+
+This correction supersedes the earlier dated open-PR snapshots in this register. It records the result of the approved current-mainline integration sequence without erasing the historical snapshots or superseded branches.
+
+### Research and governance integrations
+
+| Repository | PR | Integrated result |
+|---|---:|---|
+| FELOH Corpus | #238 | Owner-authorised execution plan and implementation controls |
+| FELOH Corpus | #239 | Current-mainline master execution-register reconciliation |
+| FELOH Corpus | #241 | Shared FELOH Communication & Design Doctrine |
+| FELOH Corpus | #246 | Architecture alignment, specialist authority and implementation controls |
+| FELOH Corpus | #247 | African Union institutional capacity: research financing, youth organisations, intellectual cooperation and productive transformation |
+| FELOH Corpus | #249 | Africa and the future international order: UN partnership, representation, Resolution 2719 and development finance |
+| FELOH Corpus | #252 | Johannesburg/AU–REC governance, initial East Africa country evidence and D-60 epistemic sovereignty |
+| FELOH Corpus | #228 / #231 | Documentation gap register and ChatGPT master website/reference link register |
+
+The earlier research PRs #222, #224, #225, #226 and #232 were closed as superseded after their records were integrated through #247, #249 and #252. Their branches and review history remain preserved. The current-mainline replacements passed the Corpus knowledge-base and eight-repository link-integrity workflows before merge.
+
+### Specialist and public-surface integrations
+
+- **WARENA:** #121 roadmap/PR reconciliation, #122 local communication doctrine, #123 initial canonical-link correction and #124 follow-up canonical-link correction.
+- **IKAI:** #87 Compute Mirror research integration, #88 local communication doctrine, #89 and #90 canonical-link corrections.
+- **NAKEBUSEN:** #83 canonical Payments & Support record and validation, #84 local communication doctrine, #85 and #86 canonical-link corrections.
+- **Gallery:** #57 asset-state model, #58 local communication doctrine, #59 and #60 canonical-link corrections. No asset rights or publication permission is inferred.
+- **GENJE:** #84 research-link correction, #85 local communication doctrine, #86 and #87 canonical-link corrections.
+- **Founder profile:** #65 research highlights, #66 local communication doctrine, #67/#68 canonical-link corrections and #69 Africa research highlights.
+- **Public website:** #366 Compute Mirror/source-link correction, #367/#368 canonical-link corrections.
+
+These updates preserve specialist repository authority. The shared doctrine is an owner-directed working standard, not a ratified constitution. The portfolio remains a federated polyrepo. **ONLY NAKEBUSEN TRANSACTS** within the defined enterprise relationship.
+
+### Current pull-request state
+
+A direct query of all eight owned repositories on 27 December 2026 returned **zero open pull requests**. Superseded PRs were closed only after current-mainline replacements merged or their content was verified already integrated. No history was rewritten or branch deleted.
+
+Zero open PRs means the current review queue is clear; it does **not** mean the recursive audit, technical qualification or release acceptance is complete.
+
+### Website publication and acceptance
+
+The public website's current `main` commit is `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459`. GitHub Pages push run [#52016093012](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52016093012) completed validation, build and deployment successfully on that commit. The current source contains the passive-first **Compute Mirror** research card, the intentional independent-works support section and no home-visit offer.
+
+A fresh public-page text extraction still returned the older **Mirror M1** card. The cause is not established; this is a source-versus-public-extraction discrepancy, not proof of a failed deployment. Website issue #187 remains open for clean-browser comparison, customer-link checks, mobile/keyboard/accessibility testing and recorded human acceptance. No browser acceptance is claimed.
+
+### Remaining gates — still open
+
+1. Complete the recursive path-level audit across all eight repositories, including source files, licences, dependencies, tests, workflows, release records, branches/tags, issues, PR history and provenance.
+2. Complete source-level and claim-level verification for the research programmes. The Johannesburg Declaration primary text remains outstanding; the East Africa country batch is initial and limited to Kenya/Uganda; country gaps remain NOT ASSESSED; D-60 archival, statutory and community-led work remains incomplete.
+3. Verify branch protections and security controls through an authorised route. The earlier branch-protection read returned 403; status remains **NOT VERIFIED**, not absent.
+4. Produce WARENA reproducible build, backup/restore and host/workload qualification evidence before claiming those capabilities.
+5. Keep IKAI Compute Mirror at research maturity until optical assembly, calibration, safety and performance are independently tested. No prototype is claimed.
+6. Keep Gallery asset rights, consent, attribution and channel-specific publication decisions asset-specific. No bulk asset clearance is implied.
+7. Keep NAKEBUSEN service and payment facts within its specialist record; no M-PESA API, STK push or automated payment verification is claimed.
+8. Keep proposed charters, funds, facilities and institutional designs labelled proposed until adopted by the relevant authority.
+9. Preserve human decision authority, community consent, privacy, attribution, reciprocity and benefit-sharing.
+
+**Final status:** the approved documentation and research integration tranche is merged across the eight repositories and the open-PR queue is clear. The full portfolio audit and the gates above remain in progress.
