@@ -144,3 +144,12 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 
 - [Africa and the Future International Order — UN Partnership, Representation and Sovereignty](docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — T-16-centred research on the African Common Position for Security Council reform, UN Charter amendment, Resolution 2719 implementation, development finance, African research partnerships and the Accra Reset. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS; proposals are not adopted policy and announcements are not implementation evidence.**
 - Canonical evidence: [source register](docs/source-register.md), SRC-UNAFR-20261226-001–008; [claim register](docs/claim-register.md), CLM-UNAFR-20261226-001–009.
+
+## Africa research evidence tranche · 27 December 2026
+
+- [Johannesburg Declaration and AU–REC Governance Research](docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded record of the 4th African Union Studies Annual Symposium, its institutional context, peace financing, African philanthropy and early-warning themes. **The announced Declaration's primary text has not yet been acquired; no clauses are attributed to it.**
+## Africa 2026 — East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — initial country-level records for Kenya and Uganda, with regional EAC, IGAD, UNECA and OCHA evidence kept within its own geography and reporting period. **INITIAL BATCH; NOT A COMPLETE EAST AFRICA SURVEY.**
+- Evidence: SRC-AFR-20261224-015–022; CLM-AFR-20261224-014–019.
+- [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — D-60 research on colonial knowledge hierarchies, African knowledge systems, scientific authority, Kenya's legal protections and community-led research. **INITIAL SOURCE-BOUNDED SYNTHESIS; research gaps remain open.**

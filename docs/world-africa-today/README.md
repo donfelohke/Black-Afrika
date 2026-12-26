@@ -76,3 +76,7 @@ This is an initial source-led baseline. It does not yet constitute a full 54-cou
 - [Country and Continental Implementation Tracker](AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55 AU Member State intake matrix, implementation register and repeatable country research template.
 - **Maturity:** INITIAL YEAR-END SOURCE-LED SYNTHESIS. Not a 54-country statistical dataset, final conflict chronology, national outbreak-status bulletin or institutional implementation audit.
 - **Method control:** forecasts are not actual outcomes; institutional self-reporting is attributed; announcements and targets are not disbursements; country conditions require country-level evidence; all time-sensitive health/security statements retain their reporting cut-off.
+
+## East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — Kenya and Uganda country records plus regional indicators. Country-level evidence remains bounded by source geography and reporting period; this is not a complete East Africa survey.

@@ -137,3 +137,9 @@ Duplicate this block for each country; do not use it as a scorecard without comp
 - AU Executive Council, EX.CL/Dec.1360(XLIX), 29 July 2026: https://africanlii.org/en/akn/aa-au/doc/decision/2026-07-29/1360/eng%402026-07-29 — first biennial Agenda 2063 STYIP report, 53% score, reporting participation and implementation directions.
 - AU PRC 53rd Ordinary Session opening, 4 December 2026: https://au.int/en/pressreleases/20261204/african-union-permanent-representatives-committee-opens-53rd-ordinary — 2026 year-end leadership assessment, 44 Member States, 53% Agenda 2063 figure and 81% programme-budget partner-financing statement.
 - AU Executive Council 49th Ordinary Session decisions: https://au.int/en/decisions/decisions-forty-ninth-ordinary-session-executive-council — official decision collection; check instrument numbers and annexes before citing.
+
+## East Africa evidence intake — 24 December 2026
+
+The first bounded country batch is recorded in the [East Africa country evidence dossier](AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md). It includes country records for **Kenya and Uganda**, with a regional evidence layer for selected UNECA inflation/food-price indicators, EAC trade and non-tariff-barrier reporting, IGAD treaty/security context, and IGAD/OCHA food-security and humanitarian snapshots.
+
+The country tracker is not a completed regional survey. Countries without country-specific records remain **NOT ASSESSED**. Do not treat EAC, IGAD, UNECA and OCHA datasets as interchangeable or add totals with different geographies, definitions or reporting periods.

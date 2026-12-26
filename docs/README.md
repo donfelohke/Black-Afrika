@@ -401,3 +401,17 @@ The files above port the unique substantive additions from the earlier Before Af
 - Canonical source records: [source-register.md](source-register.md), SRC-UNAFR-20261226-001–008.
 - Bounded claim records: [claim-register.md](claim-register.md), CLM-UNAFR-20261226-001–009.
 - Related dossier: [African Union Institutional Capacity](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md). The two dossiers address complementary levels: international governance and continental institutional capability.
+
+- [Johannesburg Declaration and AU–REC Governance Research](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded symposium record, APRM/APSA/AGA institutional baseline, peace-financing and philanthropy evaluation questions, early-warning/early-action analysis, and Kenya/East Africa relevance. **The announced Declaration's primary text remains outstanding; its contents and relationship to the proposed Johannesburg Consensus Communiqué are not inferred.**
+
+## Africa 2026 — East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — Kenya and Uganda country evidence; EAC trade/NTBs; IGAD treaty and security context; UNECA regional indicators; IGAD/OCHA food-security and humanitarian reporting.
+- Evidence: SRC-AFR-20261224-015–022; CLM-AFR-20261224-014–019.
+- Status: INITIAL COUNTRY BATCH. Other countries remain NOT ASSESSED where country-specific evidence is absent.
+
+## Epistemic sovereignty and African knowledge · 25 December 2026
+
+- [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — initial D-60 synthesis on colonial knowledge hierarchies, epistemicide, African knowledge systems, scientific authority, Kenya's statutory framework, community-led research and knowledge governance. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS; full-text, archival, community and implementation research remain outstanding.**
+- Source records: SRC-EPI-20261225-001–009 in [source register](source-register.md); bounded claims CLM-EPI-20261225-001–010 in [claim register](claim-register.md).
+- Existing topic authority retained: **D-60**, routed through T-01, T-02, T-03, T-04, T-07, T-15, T-18, T-19, T-20 and T-21. No new topic or dossier ID is created.

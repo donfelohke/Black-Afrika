@@ -370,3 +370,28 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 **Boundary:** The African Common Position is a documented negotiating position, not implemented Security Council reform. Resolution 2719 is an adopted case-by-case framework, not automatic funding. Official programme announcements are not proof of disbursement or outcomes. The proposed UN–Africa compact is analytical design, not an existing agreement or adopted policy. Canonical records: SRC-UNAFR-20261226-001–008 and CLM-UNAFR-20261226-001–009.
 
 | 2026-12-26 | Added a source-bounded T-16-centred dossier on African representation, UN Charter reform, Resolution 2719, development finance, research partnerships and the Accra Reset; routed it through existing T-03/T-13/T-14/T-16/T-17 authorities and registered sources and claims. |
+
+## AU governance, peace financing and early warning — Johannesburg symposium research · 24 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| Johannesburg Declaration and AU–REC Governance Research | [FELOH Corpus dossier](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md); AU instruments and APRM records remain primary institutional authorities | INITIAL SOURCE-BOUNDED SYNTHESIS | Acquire the announced Declaration; verify title, issuer, adoption, signatories and relationship to APRM's proposed Johannesburg Consensus Communiqué; extract clauses and map owners, budgets, deadlines and reporting |
+| AU early warning / preventive diplomacy baseline | AU PSC communiqué 1349 (21 May 2026); APRM/APSA/AGA and Continental Early Warning System | PRE-EXISTING INSTITUTIONAL BASELINE | Compare symposium outcomes with existing mandates; establish operational response pathways and documented early-action evidence |
+| Peace financing and African philanthropy | Symposium theme and APRM event report | RESEARCH QUESTIONS; NO NEW FUNDING COMMITMENT VERIFIED | Examine funding sources, public accountability, allocation rules, additionality, audit and community representation in the primary outcome text |
+
+**Boundary:** This registration does not establish that the Johannesburg Declaration has been acquired, adopted or implemented. The symposium's reported discussion topics are not treated as binding commitments. No new topic ID or specialist repository is created.
+
+## Epistemic sovereignty and colonial knowledge hierarchies · 25 December 2026
+
+The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) extends existing programme domains; it creates no new topic or dossier identifier.
+
+- **I. History & Human Civilisation / T-01, T-02:** colonial knowledge institutions, archives, scientific collections, African civilisations and historical representation.
+- **III. Philosophy & Intellectual History / T-07:** coloniality of knowledge, epistemic injustice, African philosophies and scientific authority.
+- **VIII. Colonialism, Imperialism & Liberation / T-03:** epistemic domination, research extraction, intellectual liberation and self-determination.
+- **IV / T-18 / T-19:** education, language policy, oral knowledge transmission and intellectual authority.
+- **T-04 / T-20 / T-21:** African science and technology, medicine, agriculture, pastoralism and ecological knowledge.
+- **T-15:** Kenya Constitution Article 11 and the Protection of Traditional Knowledge and Cultural Expressions Act, 2016; implementation remains unassessed.
+- **Sources and claims:** SRC-EPI-20261225-001–009 and CLM-EPI-20261225-001–010.
+- **Next gates:** full-text and methods review; country-specific colonial education and scientific-collection case studies; Kenyan statutory implementation research; community-led East African case studies; Africa-specific research funding and publication analysis.
+
+**Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The existence of this dossier does not establish completion of any case study or implementation programme.
