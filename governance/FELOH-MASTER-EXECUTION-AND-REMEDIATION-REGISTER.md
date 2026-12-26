@@ -877,7 +877,7 @@ A fresh public-page text extraction still returned the older **Mirror M1** card.
 **Final status:** the earlier documentation and research integration tranche is merged across the eight repositories. Two new focused, draft transaction-boundary PRs are open for owner review. The full portfolio audit and the gates above remain in progress.
 
 
-## Current portfolio refresh — 27 December 2026, 22:34 UTC
+## Current portfolio refresh — 27 December 2026, 22:36 UTC
 
 This is the latest direct GitHub API snapshot. It supersedes earlier live-inventory statements in this register while preserving them as dated history.
 
@@ -902,7 +902,7 @@ This register's own PR #254 is included in the total count but its head SHA nece
 
 | Repository | PR | Head SHA | Diff | State | Verification |
 |---|---:|---|---:|---|---|
-| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `fff7cc03946efd0a0fa12fa6b18e7e08c15c402a` | 22 files | Draft | Static publication tests PASS (run 602); static site validation PASS (run 1721); Pages validation PASS (run 1419). PR build/deploy skipped as expected. |
+| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `d26ce99180048f7450979b14e65397fe3c8b6b30` | 22 files | Draft | Static publication tests PASS (run 605); static site validation PASS (run 1724); Pages validation PASS (run 1421). PR build/deploy skipped as expected. |
 | NAKEBUSEN | [#87](https://github.com/donfelohke/NAKEBUSEN/pull/87) | `8ea5dac73189442035956876c4d1ca000964e112` | 3 files | Draft | Repository documentation baseline PASS (run 273). |
 
 The other five repositories currently return zero open PRs. Four open non-PR issues remain: Website #187 and #35; Corpus #229 and #78.
