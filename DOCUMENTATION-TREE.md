@@ -240,3 +240,16 @@ The following current records extend the research map. Their status is stated in
 - `docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md` — UN partnership, African representation, Security Council reform, Resolution 2719, development finance and Global South cooperation.
 - Evidence: `docs/source-register.md` (SRC-UNAFR-20261226-001–008); `docs/claim-register.md` (CLM-UNAFR-20261226-001–009).
 - Existing topic authorities: T-03, T-13, T-14, T-16 and T-17. No new canonical topic or dossier IDs.
+
+## 20. Johannesburg Declaration and AU–REC governance research · 24 December 2026
+
+- [Johannesburg Declaration and AU–REC Governance Research](docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded record of the 4th African Union Studies Annual Symposium; institutional baseline for APRM, APSA, AGA and the Continental Early Warning System; evaluation questions for peace financing, African philanthropy, early warning/early action and regional coordination.
+- Evidence records: `docs/source-register.md` SRC-AUSYM-20261224-001–003; `docs/claim-register.md` CLM-AUSYM-20261224-001–004.
+- **Evidence boundary:** APRM's post-event report says a Johannesburg Consensus Communiqué was proposed. The subsequently announced Johannesburg Declaration's full text, adoption status and identity with that proposed communiqué remain unverified. No declaration clauses are attributed in this dossier.
+- Status: INITIAL SOURCE-BOUNDED SYNTHESIS; primary-document acquisition and clause-level analysis remain outstanding.
+
+## 21. Africa 2026 — East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — Kenya and Uganda country records plus regional indicators and EAC/IGAD/OCHA evidence.
+- Evidence records: SRC-AFR-20261224-015–022; CLM-AFR-20261224-014–019.
+- Boundary: countries without country-specific evidence remain NOT ASSESSED; EAC, IGAD, UNECA and OCHA geography and periods are not interchangeable.
