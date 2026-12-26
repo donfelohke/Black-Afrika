@@ -943,3 +943,59 @@ All four remain open until their own acceptance criteria are met.
 **Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS.**
 
 **Status:** Research Atlas architecture and publication source fix are merged; Pages deployment passed. The canonical NAKEBUSEN payment-policy link and two focused documentation-index corrections are integrated. Real-browser acceptance and the recursive audit remain in progress. No full security assurance, technical qualification, research validation or institutional ratification is claimed.
+
+
+## Post-integration live snapshot — 27 December 2026, 22:56 UTC
+
+This snapshot supersedes the earlier dated PR inventories above. A fresh direct query returned **zero open pull requests across all eight owned repositories**. Four non-PR issues remain open: Website #187/#35 and FELOH Corpus #229/#78. Zero open PRs is a queue state, not proof of portfolio completion.
+
+### Current default-branch heads and recursive tree counts
+
+| Repository | main HEAD | Tracked files | Files under docs/ | GitHub protected flag |
+|---|---|---:|---:|---|
+| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` | 27 | 17 | false |
+| Website | `4469185dd11ce5729b01b9c74822756a6ac9b1f9` | 147 | 96 | true |
+| FELOH Corpus | `6932d37a4f800550f3b9e51c33979d214838cf55` | 311 | 240 | true |
+| WARENA | `4582466945eaffd5edb9c3d28ba5d09c2968327b` | 145 | 131 | false |
+| IKAI | `7230f72036a20ef9a0431a85d6b452cb743929b3` | 95 | 52 | false |
+| NAKEBUSEN | `99695dc4746a35d575a212364ad69b77ae7ed56e` | 60 | 50 | false |
+| GENJE | `6540e1a0f9d14d860f441fb706ee226cdf68647d` | 58 | 48 | false |
+| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` | 31 | 16 | false |
+| **Total** | | **874** | **650** | |
+
+All eight recursive trees returned `truncated=false`. The GitHub branch flag is the branches API `protected` field, not a complete policy evaluation. Active `protect-main` rulesets were returned only for Website and Corpus; each restricts deletion and non-fast-forward updates, with repository-role bypass always. No rulesets were returned for the other six repositories.
+
+### Verified integrations in this tranche
+
+- Website #369, #371, #372, #374 and #376 merged. The current Pages workflow stages both index.html and research.html, the regression test checks the research page and programme headings, and sitemap.xml includes the route.
+- NAKEBUSEN #87 merged. Its Buy Goods destination is for agreed NAKEBUSEN services only. **ONLY NAKEBUSEN TRANSACTS.**
+- WARENA #125 removed the repeated 15-section documentation-index block.
+- GENJE #88 clarified a duplicated H2 heading for distinct research groups.
+- FELOH Corpus #257 merged this eight-repository reconciliation and the current PR disposition register.
+- Superseded drafts were closed unmerged with their branches and review history preserved; no force-push or history rewrite was used.
+
+### Website publication and customer boundary
+
+Website Pages run #1429 passed validation, build, artifact staging/upload and deployment. The public homepage extraction confirms the non-financial independent-work collaboration route, the **ONLY NAKEBUSEN TRANSACTS** rule and the no-braiding policy. The deployed artifact includes research.html according to the successful staging/deploy workflow. The available web extraction could not independently fetch the standalone research.html route; real-browser acceptance remains outstanding.
+
+### Current open programme issues
+
+| Issue | Repository | Acceptance focus |
+|---:|---|---|
+| #187 | Website | Deployed research route, desktop/mobile, keyboard/focus, EN/SW and accessibility acceptance |
+| #35 | Website | Public website audit and implementation |
+| #229 | FELOH Corpus | Recursive file-level documentation, workflow and evidence audit |
+| #78 | FELOH Corpus | Coordinated ecosystem revamp programme |
+
+### Remaining work — not claimed complete
+
+1. Complete the path-level audit of all 874 tracked files, with evidence, severity, remediation and measurable acceptance criteria.
+2. Complete real-browser acceptance of the deployed homepage and /research.html route, including mobile, keyboard/focus, EN/SW and screen-reader checks.
+3. Verify secret scanning, Dependabot alerts, effective branch rules, release/tag history and licence obligations through direct evidence.
+4. Qualify WARENA's Guix-first reproducible environment, restore path and operational examples.
+5. Validate IKAI's optical/reflective-computing prototypes before any implementation or product claim.
+6. Complete Gallery's asset-specific rights, consent, attribution and publication approvals.
+7. Continue FELOH Corpus claim-level source verification, citation audit, uncertainty labels and community authority/consent review.
+8. Keep proposed institutional charters and doctrines distinct from formally adopted governance.
+
+**Final status:** the focused documentation, transaction-boundary, research-atlas publication and index corrections in this tranche are merged and verified to their stated scope. The portfolio-wide audit, browser acceptance, security assurance, technical qualification, research validation and institutional ratification remain in progress.

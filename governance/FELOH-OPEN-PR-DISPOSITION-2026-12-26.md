@@ -389,3 +389,30 @@ Targeted exact-heading scans found and corrected a repeated 15-section block in 
 **Commercial boundary:** **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
 
 **No blanket merge approval, browser acceptance, full audit completion, security assurance, research validation or institutional ratification is implied by this inventory.**
+
+
+## Post-integration live disposition — 27 December 2026, 22:56 UTC
+
+A direct open-PR query across all eight owned repositories returned **zero open PRs**. Four non-PR issues remain open: Website #187/#35 and FELOH Corpus #229/#78.
+
+### Merged integrations
+
+- Website #369/#371/#372/#374/#376 merged. Pages run #1429 passed validation, build, artifact staging/upload and deployment; research.html is now in the staged artifact and sitemap.
+- NAKEBUSEN #87 merged; payment policy is service-only and independent-work correspondence is non-financial.
+- WARENA #125 and GENJE #88 merged their focused documentation-index corrections.
+- FELOH Corpus #257 merged the live portfolio reconciliation and PR disposition registers.
+
+All superseded PRs were closed unmerged with their histories preserved. No force-push or history rewrite was used.
+
+### Current open issues
+
+- Website #187 — real-browser and accessibility acceptance of the deployed site and /research.html.
+- Website #35 — website audit and implementation.
+- Corpus #229 — recursive file-level documentation, workflow and evidence audit.
+- Corpus #78 — coordinated ecosystem revamp programme.
+
+All four remain open until their acceptance criteria are met. Zero open PRs does not mean these issues are complete.
+
+### Assurance boundary
+
+The 874-file / 650-docs recursive-tree baseline is complete for this snapshot, and local link-integrity workflows passed. External URL audit was skipped. This is not a complete source review, security audit, research validation, accessibility audit or operational qualification. Branch flags and ruleset metadata are partial evidence only.
