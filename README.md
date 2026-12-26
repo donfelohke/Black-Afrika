@@ -139,3 +139,5 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## African Union institutional capacity · 26 December 2026
 
 - [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**
+
+- [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](docs/EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — D-60 research on colonial knowledge hierarchies, African knowledge systems, scientific authority, Kenya's legal protections and community-led research. **INITIAL SOURCE-BOUNDED SYNTHESIS; research gaps remain open.**
