@@ -990,3 +990,17 @@ A fresh direct query covered all eight repositories listed in this register. All
 | FELOH Corpus | [#254 — live portfolio register refresh](https://github.com/donfelohke/feloh-corpus/pull/254) | `9d3feb8016aafb1d0d36a99633fb75717d5fea2c` before this register update | Draft | GitHub reports mergeable; this PR's head changes as the register is updated. |
 
 The other six repositories returned no open PRs in the same query. Website #370 is closed as superseded by #371. Website #369 is merged. No open PR was returned for NAKEBUSEN; the prior #87 row is historical and must not be treated as current. This register does not authorise merges. Workflow status, review, domain validation, deployment and human acceptance remain separate gates.
+
+
+## Live conflict-resolution and CI refresh — 27 December 2026
+
+This follow-up supersedes the 22:43 UTC PR-status snapshot above. It preserves the dated inventory history and records the current review queue after direct per-repository queries.
+
+- **Open PR count: two**, both drafts: Website [#371](https://github.com/donfelohke/donfelohke.github.io/pull/371) and FELOH Corpus [#254](https://github.com/donfelohke/feloh-corpus/pull/254). The other six owned repositories have no open PRs.
+- Website #370 is closed as superseded by #371. The active replacement #371 is based on current main, has no unresolved review threads, and GitHub reports mergeable_state=clean / mergeable=true.
+- Website #371 exact-head checks: static publication regression tests PASS; static-site validation PASS; Pages validation PASS. PR-event build and deploy jobs were skipped as expected; no deployment is claimed from those skipped jobs.
+- FELOH Corpus #254 remains open, draft and mergeable. Its knowledge-base check passed; its eight-repository link-integrity check was still in progress at the observed head. The register branch is self-updating, so the next commit changes its head and reruns checks.
+- No active PR has an unresolved merge conflict or unresolved inline review thread. No PR was merged in this follow-up. Both drafts remain subject to owner review; green CI and mergeability are not merge authorization.
+- The WARENA XR research link in the Website Atlas was checked against the WARENA main tree and the referenced file exists: docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md.
+
+**Integration boundary retained:** independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS**. Website publication, live-browser, mobile, keyboard and accessibility acceptance remain separate gates. Website issue #187 remains open for the public-page discrepancy and browser acceptance.
