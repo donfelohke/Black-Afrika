@@ -398,3 +398,15 @@ Website PR #370 was based on the pre-#369 homepage. Its homepage patch overlappe
 ### Current integration rule
 
 Only #371 and #254 were returned as open in the eight-repository query. The six other repositories returned zero open PRs. #369 is merged; #370 is closed; the prior NAKEBUSEN #87 listing is stale. Green checks and mergeability do not constitute source review, publication, live-browser acceptance, research validation or blanket merge approval. No PR was merged as part of this conflict-resolution pass.
+
+
+## 19. Live conflict-resolution and CI refresh — 27 December 2026
+
+A fresh direct query across all eight owned repositories returns two open draft PRs: Website #371 and FELOH Corpus #254. The other six repositories have no open PRs.
+
+- Website #370 is closed as superseded. Its replacement, [Website #371](https://github.com/donfelohke/donfelohke.github.io/pull/371), is based on current main, has no unresolved review threads, and is clean/mergeable. Its static publication regression, static-site validation and Pages validation checks passed at the observed head. Build/deploy jobs were skipped for the PR event; deployment is not claimed.
+- [FELOH Corpus #254](https://github.com/donfelohke/feloh-corpus/pull/254) remains open, draft and mergeable. Knowledge-base validation passed; eight-repository link-integrity validation was still running at the observed head. Its head changes when this register is updated, so checks must be re-read against the new exact head.
+- No active PR merge conflict or unresolved inline review thread remains. No PR was merged; draft and owner-review gates are preserved.
+- The WARENA XR research source referenced by the Atlas was verified to exist in WARENA main.
+
+The canonical transaction rule remains: independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS**. Website deployment and live-browser/accessibility acceptance remain outstanding.
