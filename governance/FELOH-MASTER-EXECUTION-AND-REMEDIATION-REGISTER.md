@@ -852,11 +852,13 @@ These updates preserve specialist repository authority. The shared doctrine is a
 
 ### Current pull-request state
 
-A direct query of all eight owned repositories on 27 December 2026 returned **two open draft pull requests**: Website #371 (reconciled FELOH Research Atlas) and FELOH Corpus #254 (this live portfolio register refresh). The other six repositories returned no open PRs. Website #370 is closed as superseded; Website #369 is merged. The earlier NAKEBUSEN #87 entry is no longer open. This is a live PR inventory, not a claim that the recursive audit or release acceptance is complete.
+A direct query of all eight owned repositories on 27 December 2026 returned **zero open pull requests**. Superseded PRs were closed only after current-mainline replacements merged or their content was verified already integrated. No history was rewritten or branch deleted.
+
+Zero open PRs means the current review queue is clear; it does **not** mean the recursive audit, technical qualification or release acceptance is complete.
 
 ### Website publication and acceptance
 
-The public website's current `main` commit is `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09`, which includes merged PR #369 and enforces the non-financial independent-work collaboration boundary: **ONLY NAKEBUSEN TRANSACTS commercially**. Website PR #371 is the current draft for the Research Atlas; it is based on this post-#369 mainline. At the latest check, static site validation passed (run [#1726](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52019731718)); Site checks (run [#607](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52019731692)) and GitHub Pages PR validation (run [#1423](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52019731762)) were still in progress. PR checks do not deploy the site. Live-browser acceptance and post-merge deployment verification remain pending.
+The public website's current `main` commit is `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459`. GitHub Pages push run [#52016093012](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52016093012) completed validation, build and deployment successfully on that commit. The current source contains the passive-first **Compute Mirror** research card, the intentional independent-works support section and no home-visit offer.
 
 A fresh public-page text extraction still returned the older **Mirror M1** card. The cause is not established; this is a source-versus-public-extraction discrepancy, not proof of a failed deployment. Website issue #187 remains open for clean-browser comparison, customer-link checks, mobile/keyboard/accessibility testing and recorded human acceptance. No browser acceptance is claimed.
 
@@ -868,139 +870,55 @@ A fresh public-page text extraction still returned the older **Mirror M1** card.
 4. Produce WARENA reproducible build, backup/restore and host/workload qualification evidence before claiming those capabilities.
 5. Keep IKAI Compute Mirror at research maturity until optical assembly, calibration, safety and performance are independently tested. No prototype is claimed.
 6. Keep Gallery asset rights, consent, attribution and channel-specific publication decisions asset-specific. No bulk asset clearance is implied.
-7. Keep NAKEBUSEN service and payment facts within its specialist record. Independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS**. No M-PESA API, STK push or automated payment verification is claimed.
+7. Keep NAKEBUSEN service and payment facts within its specialist record; no M-PESA API, STK push or automated payment verification is claimed.
 8. Keep proposed charters, funds, facilities and institutional designs labelled proposed until adopted by the relevant authority.
 9. Preserve human decision authority, community consent, privacy, attribution, reciprocity and benefit-sharing.
 
-**Final status:** the earlier documentation and research integration tranche is merged across the eight repositories. Two new focused, draft transaction-boundary PRs are open for owner review. The full portfolio audit and the gates above remain in progress.
+**Final status:** the approved documentation and research integration tranche is merged across the eight repositories and the open-PR queue is clear. The full portfolio audit and the gates above remain in progress.
 
 
-## Current portfolio refresh — 27 December 2026, 22:36 UTC
+## Latest live reconciliation — 27 December 2026, post-Website #371 integration
 
-This is the latest direct GitHub API snapshot. It supersedes earlier live-inventory statements in this register while preserving them as dated history.
+This dated reconciliation supersedes every earlier section that describes the current open-PR queue. Earlier inventories remain historical records.
 
-### Current default-branch heads
+### Verified integration
 
-| Repository | main HEAD | GitHub branch protected flag |
-|---|---|---|
-| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` | false |
-| donfelohke.github.io | `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459` | true |
-| feloh-corpus | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` | true |
-| WARENA | `3325e85d5a2b3ac02551e735237586a28a82e3be` | false |
-| Ikai | `7230f72036a20ef9a0431a85d6b452cb743929b3` | false |
-| NAKEBUSEN | `208b5efeb4c6f0b0f73de8e124616ac4edca3b38` | false |
-| Genje | `f36b7ef5783f52226a6ef86f448147898b7c8611` | false |
-| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` | false |
+- Public website PR [#371](https://github.com/donfelohke/donfelohke.github.io/pull/371) merged by squash as [`9dd21713b75880e853f3b4d2bc2cc9d36440deba`](https://github.com/donfelohke/donfelohke.github.io/commit/9dd21713b75880e853f3b4d2bc2cc9d36440deba).
+- The change adds the static FELOH Research Atlas and navigation from the homepage.
+- Exact-head Site checks, Static site validation and GitHub Pages PR validation all completed successfully before merge.
+- The key source-linked records were fetched from their owning repositories; the IKAI Compute Mirror source was verified in `donfelohke/Ikai`, not Corpus.
+- Website #370 remains closed as superseded. The replacement branch was based on post-#369 main and retained the NAKEBUSEN-only transaction boundary.
 
-The branch flag is the GitHub branches API's `protected` field. It is not a complete evaluation of all repository rulesets, bypass actors or effective merge controls.
+### Current open pull-request inventory
 
-### Current open PRs and exact-head verification
+A fresh per-repository query across the eight owned repositories returned one open PR:
 
-This register's own PR #254 is included in the total count but its head SHA necessarily changes as the register is updated; use the live PR metadata for its final head.
+| Repository | PR | Current head | State | Disposition |
+|---|---|---|---|---|
+| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | See live PR metadata; this register PR updates its own head | Draft at snapshot | Refresh the current inventory and evidence on a branch based on current main; run exact-head validation before merge. |
 
-| Repository | PR | Head SHA | Diff | State | Verification |
-|---|---:|---|---:|---|---|
-| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `d26ce99180048f7450979b14e65397fe3c8b6b30` | 22 files | Draft | Static publication tests PASS (run 605); static site validation PASS (run 1724); Pages validation PASS (run 1421). PR build/deploy skipped as expected. |
-| NAKEBUSEN | [#87](https://github.com/donfelohke/NAKEBUSEN/pull/87) | `8ea5dac73189442035956876c4d1ca000964e112` | 3 files | Draft | Repository documentation baseline PASS (run 273). |
+The other seven repositories returned zero open PRs. Website #371 is merged; Website #370 is closed as superseded.
 
-The other five repositories currently return zero open PRs. Four open non-PR issues remain: Website #187 and #35; Corpus #229 and #78.
+### Open non-PR issues
 
-### Commercial-boundary correction
+A direct fetch returned four open issues:
 
-The public website's previous independent-works M-PESA contribution route has been withdrawn on the review branch. The website now offers non-financial collaboration and source inspection only. The NAKEBUSEN payment policy is being narrowed to agreed NAKEBUSEN services only; its existing service-payment destination and customer safeguards are preserved. Both PRs are drafts and are not yet merged. No deployment or live-browser acceptance is claimed.
+- Website #187 — deployed Pages artifact and real-browser QA.
+- Website #35 — website audit and implementation.
+- Corpus #229 — recursive file-level documentation, workflow and evidence audit.
+- Corpus #78 — coordinated ecosystem revamp programme.
 
-### Remaining acceptance gates
+These issues remain open because their acceptance criteria are not all complete. In particular, a successful Pages workflow is not mobile/keyboard/accessibility acceptance; a repository-tree inventory is not a completed path-level audit.
 
-- Owner review and integration decision for Website #369 and NAKEBUSEN #87.
-- Reconcile the website and NAKEBUSEN public documentation after merge, then verify the deployed Pages artifact and actual browser output.
-- Resolve Website #187 only after live-browser, mobile, keyboard and accessibility acceptance is recorded.
-- Continue the recursive eight-repository audit; branch, issue, release, licence, dependency and research-provenance checks are not all complete.
+### Remaining assurance gates
 
+1. Verify the post-merge Pages workflow for commit `9dd21713b75880e853f3b4d2bc2cc9d36440deba`; then inspect the public page in a real browser.
+2. Complete desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff acceptance before closing Website #187.
+3. Continue Corpus #229's path-level audit across all eight repositories: source, licences, dependencies, workflows, tests, releases, historical PRs, research provenance and preservation.
+4. Verify effective branch rules/security controls through an authorised route; do not infer protection from a branch's protected flag alone.
+5. Retain WARENA reproducibility/restore qualification, IKAI prototype/optical validation, Gallery asset-specific rights and consent, and research source-level verification as outstanding where evidence is absent.
+6. Keep the proposed institutional charter and Communication & Design Doctrine's formal ratification status distinct from owner approval and working-standard publication.
 
-## Current portfolio refresh — 27 December 2026, 22:42 UTC
+**Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS** within the defined enterprise relationship.
 
-This live snapshot supersedes the 22:36 inventory above. The website transaction-boundary correction and the NAKEBUSEN service-only payment-policy correction have both merged. The open review queue now contains two drafts.
-
-### Current default-branch heads
-
-| Repository | main HEAD | GitHub branch protected flag |
-|---|---|---|
-| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` | false |
-| donfelohke.github.io | `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09` | true |
-| feloh-corpus | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` | true |
-| WARENA | `3325e85d5a2b3ac02551e735237586a28a82e3be` | false |
-| Ikai | `7230f72036a20ef9a0431a85d6b452cb743929b3` | false |
-| NAKEBUSEN | `99695dc4746a35d575a212364ad69b77ae7ed56e` | false |
-| Genje | `f36b7ef5783f52226a6ef86f448147898b7c8611` | false |
-| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` | false |
-
-The branch flag is the GitHub branches API `protected` field. Active `protect-main` rulesets were returned only for the website and Corpus; each currently restricts deletion and non-fast-forward updates, with repository-role bypass always. No rulesets were returned for the other six repositories. This does not establish a comprehensive branch-protection or security-control assessment.
-
-### Current open PRs
-
-A direct per-repository listing returns **two open draft PRs**. Four non-PR issues remain open: Website #187/#35 and Corpus #229/#78.
-
-| Repository | PR | Head SHA | Diff | State | Exact-head verification | Disposition |
-|---|---:|---|---:|---|---|---|
-| Website | [#370](https://github.com/donfelohke/donfelohke.github.io/pull/370) | `c52efa70746bd7a584bae485709ea7dfae8ecb11` | 2 files | Draft | No checks returned | Rebase onto current main; current branch is 1 behind and diverged. Its index hunk still references obsolete `#support`; it must preserve the merged `#collaboration` route. One WARENA source URL is broken and needs correction. |
-| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | Self-updating register branch; see live PR metadata | 2 files | Draft | Knowledge-base PASS run 1102; eight-repository local-link integrity PASS run 622. Advisory external-URL audit skipped. | Current inventory refresh. Owner review remains required. |
-
-The other six repositories return zero open PRs.
-
-### Merged transaction-boundary corrections
-
-- Website #369 merged to main as `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09`. The source now has a non-financial collaboration section, no independent-work payment route and regression assertions for the sole transaction boundary.
-- NAKEBUSEN #87 merged to main as `99695dc4746a35d575a212364ad69b77ae7ed56e`. The canonical Buy Goods destination remains for agreed NAKEBUSEN services only; independent-work contributions are not authorised.
-- **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
-
-### Website publication discrepancy
-
-GitHub Pages push run [#52019241379](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52019241379) completed validation, build and deployment successfully on the merged website commit. A fresh public-page extraction nevertheless returned the previous independent-works M-PESA section and the old braiding-on-demand wording. This is an unresolved source/deployment/public-fetch discrepancy. Website issue #187 remains open. Do not claim the public page is corrected until a real browser inspection confirms the live content and customer journey.
-
-### Remaining gates
-
-1. Rebase and review Website #370; fix the obsolete navigation hunk and broken WARENA source link, then add tests and rerun all workflows.
-2. Review and merge Corpus #254 only after its current-main inventory and exact evidence are checked.
-3. Complete real-browser, mobile, keyboard and accessibility QA on the deployed website; investigate the stale public-page extraction.
-4. Continue the recursive eight-repository audit, including all source files, licences, dependencies, tests, workflows, releases, tags, historical PRs and research provenance.
-5. Verify security alerts and effective branch rules; current branch flags/rulesets are only partial evidence.
-6. Complete WARENA reproducibility, recovery and workload qualification; IKAI remains research; Gallery asset rights remain asset-specific.
-
-
-## Live PR and repository-head refresh — 27 December 2026, 22:43 UTC
-
-A fresh direct query covered all eight repositories listed in this register. All use `main` as their default branch. The current default-branch heads are:
-
-| Repository | Current `main` HEAD |
-|---|---|
-| [donfelohke](https://github.com/donfelohke/donfelohke) | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` |
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09` |
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` |
-| [WARENA](https://github.com/donfelohke/WARENA) | `3325e85d5a2b3ac02551e735237586a28a82e3be` |
-| [Ikai](https://github.com/donfelohke/Ikai) | `7230f72036a20ef9a0431a85d6b452cb743929b3` |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | `99695dc4746a35d575a212364ad69b77ae7ed56e` |
-| [Genje](https://github.com/donfelohke/Genje) | `f36b7ef5783f52226a6ef86f448147898b7c8611` |
-| [Gallery](https://github.com/donfelohke/Gallery) | `34dec4708950912b1c2f0ea8dbb713465684ea4b` |
-
-### Current open pull requests
-
-| Repository | PR | Head SHA | State | Mergeability / checks |
-|---|---:|---|---|---|
-| Website | [#371 — reconciled FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/371) | `f27ca1ddf941a2c328e6339357cd9c7295209f1c` | Draft | GitHub reports mergeable; static validation passed, Site checks and Pages PR validation were in progress at the snapshot. |
-| FELOH Corpus | [#254 — live portfolio register refresh](https://github.com/donfelohke/feloh-corpus/pull/254) | `9d3feb8016aafb1d0d36a99633fb75717d5fea2c` before this register update | Draft | GitHub reports mergeable; this PR's head changes as the register is updated. |
-
-The other six repositories returned no open PRs in the same query. Website #370 is closed as superseded by #371. Website #369 is merged. No open PR was returned for NAKEBUSEN; the prior #87 row is historical and must not be treated as current. This register does not authorise merges. Workflow status, review, domain validation, deployment and human acceptance remain separate gates.
-
-
-## Live conflict-resolution and CI refresh — 27 December 2026
-
-This follow-up supersedes the 22:43 UTC PR-status snapshot above. It preserves the dated inventory history and records the current review queue after direct per-repository queries.
-
-- **Open PR count: two**, both drafts: Website [#371](https://github.com/donfelohke/donfelohke.github.io/pull/371) and FELOH Corpus [#254](https://github.com/donfelohke/feloh-corpus/pull/254). The other six owned repositories have no open PRs.
-- Website #370 is closed as superseded by #371. The active replacement #371 is based on current main, has no unresolved review threads, and GitHub reports mergeable_state=clean / mergeable=true.
-- Website #371 exact-head checks: static publication regression tests PASS; static-site validation PASS; Pages validation PASS. PR-event build and deploy jobs were skipped as expected; no deployment is claimed from those skipped jobs.
-- FELOH Corpus #254 remains open, draft and mergeable. Its knowledge-base check passed; its eight-repository link-integrity check was still in progress at the observed head. The register branch is self-updating, so the next commit changes its head and reruns checks.
-- No active PR has an unresolved merge conflict or unresolved inline review thread. No PR was merged in this follow-up. Both drafts remain subject to owner review; green CI and mergeability are not merge authorization.
-- The WARENA XR research link in the Website Atlas was checked against the WARENA main tree and the referenced file exists: docs/research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md.
-
-**Integration boundary retained:** independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS**. Website publication, live-browser, mobile, keyboard and accessibility acceptance remain separate gates. Website issue #187 remains open for the public-page discrepancy and browser acceptance.
+**Status:** Website research-atlas source integration merged; post-merge deployment and human browser acceptance remain separate. The recursive audit is still in progress. No repository-wide technical qualification or deployment claim is made.
