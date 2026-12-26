@@ -350,3 +350,13 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 | Africa 2026 — Continental Strategic Review | [Dated year-end synthesis](world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) and [55-country / implementation tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md); WATA-001 governs the contemporary atlas; country and specialist dossiers remain authoritative | RESEARCH / INITIAL YEAR-END SYNTHESIS + TRACKER SCAFFOLD | Acquire full Agenda 2063 STYIP report and country annexes; reconcile AU programme-budget financing; populate IMF 45-country macro series with country metadata; add national statistical actuals; track NAFAD, water, AfCFTA and AI programme delivery; assess security/health/climate from primary country sources; build East Africa water/food/climate evidence atlas |
 
 **Boundary:** this synthesis does not create a new canonical topic ID or replace existing country, regional, security, economic-sovereignty or digital-sovereignty authorities. Regional forecasts, institutional targets and dated event reports must retain their source and scope.
+
+## 13. AU governance, peace financing and early warning · 24 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| Johannesburg Declaration and AU–REC Governance Research | [FELOH Corpus dossier](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md); AU instruments and APRM records remain primary institutional authorities | INITIAL SOURCE-BOUNDED SYNTHESIS | Acquire the announced Declaration; verify title, issuer, adoption, signatories and relationship to APRM's proposed Johannesburg Consensus Communiqué; extract clauses and map owners, budgets, deadlines and reporting |
+| AU early warning / preventive diplomacy baseline | AU PSC communiqué 1349 (21 May 2026); APRM/APSA/AGA and Continental Early Warning System | PRE-EXISTING INSTITUTIONAL BASELINE | Compare symposium outcomes with existing mandates; establish operational response pathways and documented early-action evidence |
+| Peace financing and African philanthropy | Symposium theme and APRM event report | RESEARCH QUESTIONS; NO NEW FUNDING COMMITMENT VERIFIED | Examine funding sources, public accountability, allocation rules, additionality, audit and community representation in the primary outcome text |
+
+**Boundary:** This registration does not establish that the Johannesburg Declaration has been acquired, adopted or implemented. The symposium's reported discussion topics are not treated as binding commitments. No new topic ID or specialist repository is created.
