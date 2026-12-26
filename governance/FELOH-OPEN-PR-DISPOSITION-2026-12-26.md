@@ -338,13 +338,13 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 All 11 other current open PR heads have passing exact-head workflow checks. PR #234's latest-head validation is queued; its prior head passed both jobs (runs 1059 and 579). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
 
 
-## 17. Current inventory refresh — 27 December 2026, 22:34 UTC
+## 17. Current inventory refresh — 27 December 2026, 22:36 UTC
 
 A direct open-PR query across all eight owned repositories returns **three open draft PRs**. The other five repositories have no open PRs. Four non-PR issues remain open: Website #187/#35 and FELOH Corpus #229/#78.
 
 | Repository | PR | Head SHA | Changed files | State | Exact-head verification | Disposition |
 |---|---:|---|---:|---|---|---|
-| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `fff7cc03946efd0a0fa12fa6b18e7e08c15c402a` | 22 | Draft | Site regression PASS run 602; static validation PASS run 1721; Pages validation PASS run 1419; build/deploy skipped for PR | Focused policy and documentation correction. Owner review; then merge/deploy and verify live page. |
+| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `d26ce99180048f7450979b14e65397fe3c8b6b30` | 22 | Draft | Site regression PASS run 605; static validation PASS run 1724; Pages validation PASS run 1421; build/deploy skipped for PR | Focused policy and documentation correction. Owner review; then merge/deploy and verify live page. |
 | NAKEBUSEN | [#87](https://github.com/donfelohke/NAKEBUSEN/pull/87) | `8ea5dac73189442035956876c4d1ca000964e112` | 3 | Draft | Documentation baseline PASS run 273 | Restricts canonical payment policy to NAKEBUSEN services only. Owner review; cross-repository consistency check before merge. |
 | FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | Self-updating register branch; see live PR metadata | 2 | Draft | Corpus knowledge-base and eight-repository link checks pending | This register refresh. Included in the total; its head changes as this file is updated. |
 
