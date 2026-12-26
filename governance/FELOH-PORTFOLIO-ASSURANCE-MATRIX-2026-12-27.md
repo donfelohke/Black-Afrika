@@ -73,3 +73,23 @@ The inspected documents consistently distinguish research, proposal, prototype a
 6. Complete Website #187 browser acceptance; do not close it based on Actions success alone.
 
 **Status:** first tranche inspected and documented. This file does not claim full recursive audit completion, legal compliance, security assurance, research verification, product readiness or institutional ratification.
+
+
+## 6. GitHub ruleset and protection read — 27 December 2026
+
+The repository rulesets endpoint was readable for all eight repositories:
+
+| Repository | Active repository rulesets | Directly observed rule content |
+|---|---:|---|
+| Website | 1 | `protect-main`, active on `refs/heads/main`; blocks branch deletion and non-fast-forward updates; repository-role bypass actor has `always` bypass mode. |
+| FELOH Corpus | 1 | `protect-main`, active on `refs/heads/main`; blocks branch deletion and non-fast-forward updates; repository-role bypass actor has `always` bypass mode. |
+| WARENA | 0 | No repository rulesets returned. |
+| GENJE | 0 | No repository rulesets returned. |
+| IKAI | 0 | No repository rulesets returned. |
+| NAKEBUSEN | 0 | No repository rulesets returned. |
+| Gallery | 0 | No repository rulesets returned. |
+| Profile | 0 | No repository rulesets returned. |
+
+The separate branch-protection endpoint returned HTTP 403 `Resource not accessible by integration`; therefore effective classic branch-protection settings, required status checks, review requirements and restrictions cannot be confirmed through this connection. Do not equate zero repository rulesets with proof that no organization-level or classic protection exists. Do not claim that the two active rulesets require pull requests or passing checks: their returned rule list contains only deletion and non-fast-forward restrictions. The `always` bypass entry is a material exception and should be reviewed by the repository owner.
+
+**Recommended P1 action:** owner reviews and documents whether the intended protection baseline should require pull requests, approvals and successful CI checks; whether admin bypass is acceptable; and whether equivalent rules should apply to the six repositories with no repository-level ruleset. Any settings change must be made through an authorised GitHub administration route after explicit approval, not inferred or silently applied by this audit.
