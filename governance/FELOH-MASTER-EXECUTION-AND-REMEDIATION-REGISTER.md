@@ -912,7 +912,7 @@ These issues remain open because their acceptance criteria are not all complete.
 
 ### Remaining assurance gates
 
-1. Verify the post-merge Pages workflow for commit `9dd21713b75880e853f3b4d2bc2cc9d36440deba`; then inspect the public page in a real browser.
+1. Post-merge Pages run #1424 completed validation, build and deployment successfully. A fresh public-page extraction now confirms the collaboration route and no braiding offer; real-browser inspection remains outstanding.
 2. Complete desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff acceptance before closing Website #187.
 3. Continue Corpus #229's path-level audit across all eight repositories: source, licences, dependencies, workflows, tests, releases, historical PRs, research provenance and preservation.
 4. Verify effective branch rules/security controls through an authorised route; do not infer protection from a branch's protected flag alone.
@@ -921,4 +921,15 @@ These issues remain open because their acceptance criteria are not all complete.
 
 **Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS** within the defined enterprise relationship.
 
-**Status:** Website research-atlas source integration merged; post-merge deployment and human browser acceptance remain separate. The recursive audit is still in progress. No repository-wide technical qualification or deployment claim is made.
+**Status:** Website research-atlas source integration merged; Pages deployment succeeded and the public homepage extraction reflects the transaction boundary. Human browser acceptance remains separate. The recursive audit is still in progress. No repository-wide technical qualification or deployment claim is made.
+
+
+### Post-deployment verification update — 27 December 2026
+
+- Current website main: `9dd21713b75880e853f3b4d2bc2cc9d36440deba` (Website #371 merge).
+- Current NAKEBUSEN main: `99695dc4746a35d575a212364ad69b77ae7ed56e` (NAKEBUSEN #87 merge).
+- Current FELOH Corpus main: `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f`.
+- Website Pages push run #1424 completed validation, build and deployment successfully.
+- Public homepage extraction now shows “Independent work & collaboration”, states **ONLY NAKEBUSEN TRANSACTS commercially**, and says NAKEBUSEN does not offer braiding. The former independent-work M-PESA section is absent.
+- The public research.html route was not independently inspected through the available browser extraction. Its source, internal links and Pages build are verified; manual desktop/mobile/keyboard acceptance remains open.
+- Corpus PR #254 current exact head: `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1`; knowledge-base run 1106 and eight-repository link-integrity run 626 both passed. External URL audit was skipped.
