@@ -406,3 +406,21 @@ A fresh per-repository query returns **two open draft PRs**: Website #373 and FE
 Website #373 is necessary because the Pages build previously staged index.html but omitted research.html. Do not claim the Research Atlas is published until #373 merges, the main-branch Pages deployment passes and the public route is fetched successfully. The homepage itself is deployed and now reflects the NAKEBUSEN-only transaction boundary.
 
 Website #187 remains open for real-browser and accessibility acceptance. Corpus #229 remains open for the recursive file-level audit. Green workflows do not close either issue.
+
+
+## Latest publication inventory — 27 December 2026, 22:50 UTC
+
+Two open drafts remain across the eight owned repositories: Website #374 and this Corpus register replacement. The other six repositories have no open PRs. Four open non-PR issues remain: Website #187/#35 and Corpus #229/#78.
+
+| Repository | PR | Head SHA | Files | State | Exact-head checks | Disposition |
+|---|---:|---|---:|---|---|---|
+| Website | [#374](https://github.com/donfelohke/donfelohke.github.io/pull/374) | `7bc10a7c38755885f9f0e64f19c6b6eb0966ae43` | 3 | Draft | Site checks 611 PASS; static validation 1731 PASS; Pages PR validation 1428 PASS | Adds research.html to Pages artifact, sitemap and regression test. |
+| FELOH Corpus | Register replacement PR | Self-updating head; see live PR metadata | 2 | Draft | Pending exact-head runs on replacement PR | Current portfolio inventory and disposition. |
+
+### Supersession and current blockers
+
+- Website #372 merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`.
+- Website #373 closed unmerged; #374 is its current-main replacement.
+- Pages run #1427 passed on main but the workflow still omitted research.html from the artifact. #374 corrects the staging allowlist; post-merge verification is mandatory.
+- Website #369 and NAKEBUSEN #87 are merged; the public homepage now reflects the NAKEBUSEN-only transaction boundary.
+- Website #187 remains open for real-browser and accessibility acceptance; Corpus #229 remains open for the recursive audit.
