@@ -394,3 +394,9 @@ The files above port the unique substantive additions from the earlier Before Af
 ## African Union institutional capacity · 26 December 2026
 
 - [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**
+
+## Epistemic sovereignty and African knowledge · 25 December 2026
+
+- [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — initial D-60 synthesis on colonial knowledge hierarchies, epistemicide, African knowledge systems, scientific authority, Kenya's statutory framework, community-led research and knowledge governance. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS; full-text, archival, community and implementation research remain outstanding.**
+- Source records: SRC-EPI-20261225-001–009 in [source register](source-register.md); bounded claims CLM-EPI-20261225-001–010 in [claim register](claim-register.md).
+- Existing topic authority retained: **D-60**, routed through T-01, T-02, T-03, T-04, T-07, T-15, T-18, T-19, T-20 and T-21. No new topic or dossier ID is created.
