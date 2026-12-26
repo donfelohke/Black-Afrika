@@ -135,3 +135,7 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 - [Country and Continental Implementation Tracker](docs/world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55 AU Member State intake matrix and continental delivery tracker; all country rows begin NOT ASSESSED until country-specific evidence is collected.
 - **Evidence boundary:** IMF and World Bank growth estimates are retained separately; institutional announcements and targets are not treated as disbursements or outcomes; country conditions are not inferred from regional averages; outbreak status is tied to dated source cut-offs.
 - Status: YEAR-END SOURCE-LED SYNTHESIS / INITIAL REVIEW; not a complete country audit or official AU performance assessment.
+
+## African Union institutional capacity · 26 December 2026
+
+- [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**

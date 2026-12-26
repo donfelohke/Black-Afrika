@@ -249,3 +249,9 @@ The linked documents are proposed research/validation work. They do not claim th
 - Source intake: SRC-AFR-20261224-001–014 in [source-register.md](source-register.md).
 - Claim intake: CLM-AFR-20261224-001–013 in [claim-register.md](claim-register.md).
 - [Africa 2026 Country and Continental Implementation Tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55-member country intake and continental implementation register.
+
+## African Union institutional capacity · 26 December 2026
+
+- [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — AU financing autonomy, STISA-2034/AESTIF, African Youth Charter implementation, Pan-African University, intellectual cooperation, AfCFTA-linked industrialisation and knowledge governance.
+- Evidence intake: SRC-AUIC-20261226-001–009 in [source-register.md](source-register.md); CLM-AUIC-20261226-001–008 in [claim-register.md](claim-register.md).
+- **Status:** RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN. Proposed facilities are not represented as existing AU institutions; financial and implementation gaps remain explicit.
