@@ -356,14 +356,14 @@ One open PR remains across the eight owned repositories:
 
 | Repository | PR | State | Mergeability | Required action |
 |---|---:|---|---|---|
-| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | Draft | Re-fetch live metadata after this update | Replace its stale point-in-time snapshot with this reconciled record; run exact-head checks; review and integrate. |
+| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | Draft | Exact head `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1`; knowledge-base PASS run 1106 and local-link integrity PASS run 626; owner review remains. | Replace its stale point-in-time snapshot with this reconciled record; run exact-head checks; review and integrate. |
 
 All seven other owned repositories currently return zero open PRs. Website #371 is merged; #370 is closed as superseded.
 
 ### Conflict classification
 
 - **Website #370 / #371:** semantic and base-history conflict resolved by closing #370 as superseded and preparing #371 from current main. #371 has merged.
-- **Corpus #254:** no active Git merge conflict is reported. The problem is stale inventory content in the branch, not an unresolved text conflict. Refresh the two governance files from current main, append this dated reconciliation, and re-run checks. Do not force-push or discard historical snapshots.
+- **Corpus #254:** no active Git merge conflict is reported. The current register refresh is recorded in this branch and exact-head documentation/link checks passed. No active Git conflict is reported. Owner review remains; do not force-push or discard historical snapshots.
 - **Review threads:** no unresolved inline review threads were returned for #254 or #371 in the inspected state.
 
 ### Open issues and acceptance boundaries
@@ -381,3 +381,12 @@ The four fetched open issues are Website #187/#35 and Corpus #229/#78. Keep them
 - The proposed institutional charter is not ratified by this update.
 
 **Commercial boundary:** **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
+
+
+### Post-deployment verification update — 27 December 2026
+
+- Website #371 merged as `9dd21713b75880e853f3b4d2bc2cc9d36440deba`; Pages run #1424 passed validation, build and deploy.
+- NAKEBUSEN #87 merged as `99695dc4746a35d575a212364ad69b77ae7ed56e`.
+- Public homepage extraction confirms the non-financial collaboration route, the **ONLY NAKEBUSEN TRANSACTS** rule and no braiding offer; the independent-work payment route is absent.
+- Corpus #254 exact head `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1`: Knowledge base run 1106 PASS; ecosystem local-link integrity run 626 PASS; advisory external URL audit skipped.
+- Website #187 remains open for real-browser, mobile, keyboard/focus, EN/SW and accessibility acceptance, including the research.html route.
