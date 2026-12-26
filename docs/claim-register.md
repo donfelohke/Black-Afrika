@@ -730,3 +730,9 @@ These bounded claims support the institutional-capacity dossier. They distinguis
 - **Editorial status:** VERIFIED AS AN INSTITUTIONAL REPORT SUMMARY.
 - **Scope/limits:** The chapter landing page is not a complete project-level evaluation or a substitute for national and sector-specific data.
 - **Next check:** Review the full chapter, project tables and country-level outcome evidence.
+
+## CLM-AFR-20261224-014 — AfDB East Africa growth estimate
+- **Claim:** AfDB estimated East African growth at 6.6% in 2025 and forecast 5.9% for 2026 in its July 2026 regional outlook.
+- **Source:** SRC-AFR-20261224-015.
+- **Status:** SOURCE-VERIFIED / FORECAST.
+- **Limits:** Do not report the 2026 forecast as an actual outcome or compare it directly with Africa-wide or Sub-Saharan Africa forecasts without geography and vintage labels.
