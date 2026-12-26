@@ -336,3 +336,21 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 6. Website issue #187 remains open until deployed-commit and real-browser/accessibility acceptance is recorded.
 
 All 11 other current open PR heads have passing exact-head workflow checks. PR #234's latest-head validation is queued; its prior head passed both jobs (runs 1059 and 579). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
+
+
+## 17. Current inventory refresh — 27 December 2026, 22:34 UTC
+
+A direct open-PR query across all eight owned repositories returns **two open draft PRs**. The other six repositories have no open PRs. Four non-PR issues remain open: Website #187/#35 and FELOH Corpus #229/#78.
+
+| Repository | PR | Head SHA | Changed files | State | Exact-head verification | Disposition |
+|---|---:|---|---:|---|---|---|
+| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `fff7cc03946efd0a0fa12fa6b18e7e08c15c402a` | 22 | Draft | Site regression PASS run 602; static validation PASS run 1721; Pages validation PASS run 1419; build/deploy skipped for PR | Focused policy and documentation correction. Owner review; then merge/deploy and verify live page. |
+| NAKEBUSEN | [#87](https://github.com/donfelohke/NAKEBUSEN/pull/87) | `8ea5dac73189442035956876c4d1ca000964e112` | 3 | Draft | Documentation baseline PASS run 273 | Restricts canonical payment policy to NAKEBUSEN services only. Owner review; cross-repository consistency check before merge. |
+
+### Integration dependency
+
+NAKEBUSEN #87 and Website #369 express one shared boundary. Review the canonical NAKEBUSEN policy first, then the website copy and docs. Do not merge one while leaving the other public-facing source contradictory. After both integrate, verify the deployed website, source links and live customer payment journey. The independent-work collaboration route is non-financial. **ONLY NAKEBUSEN TRANSACTS.**
+
+### Current limitations
+
+Both PRs are drafts. Passing CI does not constitute owner review, deployment, live browser acceptance or a full security audit. Website #187 remains open for post-deployment browser QA. The recursive audit remains incomplete.
