@@ -255,3 +255,8 @@ The linked documents are proposed research/validation work. They do not claim th
 - [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — AU financing autonomy, STISA-2034/AESTIF, African Youth Charter implementation, Pan-African University, intellectual cooperation, AfCFTA-linked industrialisation and knowledge governance.
 - Evidence intake: SRC-AUIC-20261226-001–009 in [source-register.md](source-register.md); CLM-AUIC-20261226-001–008 in [claim-register.md](claim-register.md).
 - **Status:** RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN. Proposed facilities are not represented as existing AU institutions; financial and implementation gaps remain explicit.
+
+## Africa 2026 — East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — Kenya and Uganda country records, plus regional trade, food-security, inflation and humanitarian evidence.
+- Source register: SRC-AFR-20261224-015–022; claim register: CLM-AFR-20261224-014–019.
