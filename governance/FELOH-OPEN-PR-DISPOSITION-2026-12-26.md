@@ -336,3 +336,15 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 6. Website issue #187 remains open until deployed-commit and real-browser/accessibility acceptance is recorded.
 
 All 11 other current open PR heads have passing exact-head workflow checks. PR #234's latest-head validation is queued; its prior head passed both jobs (runs 1059 and 579). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
+
+
+## 20. Live inventory and conflict disposition — 27 December 2026, 22:46 UTC
+
+Fresh direct queries across all eight repositories return two open draft PRs at this snapshot: Website #372 and this Corpus register refresh. The other six repositories return no open PRs.
+
+| Repository | PR | State | Mergeability / checks |
+|---|---:|---|---|
+| Website | [#372 — deepen FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/372) | Draft | Mergeable; Site checks #609, static validation #1728 and Pages PR validation #1425 were in progress. |
+| FELOH Corpus | This register refresh | Draft | Current branch is based on main; documentation and link-integrity checks will run on its exact head. |
+
+Website #371 merged at `9dd21713b75880e853f3b4d2bc2cc9d36440deba`; #369 is merged; #370 is closed as superseded. The earlier Corpus PR #254 is superseded by this current-state refresh. No PR was merged as part of this update. A clean mergeability result and passing CI do not replace source review, browser acceptance, deployment verification or research validation.
