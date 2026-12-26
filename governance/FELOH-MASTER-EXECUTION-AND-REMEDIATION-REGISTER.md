@@ -917,3 +917,53 @@ The public website's previous independent-works M-PESA contribution route has be
 - Reconcile the website and NAKEBUSEN public documentation after merge, then verify the deployed Pages artifact and actual browser output.
 - Resolve Website #187 only after live-browser, mobile, keyboard and accessibility acceptance is recorded.
 - Continue the recursive eight-repository audit; branch, issue, release, licence, dependency and research-provenance checks are not all complete.
+
+
+## Current portfolio refresh — 27 December 2026, 22:42 UTC
+
+This live snapshot supersedes the 22:36 inventory above. The website transaction-boundary correction and the NAKEBUSEN service-only payment-policy correction have both merged. The open review queue now contains two drafts.
+
+### Current default-branch heads
+
+| Repository | main HEAD | GitHub branch protected flag |
+|---|---|---|
+| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` | false |
+| donfelohke.github.io | `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09` | true |
+| feloh-corpus | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` | true |
+| WARENA | `3325e85d5a2b3ac02551e735237586a28a82e3be` | false |
+| Ikai | `7230f72036a20ef9a0431a85d6b452cb743929b3` | false |
+| NAKEBUSEN | `99695dc4746a35d575a212364ad69b77ae7ed56e` | false |
+| Genje | `f36b7ef5783f52226a6ef86f448147898b7c8611` | false |
+| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` | false |
+
+The branch flag is the GitHub branches API `protected` field. Active `protect-main` rulesets were returned only for the website and Corpus; each currently restricts deletion and non-fast-forward updates, with repository-role bypass always. No rulesets were returned for the other six repositories. This does not establish a comprehensive branch-protection or security-control assessment.
+
+### Current open PRs
+
+A direct per-repository listing returns **two open draft PRs**. Four non-PR issues remain open: Website #187/#35 and Corpus #229/#78.
+
+| Repository | PR | Head SHA | Diff | State | Exact-head verification | Disposition |
+|---|---:|---|---:|---|---|---|
+| Website | [#370](https://github.com/donfelohke/donfelohke.github.io/pull/370) | `c52efa70746bd7a584bae485709ea7dfae8ecb11` | 2 files | Draft | No checks returned | Rebase onto current main; current branch is 1 behind and diverged. Its index hunk still references obsolete `#support`; it must preserve the merged `#collaboration` route. One WARENA source URL is broken and needs correction. |
+| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | Self-updating register branch; see live PR metadata | 2 files | Draft | Knowledge-base PASS run 1102; eight-repository local-link integrity PASS run 622. Advisory external-URL audit skipped. | Current inventory refresh. Owner review remains required. |
+
+The other six repositories return zero open PRs.
+
+### Merged transaction-boundary corrections
+
+- Website #369 merged to main as `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09`. The source now has a non-financial collaboration section, no independent-work payment route and regression assertions for the sole transaction boundary.
+- NAKEBUSEN #87 merged to main as `99695dc4746a35d575a212364ad69b77ae7ed56e`. The canonical Buy Goods destination remains for agreed NAKEBUSEN services only; independent-work contributions are not authorised.
+- **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
+
+### Website publication discrepancy
+
+GitHub Pages push run [#52019241379](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52019241379) completed validation, build and deployment successfully on the merged website commit. A fresh public-page extraction nevertheless returned the previous independent-works M-PESA section and the old braiding-on-demand wording. This is an unresolved source/deployment/public-fetch discrepancy. Website issue #187 remains open. Do not claim the public page is corrected until a real browser inspection confirms the live content and customer journey.
+
+### Remaining gates
+
+1. Rebase and review Website #370; fix the obsolete navigation hunk and broken WARENA source link, then add tests and rerun all workflows.
+2. Review and merge Corpus #254 only after its current-main inventory and exact evidence are checked.
+3. Complete real-browser, mobile, keyboard and accessibility QA on the deployed website; investigate the stale public-page extraction.
+4. Continue the recursive eight-repository audit, including all source files, licences, dependencies, tests, workflows, releases, tags, historical PRs and research provenance.
+5. Verify security alerts and effective branch rules; current branch flags/rulesets are only partial evidence.
+6. Complete WARENA reproducibility, recovery and workload qualification; IKAI remains research; Gallery asset rights remain asset-specific.
