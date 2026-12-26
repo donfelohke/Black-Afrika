@@ -93,3 +93,42 @@ The repository rulesets endpoint was readable for all eight repositories:
 The separate branch-protection endpoint returned HTTP 403 `Resource not accessible by integration`; therefore effective classic branch-protection settings, required status checks, review requirements and restrictions cannot be confirmed through this connection. Do not equate zero repository rulesets with proof that no organization-level or classic protection exists. Do not claim that the two active rulesets require pull requests or passing checks: their returned rule list contains only deletion and non-fast-forward restrictions. The `always` bypass entry is a material exception and should be reviewed by the repository owner.
 
 **Recommended P1 action:** owner reviews and documents whether the intended protection baseline should require pull requests, approvals and successful CI checks; whether admin bypass is acceptable; and whether equivalent rules should apply to the six repositories with no repository-level ruleset. Any settings change must be made through an authorised GitHub administration route after explicit approval, not inferred or silently applied by this audit.
+
+
+## 7. Post-merge account-wide checkpoint — 27 December 2026
+
+A fresh read of all eight owned repositories' main branches and open pull-request collections was completed after PR #259 merged.
+
+| Repository | Current main SHA | Open PRs returned | Main branch API protected | Embedded legacy protection / required checks |
+|---|---|---:|---|---|
+| Website | `4517ebf2ccc829afba31c749033f29886fe26af9` | 0 | true | enabled=false; required-check enforcement off; no contexts/checks returned |
+| FELOH Corpus | `358e9c4e73f6ab0acc224adab78ca292d95b0106` | 0 | true | enabled=false; required-check enforcement off; no contexts/checks returned |
+| NAKEBUSEN | `99695dc4746a35d575a212364ad69b77ae7ed56e` | 0 | false | enabled=false; required-check enforcement off; no contexts/checks returned |
+| WARENA | `4582466945eaffd5edb9c3d28ba5d09c2968327b` | 0 | false | enabled=false; required-check enforcement off; no contexts/checks returned |
+| IKAI | `7230f72036a20ef9a0431a85d6b452cb743929b3` | 0 | false | enabled=false; required-check enforcement off; no contexts/checks returned |
+| GENJE | `6540e1a0f9d14d860f441fb706ee226cdf68647d` | 0 | false | enabled=false; required-check enforcement off; no contexts/checks returned |
+| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` | 0 | false | enabled=false; required-check enforcement off; no contexts/checks returned |
+| Profile | `a7bb3ec2fb19e0163d67f231faba5dfde3680c8e` | 0 | false | enabled=false; required-check enforcement off; no contexts/checks returned |
+
+**Interpretation limit:** the branch-list response's top-level protected boolean and its embedded legacy protection object are not consistent for Website and Corpus. Those two repositories also have active repository rulesets documented in section 6. The embedded enabled=false and empty required-check fields must not be presented as a complete effective-protection verdict; rulesets and any organization-level controls must be evaluated separately. For the six repositories with protected=false and no repository-level rulesets returned, the available reads still do not prove the absence of organization-level policy. Effective review/check enforcement remains **UNKNOWN** until an authorised administration view confirms it.
+
+### Main-branch workflow snapshot
+
+| Repository | Latest observed workflow(s) for current main | Result |
+|---|---|---|
+| Website | Site checks #617; Static site validation #1737; GitHub Pages #1434 | All completed successfully |
+| FELOH Corpus | Knowledge base validation #1121; Ecosystem link integrity #641 | #1121 passed; #641 was still in progress at the final poll |
+| NAKEBUSEN | Validate repository baseline #275 | Passed |
+| WARENA | Validate repository baseline #472 | Passed |
+| IKAI | Validate and build IKAI portal #270 | Passed |
+| GENJE | Validate repository baseline #281 | Passed |
+| Gallery | Validate Gallery governance baseline #126 | Passed |
+| Profile | Documentation link validation #78 | Passed |
+
+These are workflow results, not full application, security, legal, research or operational certification. The Website Pages success confirms the deployment workflow, not human browser acceptance. Corpus link-integrity run #641 must be polled before it can be marked passed.
+
+### Current disposition
+
+- Eight owned repositories remain the account-owned scope; the two Guile repositories remain external engineering references.
+- Zero open pull requests were returned across the eight owned repositories at this checkpoint.
+- The next work is not another blanket merge: it is claim-level research provenance, specialist technical/operational acceptance, effective protection/security configuration review, and actual browser/device QA.
