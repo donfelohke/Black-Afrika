@@ -139,3 +139,8 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## African Union institutional capacity · 26 December 2026
 
 - [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](docs/research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**
+
+## Africa 2026 — East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — initial country-level records for Kenya and Uganda, with regional EAC, IGAD, UNECA and OCHA evidence kept within its own geography and reporting period. **INITIAL BATCH; NOT A COMPLETE EAST AFRICA SURVEY.**
+- Evidence: SRC-AFR-20261224-015–022; CLM-AFR-20261224-014–019.
