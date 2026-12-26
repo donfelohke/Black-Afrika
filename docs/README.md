@@ -390,3 +390,5 @@ The files above port the unique substantive additions from the earlier Before Af
 - [Portfolio Integrity Baseline](audits/FELOH-PORTFOLIO-INTEGRITY-BASELINE-2026-12-26.md) — dated, evidence-bounded metadata snapshot. Historical counts and PR states are not current inventory; recursive file-level review continues under issue #229.
 - [Master Execution and Remediation Register](../governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md) — cross-repository work sequencing, dependencies and acceptance gates.
 - [Open Pull Request Disposition](../governance/FELOH-OPEN-PR-DISPOSITION-2026-12-26.md) — dated PR integration record; recheck live GitHub state before acting.
+
+- [Johannesburg Declaration and AU–REC Governance Research](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded symposium record, APRM/APSA/AGA institutional baseline, peace-financing and philanthropy evaluation questions, early-warning/early-action analysis, and Kenya/East Africa relevance. **The announced Declaration's primary text remains outstanding; its contents and relationship to the proposed Johannesburg Consensus Communiqué are not inferred.**
