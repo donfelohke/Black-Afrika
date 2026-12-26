@@ -390,3 +390,19 @@ The four fetched open issues are Website #187/#35 and Corpus #229/#78. Keep them
 - Public homepage extraction confirms the non-financial collaboration route, the **ONLY NAKEBUSEN TRANSACTS** rule and no braiding offer; the independent-work payment route is absent.
 - Corpus #254 exact head `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1`: Knowledge base run 1106 PASS; ecosystem local-link integrity run 626 PASS; advisory external URL audit skipped.
 - Website #187 remains open for real-browser, mobile, keyboard/focus, EN/SW and accessibility acceptance, including the research.html route.
+
+
+## Current publication and review inventory — 27 December 2026, 22:48 UTC
+
+A fresh per-repository query returns **two open draft PRs**: Website #373 and FELOH Corpus #254. The other six repositories have no open PRs. Four non-PR issues remain: Website #187/#35 and Corpus #229/#78.
+
+| Repository | PR | Head SHA | Files | State | Exact-head checks | Required action |
+|---|---:|---|---:|---|---|---|
+| Website | [#373](https://github.com/donfelohke/donfelohke.github.io/pull/373) | `47c7a6ee5206064485a9b5484b93fcb696196dd7` | 3 | Draft | Site checks PASS run 610; Pages validation PASS run 1426; static validation run 1729 in progress | Fix Pages artifact omission; verify route after merge/deploy. |
+| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1` | 2 | Draft | Knowledge base PASS run 1106; link integrity PASS run 626 | Owner review of live portfolio inventory and evidence. |
+
+### Publication dependency
+
+Website #373 is necessary because the Pages build previously staged index.html but omitted research.html. Do not claim the Research Atlas is published until #373 merges, the main-branch Pages deployment passes and the public route is fetched successfully. The homepage itself is deployed and now reflects the NAKEBUSEN-only transaction boundary.
+
+Website #187 remains open for real-browser and accessibility acceptance. Corpus #229 remains open for the recursive file-level audit. Green workflows do not close either issue.
