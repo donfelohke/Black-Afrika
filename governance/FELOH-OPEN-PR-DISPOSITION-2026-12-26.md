@@ -344,19 +344,19 @@ This dated snapshot supersedes earlier current-queue tables. Historical inventor
 
 ### Current open PRs
 
-Fresh per-repository queries across all eight owned repositories return two open draft PRs at this snapshot:
+Fresh per-repository queries across all eight owned repositories return one open draft PR at this snapshot:
 
 | Repository | PR | State | Exact-head status | Disposition |
 |---|---|---|---|---|
-| Website | [#376 — refresh canonical NAKEBUSEN payment-policy link](https://github.com/donfelohke/donfelohke.github.io/pull/376) | Draft, mergeable | One-file documentation change; exact-head Site checks, static validation and Pages PR validation pending. | Review and integrate after checks pass. |
 | FELOH Corpus | [#257 — live portfolio reconciliation](https://github.com/donfelohke/feloh-corpus/pull/257) | Draft, mergeable | This PR refreshes the two governance registers; exact-head documentation and ecosystem-link checks must pass. | Review and integrate after checks pass. |
 
-The other six repositories returned zero open PRs. Corpus #255 is merged as `cb14f98a662563010a0160886046b224058f6889`; #256 is closed as superseded by #257. Website #372 and #374 are merged; #375 is closed as superseded by #376. WARENA #125 and GENJE #88 are merged.
+The other seven repositories returned zero open PRs. Website #376 is merged as `4469185dd11ce5729b01b9c74822756a6ac9b1f9`; #375 is closed as superseded by #376. Corpus #255 is merged; #256 is closed as superseded by #257. Website #372 and #374, WARENA #125 and GENJE #88 are merged.
 
 ### Integration and supersession
 
 - Website #372 merged the six-discipline Research Atlas extension.
 - Website #374 merged the Pages staging correction, sitemap entry and regression assertions. Post-merge Pages run #1429 passed validation, build, artifact staging/upload and deployment.
+- Website #376 merged the canonical NAKEBUSEN service-payment policy link after all three exact-head checks passed.
 - Website #373 and #375 were closed unmerged as superseded by current-main replacements; no unique change was discarded.
 - FELOH Corpus #255 merged the corrected register snapshot. #254 and #256 were closed unmerged as superseded; their histories remain preserved.
 - WARENA #125 removed the repeated documentation-index block after exact-head repository validation passed.
@@ -380,7 +380,7 @@ Targeted exact-heading scans found and corrected a repeated 15-section block in 
 
 ### Remaining controls
 
-1. Re-fetch exact-head checks and review Website #376 and Corpus #257 before merging.
+1. Re-fetch exact-head checks and review Corpus #257 before merging.
 2. Keep #187 open until the deployed `/research.html` route and sitemap are verified in a real browser, with desktop/mobile, keyboard/focus, EN/SW and accessibility acceptance.
 3. Continue #229's path-level audit with exact file paths, findings, evidence, severity, remediation and measurable acceptance criteria.
 4. Verify branch rules/security, licences/dependencies, reproducibility/restore, research provenance and Gallery rights/consent only against direct evidence.
