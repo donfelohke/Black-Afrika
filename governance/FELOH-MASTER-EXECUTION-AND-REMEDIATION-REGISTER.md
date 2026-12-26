@@ -885,7 +885,7 @@ All eight owned repositories use `main` as the default branch:
 
 | Repository | Current open PRs |
 |---|---|
-| [Website](https://github.com/donfelohke/donfelohke.github.io) | [#374 — publish Research Atlas through Pages](https://github.com/donfelohke/donfelohke.github.io/pull/374) |
+| [Website](https://github.com/donfelohke/donfelohke.github.io) | None |
 | [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) | [#255 — current register reconciliation](https://github.com/donfelohke/feloh-corpus/pull/255) |
 | [WARENA](https://github.com/donfelohke/WARENA) | None |
 | [GENJE](https://github.com/donfelohke/Genje) | None |
@@ -894,14 +894,15 @@ All eight owned repositories use `main` as the default branch:
 | [Gallery](https://github.com/donfelohke/Gallery) | None |
 | [Founder profile](https://github.com/donfelohke/donfelohke) | None |
 
-**Current total: two open PRs across eight repositories.** Website #372 is merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`; Website #373 is closed as superseded by #374. Corpus #254 is closed as superseded by #255. Website #371 is merged and #370 is closed as superseded.
+**Current total: one open PR across eight repositories.** Website #372 merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`; Website #374 merged as `8bbf18eafe7565d6cd540416e2eeff6300857de1`. Website #373 is closed as superseded by #374. Corpus #254 is closed as superseded by #255. Website #371 is merged and #370 is closed as superseded.
 
 ### Exact-head verification observed
 
-- Website #372: merged after Site checks, static site validation and GitHub Pages PR validation passed. Its architecture extension is integrated; post-merge deployment of `research.html` remains unverified.
-- Website #374: rebased publication fix on current main. Site checks, static validation and Pages PR validation were running at the latest observation. It explicitly stages `research.html`, adds the route to the sitemap and tests both.
-- Corpus #255: Knowledge base documentation validation and Ecosystem link integrity baseline both passed on the observed head before the latest inventory refresh. This register update changes the head; re-fetch both checks before integration.
-- No unresolved inline review threads were returned for #255, #372 or #373 at the latest inspection.
+- Website #372: Site checks, static site validation and GitHub Pages PR validation passed before merge.
+- Website #374: based on current main after #372; Site checks, static validation and GitHub Pages PR validation all passed on exact head `7bc10a7c38755885f9f0e64f19c6b6eb0966ae43`. The change stages `research.html`, adds it to the sitemap and tests both.
+- Website post-merge Pages workflow: the available commit-run lookup returned no run for merge commit `8bbf18eafe7565d6cd540416e2eeff6300857de1`; post-merge deployment therefore remains **NOT VERIFIED** here. Direct public URL extraction was inaccessible in this session.
+- Corpus #255: Knowledge base documentation validation and Ecosystem link integrity baseline both passed on the observed head before this final inventory refresh. This register update changes the head; re-fetch both checks before integration.
+- No unresolved inline review threads were returned for #255, #372 or #374 at the latest inspection.
 
 ### Current programme issues
 
@@ -916,7 +917,7 @@ Do not close these issues based on repository inventory or documentation updates
 
 ### Remaining gates and explicit non-claims
 
-1. Complete Website #374 exact-head Site checks and static validation; inspect its diff and merge only if all checks pass. Confirm post-merge Pages deployment stages `research.html` and the sitemap entry.
+1. Verify the post-merge Pages workflow for #374, the deployed artifact contents and the public `/research.html` route, including sitemap publication.
 2. Complete Corpus #255 exact-head documentation and link-integrity checks after this update; review the refreshed records and integrate only after both pass.
 3. Complete Website #187 desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff acceptance against an identified deployed commit. No connected real-browser acceptance is claimed.
 4. Continue Corpus #229's path-level audit across all eight repositories. Tree enumeration and index checks do not equal recursive content review.
@@ -926,4 +927,4 @@ Do not close these issues based on repository inventory or documentation updates
 
 **Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS.**
 
-**Status:** Research Atlas architecture extension merged; publication fix under review. Corpus register refresh under validation. No full portfolio audit, browser acceptance, security assurance, technical qualification, research validation or institutional ratification is claimed.
+**Status:** Research Atlas architecture and Pages publication-source fix are merged. Post-merge deployment and browser acceptance remain unverified. Corpus register refresh is under validation. No full portfolio audit, browser acceptance, security assurance, technical qualification, research validation or institutional ratification is claimed.
