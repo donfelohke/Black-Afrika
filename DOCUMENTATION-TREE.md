@@ -234,3 +234,10 @@ The following current records extend the research map. Their status is stated in
 - [Country and Continental Implementation Tracker](docs/world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — country intake for all 55 AU Member States plus implementation tracking for Agenda 2063, NAFAD, water, AfCFTA, AI, peace/security and health.
 - **Evidence boundary:** institutional targets and announcements are not treated as delivered outcomes; IMF and World Bank estimates are not collapsed into one figure; dated health and conflict reporting retains its reporting-period limits.
 - Status: INITIAL YEAR-END SYNTHESIS; country audits and implementation tracking remain outstanding.
+
+## 20. Johannesburg Declaration and AU–REC governance research · 24 December 2026
+
+- [Johannesburg Declaration and AU–REC Governance Research](docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded record of the 4th African Union Studies Annual Symposium; institutional baseline for APRM, APSA, AGA and the Continental Early Warning System; evaluation questions for peace financing, African philanthropy, early warning/early action and regional coordination.
+- Evidence records: `docs/source-register.md` SRC-AUSYM-20261224-001–003; `docs/claim-register.md` CLM-AUSYM-20261224-001–004.
+- **Evidence boundary:** APRM's post-event report says a Johannesburg Consensus Communiqué was proposed. The subsequently announced Johannesburg Declaration's full text, adoption status and identity with that proposed communiqué remain unverified. No declaration clauses are attributed in this dossier.
+- Status: INITIAL SOURCE-BOUNDED SYNTHESIS; primary-document acquisition and clause-level analysis remain outstanding.
