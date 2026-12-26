@@ -355,3 +355,28 @@ NAKEBUSEN #87 and Website #369 express one shared boundary. Review the canonical
 ### Current limitations
 
 Both PRs are drafts. Passing CI does not constitute owner review, deployment, live browser acceptance or a full security audit. Website #187 remains open for post-deployment browser QA. The recursive audit remains incomplete.
+
+
+## 18. Current inventory refresh — 27 December 2026, 22:42 UTC
+
+This section supersedes all prior live-inventory counts and dispositions above. A direct query across the eight owned repositories returns **two open draft PRs** and four open non-PR issues (Website #187/#35; Corpus #229/#78).
+
+| Repository | PR | Head SHA | Files | State | Exact-head checks | Disposition |
+|---|---:|---|---:|---|---|---|
+| Website | [#370](https://github.com/donfelohke/donfelohke.github.io/pull/370) | `c52efa70746bd7a584bae485709ea7dfae8ecb11` | 2 | Draft | No checks returned | Branch is 1 behind/diverged. Rebase onto main; preserve merged non-financial collaboration route; repair broken WARENA link; add tests. |
+| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | Self-updating register branch; see live PR metadata | 2 | Draft | Knowledge-base PASS run 1102; local-link integrity PASS run 622; external audit skipped | Owner review of current register snapshot. |
+
+### Merged integrations since the previous inventory
+
+- Website #369 merged as `c1ba6fcc91fe52b291456e7cd0dbe2400c33bd09`.
+- NAKEBUSEN #87 merged as `99695dc4746a35d575a212364ad69b77ae7ed56e`.
+
+Both implement the shared rule: independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS**.
+
+### Deployment caveat
+
+Pages run #1422 passed validation, build and deployment on the merged website commit. Public-page extraction still returned the older support/payment section and braiding wording. Website #187 remains open for browser verification and discrepancy resolution. CI success is not live acceptance.
+
+### Review notes for Website #370
+
+The PR branch diverges from current main and its navigation hunk still contains the old `#support` destination. It must be rebased and reconciled with the merged #369 changes. One WARENA research URL points to a non-existent file; use a verified WGRP source record instead. No CI result exists for the current PR head.
