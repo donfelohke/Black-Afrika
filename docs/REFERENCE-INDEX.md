@@ -249,3 +249,5 @@ The linked documents are proposed research/validation work. They do not claim th
 - Source intake: SRC-AFR-20261224-001–014 in [source-register.md](source-register.md).
 - Claim intake: CLM-AFR-20261224-001–013 in [claim-register.md](claim-register.md).
 - [Africa 2026 Country and Continental Implementation Tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55-member country intake and continental implementation register.
+
+- [Johannesburg Declaration and AU–REC Governance Research](JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — 4th African Union Studies Annual Symposium; APRM/APSA/AGA and Continental Early Warning System baseline; peace financing, philanthropy, early action and Kenya/East Africa questions.
