@@ -693,7 +693,7 @@ This update reconciles the implementation activity after the authorisation recor
 | Gallery | #57 | Independent lifecycle, rights/consent and channel-specific publication state model | Documentation-baseline check passed; no asset approved |
 | GENJE | #84 | Replaced superseded WARENA XR PR link with canonical merged research record | Documentation-baseline check passed |
 | Profile | #65 | Updated public research highlights and replaced closed/superseded source links | Source targets verified; no CI workflow was returned |
-| Public website | #366 | Updated public IKAI highlight to passive-first Compute Mirror and corrected research/payment source links | Site, static validation and publication regression checks passed; PR not merged |
+| Public website | #366 | Updated public IKAI highlight to passive-first Compute Mirror and corrected research/payment source links | Site, static validation and publication regression checks passed; merged 27 Dec |
 
 ### Superseded PR branches
 
@@ -705,17 +705,17 @@ No branch was force-pushed and no historical source record was deleted.
 
 ### Current open pull-request inventory
 
-A direct per-repository query returned **eight open PRs**:
+A refreshed direct per-repository query after the 27 December integrations returned **eight open PRs**, all in FELOH Corpus:
 
-- **FELOH Corpus — seven drafts:** #222, #224, #225, #226, #228, #231 and #232.
-- **Public website — one ready-for-review PR:** #366.
-- **WARENA, GENJE, IKAI, NAKEBUSEN, Gallery and profile — zero open PRs returned.**
+- **One draft execution-register reconciliation:** #240.
+- **Seven research/documentation drafts:** #222, #224, #225, #226, #228, #231 and #232.
+- **WARENA, GENJE, IKAI, NAKEBUSEN, Gallery, public website and profile — zero open PRs returned.**
 
 The seven Corpus drafts remain research/documentation dependency work. In particular, the research branches #222/#224/#225/#226 and dependent #232 require source/claim reconciliation and serial integration; #228/#231 require documentation and source-link reconciliation.
 
 ### Website publication boundary
 
-PR #366 has passed its exact-head static site validation and publication regression tests. Its Pages workflow explicitly deploys on a push to main; therefore the PR is ready, but its merge/publication remains a separate release action. The source update is not represented as live. Website issue #187 remains open for deployed-commit, clean-browser, responsive, keyboard and accessibility acceptance.
+PR #366 merged to the website's `main` branch on 27 December after exact-head static validation and publication regression tests passed. The Pages workflow's configured deployment trigger is a push to `main`, but a successful live deployment and browser acceptance have not yet been independently verified. Website issue #187 remains open for deployed-commit, clean-browser, responsive, keyboard and accessibility acceptance.
 
 ### Specialist maturity and remaining gates
 
@@ -737,3 +737,18 @@ PR #366 has passed its exact-head static site validation and publication regress
 7. Keep proposed charters and frameworks labelled proposed until adopted through the proper authority.
 
 **Acceptance consequence:** this tranche integrates focused, reviewable changes across the specialist repositories. It does not complete the full portfolio audit, qualify untested systems, approve Gallery assets, ratify institutional instruments or establish a new live website deployment.
+
+
+### Communication-doctrine integration — 27 December 2026
+
+The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) was merged in Corpus PR #241 after knowledge-base and eight-repository link checks passed. Repository-specific applications were then merged:
+
+- WARENA #122 — engineering and infrastructure claims remain evidence-linked; no deployment or qualification is inferred.
+- IKAI #88 — research remains distinct from validated product or prototype.
+- NAKEBUSEN #84 — customer communication and transaction boundaries remain specialist-owned.
+- Gallery #58 — asset rights, consent and channel-specific approval remain separate.
+- GENJE #85 — creative authorship, embodiment and cultural attribution remain specialist-owned.
+- Public website #366 — text-first public presentation, NAKEBUSEN conversion path and source-linked research claims; merge completed 27 Dec.
+- Founder profile #66 — distinct practices, evidence-linked highlights and no unsupported credentials or maturity claims.
+
+Each specialist application passed its repository's reported validation workflow. These merges establish documentation guidance, not policy ratification, asset clearance, public browser acceptance or new technical capability.
