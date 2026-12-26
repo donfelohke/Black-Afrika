@@ -338,13 +338,46 @@ This section supersedes earlier open-PR counts and dispositions. A fresh per-rep
 All 11 other current open PR heads have passing exact-head workflow checks. PR #234's latest-head validation is queued; its prior head passed both jobs (runs 1059 and 579). Green CI and mergeability do not replace source review, domain review, rights review, branch-history reconciliation or human approval. No merge is authorised by this register.
 
 
-## 20. Live inventory and conflict disposition — 27 December 2026, 22:46 UTC
+## 20. Live inventory and PR disposition — 27 December 2026
 
-Fresh direct queries across all eight repositories return two open draft PRs at this snapshot: Website #372 and this Corpus register refresh. The other six repositories return no open PRs.
+This section supersedes earlier current-queue tables. Historical snapshots remain preserved as dated provenance.
 
-| Repository | PR | State | Mergeability / checks |
-|---|---:|---|---|
-| Website | [#372 — deepen FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/372) | Draft | Mergeable; Site checks #609, static validation #1728 and Pages PR validation #1425 were in progress. |
-| FELOH Corpus | This register refresh | Draft | Current branch is based on main; documentation and link-integrity checks will run on its exact head. |
+### Current open pull requests
 
-Website #371 merged at `9dd21713b75880e853f3b4d2bc2cc9d36440deba`; #369 is merged; #370 is closed as superseded. The earlier Corpus PR #254 is superseded by this current-state refresh. No PR was merged as part of this update. A clean mergeability result and passing CI do not replace source review, browser acceptance, deployment verification or research validation.
+Fresh per-repository queries across all eight owned repositories return two open draft PRs:
+
+| Repository | PR | State | Exact-head status | Disposition |
+|---|---|---|---|---|
+| Website | [#372 — deepen FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/372) | Draft, mergeable | Head `0b07081c8d1c1237dc523803f0a7a785d46a3c7e`; Site checks, static validation and Pages PR validation passed. | Review and integrate only after source review. Post-merge deployment and browser acceptance remain separate. |
+| FELOH Corpus | [#255 — reconcile current eight-repository PR inventory](https://github.com/donfelohke/feloh-corpus/pull/255) | Draft, mergeable | Documentation validation passed on the observed head; ecosystem link-integrity check was still running. This update changes the head, so both checks must be re-fetched. | Keep open pending exact-head checks and review of the corrected current inventory. |
+
+The other six repositories returned zero open PRs. Corpus #254 is closed as superseded by #255. Website #371 is merged; Website #370 is closed as superseded.
+
+### Conflict and review disposition
+
+- Website #370/#371: the superseded website branch was closed; reconciled replacement #371 is merged. No active merge conflict is reported.
+- Corpus #254/#255: #254 was closed after its inventory became stale; #255 is the current replacement based on Corpus main. No unresolved inline review threads were returned for #255.
+- Website #372: one-file change to `research.html`; no unresolved inline review threads or submitted reviews were returned. Exact-head automated checks passed. It remains a draft pending source review and owner disposition.
+- Do not describe a closed superseded PR as merged. Preserve its discussion and commit history.
+
+### Open programme and acceptance issues
+
+- Website #187 — deployed artifact, real-browser and accessibility acceptance.
+- Website #35 — website audit and implementation.
+- Corpus #229 — recursive file-level documentation, workflow and evidence audit.
+- Corpus #78 — coordinated ecosystem revamp programme.
+
+All four remain open until their own acceptance criteria are met.
+
+### Remaining controls
+
+1. Re-fetch Corpus #255's exact head and both workflows after the register correction; merge only if both pass and the current diff is internally consistent.
+2. Review Website #372's six-discipline taxonomy, federated repository authority, research-maturity stages and anchor navigation. Passing CI is not research validation.
+3. After any Website #372 merge, verify the Pages deployment and inspect the actual public research route; keep #187 open for desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff testing.
+4. Continue the recursive eight-repository audit under #229 with exact file paths, findings, evidence, severity, remediation and acceptance criteria.
+5. Verify branch rules/security, licences/dependencies, reproducibility/restore, research provenance and Gallery rights/consent only against direct evidence.
+6. Keep proposed institutional governance distinct from ratified governance.
+
+**Commercial boundary:** **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
+
+**No blanket merge approval, browser acceptance, full audit completion, security assurance, research validation or institutional ratification is implied by this inventory.**
