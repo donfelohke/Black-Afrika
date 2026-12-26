@@ -973,3 +973,49 @@ A further publication gap was identified: the Pages workflow stages index.html b
 - Review Corpus #254 and merge only after current-head checks pass.
 - Keep Website #187 open for real-browser desktop/mobile, keyboard/focus, EN/SW and accessibility acceptance.
 - Continue the recursive file-level audit, security/branch-rule review, WARENA reproducibility qualification, IKAI prototype validation, Gallery rights/consent review and source-level research verification.
+
+
+## Latest publication correction — 27 December 2026, 22:50 UTC
+
+This update supersedes the preceding 22:48 snapshot. Website #372 has merged the expanded research-atlas architecture; Website #373 was closed as superseded by #374.
+
+### Current main heads
+
+| Repository | main HEAD |
+|---|---|
+| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` |
+| Website | `2dedf4f2e70522d2740ebe69075ad8ba5e39de10` |
+| FELOH Corpus | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` |
+| WARENA | `3325e85d5a2b3ac02551e735237586a28a82e3be` |
+| IKAI | `7230f72036a20ef9a0431a85d6b452cb743929b3` |
+| NAKEBUSEN | `99695dc4746a35d575a212364ad69b77ae7ed56e` |
+| GENJE | `f36b7ef5783f52226a6ef86f448147898b7c8611` |
+| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` |
+
+### Current open PR inventory
+
+Two open drafts remain: Website #374 and this Corpus register PR (replacement for #254). The other six repositories return no open PRs. Four open issues remain: Website #187/#35 and Corpus #229/#78.
+
+| Repository | PR | Head SHA | Files | State | Exact-head verification | Disposition |
+|---|---:|---|---:|---|---|---|
+| Website | [#374](https://github.com/donfelohke/donfelohke.github.io/pull/374) | `7bc10a7c38755885f9f0e64f19c6b6eb0966ae43` | 3 | Draft | Site checks PASS run 611; static validation PASS run 1731; Pages PR validation PASS run 1428 | Stages research.html, adds regression assertions and sitemap entry. Merge and verify public route. |
+| FELOH Corpus | This register replacement PR | Self-updating head; see live PR metadata | 2 | Draft | Knowledge-base and eight-repository link-integrity checks to run on the final replacement head | Refreshes the master execution and PR disposition registers. |
+
+### Website research publication status
+
+- Website #372 merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`, adding disciplinary and knowledge-infrastructure sections to research.html.
+- Website #373 closed unmerged as superseded. Website #374 is the current replacement, based on the updated main.
+- The Pages workflow on main still stages index.html but omits research.html. Pages run #1427 passed for the homepage artifact; it does not prove the research page was included.
+- Website #374 adds `cp research.html _site/research.html`, a regression test and a sitemap entry. The research page is not considered published until #374 merges, the post-merge artifact includes it, and the public route is verified.
+
+### Commercial boundary and public homepage
+
+Website #369 and NAKEBUSEN #87 are merged. The public homepage extraction confirms non-financial independent-work collaboration, **ONLY NAKEBUSEN TRANSACTS**, and no braiding offer. NAKEBUSEN service payment instructions remain within its own customer journey.
+
+### Remaining gates
+
+1. Owner review and merge decision for Website #374 after exact-head checks (already passed).
+2. Owner review and merge decision for this Corpus register replacement.
+3. Post-merge Pages deployment and real-browser verification of /research.html, including mobile, keyboard/focus and accessibility.
+4. Keep Website #187 open until real-browser acceptance is recorded; continue Corpus #229's recursive file-level audit.
+5. Continue outstanding security/ruleset, licence/dependency, WARENA reproducibility/restore, IKAI prototype, Gallery rights/consent and research source-validation work.
