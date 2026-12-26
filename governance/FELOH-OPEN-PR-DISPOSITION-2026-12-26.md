@@ -340,25 +340,28 @@ All 11 other current open PR heads have passing exact-head workflow checks. PR #
 
 ## 20. Live inventory and PR disposition — 27 December 2026
 
-This section supersedes earlier current-queue tables. Historical snapshots remain preserved as dated provenance.
+This dated snapshot supersedes earlier current-queue tables. Historical inventories remain preserved as provenance.
 
-### Current open pull requests
+### Current open PRs
 
-Fresh per-repository queries across all eight owned repositories return one open draft PR:
+Fresh per-repository queries across all eight owned repositories return one open draft PR at this snapshot:
 
 | Repository | PR | State | Exact-head status | Disposition |
 |---|---|---|---|---|
-| FELOH Corpus | [#255 — reconcile current eight-repository PR inventory](https://github.com/donfelohke/feloh-corpus/pull/255) | Draft, mergeable | Documentation validation and ecosystem link-integrity passed on the prior head; the latest inventory correction requires fresh exact-head checks. | Keep open pending fresh checks and review. |
+| FELOH Corpus | [#257 — live portfolio reconciliation](https://github.com/donfelohke/feloh-corpus/pull/257) | Draft, mergeable | This PR refreshes the two governance registers; exact-head documentation and ecosystem-link checks must pass. | Review and integrate after checks pass. |
 
-The other seven repositories returned zero open PRs. Website #372 merged as `2dedf4f2e70522d2740ebe69075ad8ba5e39de10`; Website #374 merged as `8bbf18eafe7565d6cd540416e2eeff6300857de1`. Website #373 is closed as superseded by #374. Corpus #254 is closed as superseded by #255. Website #371 is merged; Website #370 is closed as superseded.
+The other seven repositories returned zero open PRs. Website #376 is merged as `4469185dd11ce5729b01b9c74822756a6ac9b1f9`; #375 is closed as superseded by #376. Corpus #255 is merged; #256 is closed as superseded by #257. Website #372 and #374, WARENA #125 and GENJE #88 are merged.
 
-### Conflict and review disposition
+### Integration and supersession
 
-- Website #372: the six-discipline Research Atlas extension is merged. Site checks, static validation and GitHub Pages PR validation passed before merge.
-- Website #373/#374: #373 was based on pre-#372 main and diverged (three commits ahead, one behind). It was closed as superseded with its changes preserved in #374, a replacement branch based on current main. #374 stages `research.html`, adds it to the sitemap and adds regression assertions. All three exact-head PR workflows passed before merge.
-- Website #374 merge: merged as `8bbf18eafe7565d6cd540416e2eeff6300857de1`. The available commit-run lookup returned no post-merge push run and direct public URL extraction was inaccessible; Pages deployment and live publication are therefore not verified.
-- Corpus #254/#255: #254 was closed after its inventory became stale; #255 is the current replacement based on Corpus main. No unresolved inline review threads were returned for #255.
-- Do not describe a closed superseded PR as merged. Preserve its discussion and commit history.
+- Website #372 merged the six-discipline Research Atlas extension.
+- Website #374 merged the Pages staging correction, sitemap entry and regression assertions. Post-merge Pages run #1429 passed validation, build, artifact staging/upload and deployment.
+- Website #376 merged the canonical NAKEBUSEN service-payment policy link after all three exact-head checks passed.
+- Website #373 and #375 were closed unmerged as superseded by current-main replacements; no unique change was discarded.
+- FELOH Corpus #255 merged the corrected register snapshot. #254 and #256 were closed unmerged as superseded; their histories remain preserved.
+- WARENA #125 removed the repeated documentation-index block after exact-head repository validation passed.
+- GENJE #88 clarified the second African history heading after exact-head repository validation passed.
+- No unresolved inline review threads were returned on the reviewed PRs; no force-push or history rewrite was used.
 
 ### Open programme and acceptance issues
 
@@ -369,14 +372,19 @@ The other seven repositories returned zero open PRs. Website #372 merged as `2de
 
 All four remain open until their own acceptance criteria are met.
 
+### Recursive-tree and index evidence
+
+A fresh recursive-tree read returned 874 tracked files across eight owned repositories, including 650 under `docs/`. All eight have root README and docs index; seven have root LICENSE, while the profile repository has none. A tracked `tests/` directory was observed only in Website and WARENA. This does not imply that other workflows provide no validation; their coverage requires review.
+
+Targeted exact-heading scans found and corrected a repeated 15-section block in WARENA #125 and a duplicate H2 used for two distinct GENJE research groups in #88. The other six docs indexes had no duplicate H2 headings in this scan.
+
 ### Remaining controls
 
-1. Verify post-merge Pages deployment, artifact contents, `/research.html` and sitemap publication; retain #187 until browser acceptance is recorded.
-2. Re-run Corpus #255 exact-head documentation and link-integrity checks after this inventory correction; integrate only if both pass.
-3. Keep #187 open for actual desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff testing. Workflow success and static text extraction are not browser acceptance.
-4. Continue the recursive eight-repository audit under #229 with exact file paths, findings, evidence, severity, remediation and acceptance criteria.
-5. Verify branch rules/security, licences/dependencies, reproducibility/restore, research provenance and Gallery rights/consent only against direct evidence.
-6. Keep proposed institutional governance distinct from ratified governance.
+1. Re-fetch exact-head checks and review Corpus #257 before merging.
+2. Keep #187 open until the deployed `/research.html` route and sitemap are verified in a real browser, with desktop/mobile, keyboard/focus, EN/SW and accessibility acceptance.
+3. Continue #229's path-level audit with exact file paths, findings, evidence, severity, remediation and measurable acceptance criteria.
+4. Verify branch rules/security, licences/dependencies, reproducibility/restore, research provenance and Gallery rights/consent only against direct evidence.
+5. Keep proposed institutional governance distinct from ratified governance.
 
 **Commercial boundary:** **ONLY NAKEBUSEN TRANSACTS.** Independent-work correspondence is non-financial.
 
