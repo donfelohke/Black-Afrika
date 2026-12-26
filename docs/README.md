@@ -390,3 +390,7 @@ The files above port the unique substantive additions from the earlier Before Af
 - [Portfolio Integrity Baseline](audits/FELOH-PORTFOLIO-INTEGRITY-BASELINE-2026-12-26.md) — dated, evidence-bounded metadata snapshot. Historical counts and PR states are not current inventory; recursive file-level review continues under issue #229.
 - [Master Execution and Remediation Register](../governance/FELOH-MASTER-EXECUTION-AND-REMEDIATION-REGISTER.md) — cross-repository work sequencing, dependencies and acceptance gates.
 - [Open Pull Request Disposition](../governance/FELOH-OPEN-PR-DISPOSITION-2026-12-26.md) — dated PR integration record; recheck live GitHub state before acting.
+
+## African Union institutional capacity · 26 December 2026
+
+- [African Union Institutional Capacity — Knowledge Financing, Youth Organisation, Intellectual Cooperation and Productive Transformation](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md) — source-bounded institutional design dossier connecting AU financing reform, STISA-2034/AESTIF, African Youth Charter implementation, PAU, intellectual networks, AfCFTA-linked industrialisation and knowledge sovereignty. **RESEARCH / PROPOSALS DISTINGUISHED FROM EXISTING MANDATES AND OPERATIONAL EVIDENCE.**
