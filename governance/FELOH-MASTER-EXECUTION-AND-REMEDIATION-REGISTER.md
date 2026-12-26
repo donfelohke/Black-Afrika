@@ -673,3 +673,51 @@ Profile PR #64 is merged, as recorded in the 26 December issue #229 execution up
 ### Acceptance boundary
 
 This authorisation permits focused implementation through reviewable branches and PRs. It does not mark the recursive audit complete, approve every open PR for merge, ratify the proposed Charter, clear Gallery assets, change payment arrangements, or establish live deployment or technical qualification. No history was rewritten, no repository was deleted, and no secrets, permissions, branch protections or deployment settings were changed.
+
+
+## Execution correction — post-merge state, 27 December 2026
+
+This dated correction supersedes the open-PR counts and pending-publication wording in earlier 27 December snapshots above. Those snapshots remain preserved as historical observations.
+
+### Latest integrated state
+
+The following additional work has since merged:
+
+- Corpus #241 — canonical FELOH Communication & Design Doctrine.
+- Corpus #228 — initial master documentation gap register. Its scope is explicitly index-level and does not complete the recursive audit.
+- Corpus #231 — ChatGPT website/reference recovery register. Its 103 exact URL records are a partial recovery baseline, not an exhaustive conversation export or live link-health result.
+- WARENA #122, IKAI #88, NAKEBUSEN #84, Gallery #58, GENJE #85, website #366 and profile #66 — repository-specific communication doctrine applications.
+- Website #366 is merged at `86b03d331046924b39eeaa0ac57fc93e7d6da7c3`; exact-head static validation, site checks, and Pages validate/build/deploy jobs succeeded.
+
+### Current open Corpus PR inventory
+
+A refreshed direct GitHub query returned **six open Corpus PRs**:
+
+- #240 — draft execution-register reconciliation (the branch is based on an earlier mainline snapshot and is not the preferred final integration path).
+- #222 — Johannesburg symposium / AU–REC governance research.
+- #224 — East Africa 2026 country evidence.
+- #225 — epistemic sovereignty and African knowledge systems.
+- #226 — AU institutional capacity and productive transformation.
+- #232 — Africa and the future international order; stacked on #226.
+
+All five research PRs remain drafts. #222, #224, #225 and #226 have stale/dirty base relationships; #232 depends on #226. Existing CI passes on their historical heads do not resolve base divergence or replace claim/source review. Integrate them serially onto current `main`, preserving source provenance and distinct research scope. Do not merge the stack as a batch.
+
+### Supersession of PR #240
+
+This current-mainline correction is carried in a fresh branch based on the post-#228/#231/#241 mainline. It supersedes PR #240's earlier snapshot. PR #240 should be closed only after the replacement passes current-mainline checks and merges; preserve its branch and history.
+
+### Website publication status
+
+The Pages workflow for website commit `86b03d331046924b39eeaa0ac57fc93e7d6da7c3` completed `validate`, `build` and `deploy` successfully. Current source `main/index.html` contains the passive-first Compute Mirror presentation and no longer contains the old M1/XR portfolio labels. However, the available public text extraction still returns older M1/XR content, and no clean real-browser session was available. Website issue #187 remains open. Do not mark live content or accessibility acceptance complete until the served page is checked in a real browser against the deployed commit.
+
+### Continuing acceptance gates
+
+1. Complete recursive file-level audit across all eight repositories.
+2. Reconcile the five research drafts and their dependencies serially.
+3. Verify the live website in a clean browser, including mobile, keyboard and accessibility.
+4. Verify branch protections/security controls; status remains NOT VERIFIED.
+5. Produce actual WARENA reproducible build, backup/restore and host qualification evidence before capability claims.
+6. Preserve asset-specific Gallery consent and publication decisions; no bulk asset approval.
+7. Keep research, proposal, prototype, tested implementation and deployment labels distinct.
+
+**Status:** focused cross-repository implementation is materially integrated; recursive audit and several acceptance gates remain open.
