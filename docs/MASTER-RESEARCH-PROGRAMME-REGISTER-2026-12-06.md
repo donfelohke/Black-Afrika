@@ -350,3 +350,13 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 | Africa 2026 — Continental Strategic Review | [Dated year-end synthesis](world-africa-today/AFRICA-2026-CONTINENTAL-STRATEGIC-REVIEW-2026-12-24.md) and [55-country / implementation tracker](world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md); WATA-001 governs the contemporary atlas; country and specialist dossiers remain authoritative | RESEARCH / INITIAL YEAR-END SYNTHESIS + TRACKER SCAFFOLD | Acquire full Agenda 2063 STYIP report and country annexes; reconcile AU programme-budget financing; populate IMF 45-country macro series with country metadata; add national statistical actuals; track NAFAD, water, AfCFTA and AI programme delivery; assess security/health/climate from primary country sources; build East Africa water/food/climate evidence atlas |
 
 **Boundary:** this synthesis does not create a new canonical topic ID or replace existing country, regional, security, economic-sovereignty or digital-sovereignty authorities. Regional forecasts, institutional targets and dated event reports must retain their source and scope.
+
+## 13. African Union institutional capacity · 26 December 2026
+
+| Programme | Authority / route | Status | Next work |
+|---|---|---|---|
+| African Union institutional capacity: knowledge financing, youth organisation, intellectual cooperation and productive transformation | [Dossier](research/AFRICAN-UNION-INSTITUTIONAL-CAPACITY-KNOWLEDGE-FINANCING-YOUTH-INDUSTRIALISATION-2026-12-26.md); T-03, T-14, T-15, T-17, T-02/T-04 and bounded T-22/T-25 links | RESEARCH / SOURCE-BOUNDED INSTITUTIONAL DESIGN | Acquire audited AU budgets and country levy records; verify AESTIF legal and financial status; map youth funding facilities, PAU institute performance and cross-border research networks; review AfCFTA-linked value chains and project finance |
+
+**Boundary:** This programme does not establish a new canonical topic or dossier ID, assert that proposed facilities exist, or claim that announced funding has been disbursed. Existing AU, REC, PAU, AfDB, Afreximbank, national research-council and specialist mandates remain distinct. Canonical records: SRC-AUIC-20261226-001–009 and CLM-AUIC-20261226-001–008.
+
+| 2026-12-26 | Added source-bounded African Union institutional-capacity dossier covering AU financing, STISA-2034/AESTIF, youth organisation support, PAU and intellectual cooperation, AfCFTA-linked industrialisation, knowledge governance and implementation controls. Registered existing-topic routes, sources and bounded claims. |
