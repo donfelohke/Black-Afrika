@@ -852,13 +852,13 @@ These updates preserve specialist repository authority. The shared doctrine is a
 
 ### Current pull-request state
 
-A direct query of all eight owned repositories on 27 December 2026 returned **zero open pull requests**. Superseded PRs were closed only after current-mainline replacements merged or their content was verified already integrated. No history was rewritten or branch deleted.
+A direct query of all eight owned repositories on 27 December 2026 returned **two open draft pull requests**: Website #369 and NAKEBUSEN #87. The other six repositories returned no open PRs. Four non-PR issues remain open: Website #187/#35 and Corpus #229/#78. No history was rewritten or branch deleted.
 
 Zero open PRs means the current review queue is clear; it does **not** mean the recursive audit, technical qualification or release acceptance is complete.
 
 ### Website publication and acceptance
 
-The public website's current `main` commit is `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459`. GitHub Pages push run [#52016093012](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52016093012) completed validation, build and deployment successfully on that commit. The current source contains the passive-first **Compute Mirror** research card, the intentional independent-works support section and no home-visit offer.
+The public website's current `main` commit is `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459`. GitHub Pages push run [#52016093012](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52016093012) completed validation, build and deployment successfully on that commit. The current `main` source is still the pre-#369 public page. Draft PR #369 removes the independent-works payment route and replaces it with non-financial collaboration; its regression, static-site and Pages-validation jobs passed on the exact head. Build/deploy are skipped for PR events. This change is not yet merged or deployed.
 
 A fresh public-page text extraction still returned the older **Mirror M1** card. The cause is not established; this is a source-versus-public-extraction discrepancy, not proof of a failed deployment. Website issue #187 remains open for clean-browser comparison, customer-link checks, mobile/keyboard/accessibility testing and recorded human acceptance. No browser acceptance is claimed.
 
@@ -870,8 +870,48 @@ A fresh public-page text extraction still returned the older **Mirror M1** card.
 4. Produce WARENA reproducible build, backup/restore and host/workload qualification evidence before claiming those capabilities.
 5. Keep IKAI Compute Mirror at research maturity until optical assembly, calibration, safety and performance are independently tested. No prototype is claimed.
 6. Keep Gallery asset rights, consent, attribution and channel-specific publication decisions asset-specific. No bulk asset clearance is implied.
-7. Keep NAKEBUSEN service and payment facts within its specialist record; no M-PESA API, STK push or automated payment verification is claimed.
+7. Keep NAKEBUSEN service and payment facts within its specialist record. Independent-work correspondence is non-financial; **ONLY NAKEBUSEN TRANSACTS**. No M-PESA API, STK push or automated payment verification is claimed.
 8. Keep proposed charters, funds, facilities and institutional designs labelled proposed until adopted by the relevant authority.
 9. Preserve human decision authority, community consent, privacy, attribution, reciprocity and benefit-sharing.
 
-**Final status:** the approved documentation and research integration tranche is merged across the eight repositories and the open-PR queue is clear. The full portfolio audit and the gates above remain in progress.
+**Final status:** the earlier documentation and research integration tranche is merged across the eight repositories. Two new focused, draft transaction-boundary PRs are open for owner review. The full portfolio audit and the gates above remain in progress.
+
+
+## Current portfolio refresh — 27 December 2026, 22:34 UTC
+
+This is the latest direct GitHub API snapshot. It supersedes earlier live-inventory statements in this register while preserving them as dated history.
+
+### Current default-branch heads
+
+| Repository | main HEAD | GitHub branch protected flag |
+|---|---|---|
+| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` | false |
+| donfelohke.github.io | `9ec0cf81ae2c392eba0fed76363cc1faa3d0d459` | true |
+| feloh-corpus | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` | true |
+| WARENA | `3325e85d5a2b3ac02551e735237586a28a82e3be` | false |
+| Ikai | `7230f72036a20ef9a0431a85d6b452cb743929b3` | false |
+| NAKEBUSEN | `208b5efeb4c6f0b0f73de8e124616ac4edca3b38` | false |
+| Genje | `f36b7ef5783f52226a6ef86f448147898b7c8611` | false |
+| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` | false |
+
+The branch flag is the GitHub branches API's `protected` field. It is not a complete evaluation of all repository rulesets, bypass actors or effective merge controls.
+
+### Current open PRs and exact-head verification
+
+| Repository | PR | Head SHA | Diff | State | Verification |
+|---|---:|---|---:|---|---|
+| Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `fff7cc03946efd0a0fa12fa6b18e7e08c15c402a` | 22 files | Draft | Static publication tests PASS (run 602); static site validation PASS (run 1721); Pages validation PASS (run 1419). PR build/deploy skipped as expected. |
+| NAKEBUSEN | [#87](https://github.com/donfelohke/NAKEBUSEN/pull/87) | `8ea5dac73189442035956876c4d1ca000964e112` | 3 files | Draft | Repository documentation baseline PASS (run 273). |
+
+The other six repositories currently return zero open PRs. Four open non-PR issues remain: Website #187 and #35; Corpus #229 and #78.
+
+### Commercial-boundary correction
+
+The public website's previous independent-works M-PESA contribution route has been withdrawn on the review branch. The website now offers non-financial collaboration and source inspection only. The NAKEBUSEN payment policy is being narrowed to agreed NAKEBUSEN services only; its existing service-payment destination and customer safeguards are preserved. Both PRs are drafts and are not yet merged. No deployment or live-browser acceptance is claimed.
+
+### Remaining acceptance gates
+
+- Owner review and integration decision for Website #369 and NAKEBUSEN #87.
+- Reconcile the website and NAKEBUSEN public documentation after merge, then verify the deployed Pages artifact and actual browser output.
+- Resolve Website #187 only after live-browser, mobile, keyboard and accessibility acceptance is recorded.
+- Continue the recursive eight-repository audit; branch, issue, release, licence, dependency and research-provenance checks are not all complete.
