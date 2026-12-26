@@ -371,7 +371,7 @@ See [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECON
 
 | 2026-12-26 | Added a source-bounded T-16-centred dossier on African representation, UN Charter reform, Resolution 2719, development finance, research partnerships and the Accra Reset; routed it through existing T-03/T-13/T-14/T-16/T-17 authorities and registered sources and claims. |
 
-## 13. AU governance, peace financing and early warning · 24 December 2026
+## AU governance, peace financing and early warning — Johannesburg symposium research · 24 December 2026
 
 | Programme | Authority / route | Status | Next work |
 |---|---|---|---|
