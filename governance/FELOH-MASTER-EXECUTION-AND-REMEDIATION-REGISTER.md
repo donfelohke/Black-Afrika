@@ -852,7 +852,7 @@ These updates preserve specialist repository authority. The shared doctrine is a
 
 ### Current pull-request state
 
-A direct query of all eight owned repositories on 27 December 2026 returned **two open draft pull requests**: Website #369 and NAKEBUSEN #87. The other six repositories returned no open PRs. Four non-PR issues remain open: Website #187/#35 and Corpus #229/#78. No history was rewritten or branch deleted.
+A direct query of all eight owned repositories on 27 December 2026 returned **three open draft pull requests**: Website #369, NAKEBUSEN #87 and this FELOH Corpus register refresh #254. The other five repositories returned no open PRs. Four non-PR issues remain open: Website #187/#35 and Corpus #229/#78. No history was rewritten or branch deleted.
 
 Zero open PRs means the current review queue is clear; it does **not** mean the recursive audit, technical qualification or release acceptance is complete.
 
@@ -898,12 +898,14 @@ The branch flag is the GitHub branches API's `protected` field. It is not a comp
 
 ### Current open PRs and exact-head verification
 
+This register's own PR #254 is included in the total count but its head SHA necessarily changes as the register is updated; use the live PR metadata for its final head.
+
 | Repository | PR | Head SHA | Diff | State | Verification |
 |---|---:|---|---:|---|---|
 | Website | [#369](https://github.com/donfelohke/donfelohke.github.io/pull/369) | `fff7cc03946efd0a0fa12fa6b18e7e08c15c402a` | 22 files | Draft | Static publication tests PASS (run 602); static site validation PASS (run 1721); Pages validation PASS (run 1419). PR build/deploy skipped as expected. |
 | NAKEBUSEN | [#87](https://github.com/donfelohke/NAKEBUSEN/pull/87) | `8ea5dac73189442035956876c4d1ca000964e112` | 3 files | Draft | Repository documentation baseline PASS (run 273). |
 
-The other six repositories currently return zero open PRs. Four open non-PR issues remain: Website #187 and #35; Corpus #229 and #78.
+The other five repositories currently return zero open PRs. Four open non-PR issues remain: Website #187 and #35; Corpus #229 and #78.
 
 ### Commercial-boundary correction
 
