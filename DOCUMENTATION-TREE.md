@@ -234,3 +234,9 @@ The following current records extend the research map. Their status is stated in
 - [Country and Continental Implementation Tracker](docs/world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — country intake for all 55 AU Member States plus implementation tracking for Agenda 2063, NAFAD, water, AfCFTA, AI, peace/security and health.
 - **Evidence boundary:** institutional targets and announcements are not treated as delivered outcomes; IMF and World Bank estimates are not collapsed into one figure; dated health and conflict reporting retains its reporting-period limits.
 - Status: INITIAL YEAR-END SYNTHESIS; country audits and implementation tracking remain outstanding.
+
+## 21. Africa 2026 — East Africa country evidence batch · 24 December 2026
+
+- [East Africa country evidence batch](docs/world-africa-today/AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — Kenya and Uganda country records plus regional indicators and EAC/IGAD/OCHA evidence.
+- Evidence records: SRC-AFR-20261224-015–022; CLM-AFR-20261224-014–019.
+- Boundary: countries without country-specific evidence remain NOT ASSESSED; EAC, IGAD, UNECA and OCHA geography and periods are not interchangeable.
