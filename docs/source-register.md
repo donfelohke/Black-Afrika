@@ -863,3 +863,102 @@ These records support [Africa and the Future International Order — UN Partners
 | Source ID | Source | Type / use | Limitations / review status |
 |---|---|---|---|
 | SRC-UNAFR-20261226-008 | United Nations, “Selection and Appointment of the Next Secretary-General” (process 2025–2026). https://www.un.org/en/sg-selection-and-appointment | Primary UN process page; records Lana Zaki Nusseibeh's nomination by the United Arab Emirates on 21 October 2026 and the formal candidate process | Official nomination listing checked; nomination does not establish endorsement, election or appointment; candidate's published vision and campaign disclosures should be reviewed separately |
+
+## AU Studies Symposium / Johannesburg research · 24 December 2026
+
+| Source ID | Title / URL | Source type and use | Limitations / next action |
+|---|---|---|---|
+| SRC-AUSYM-20261224-001 | APRM, “4th African Union Studies Symposium Advances Dialogue on Peace Financing, Governance and Conflict Prevention in Africa,” 12 Nov 2026. https://aprm.au.int/en/news/press-releases/2026-11-12/4th-african-union-studies-symposium-advances-dialogue-peace | Official post-event report; event details, conveners, reported deliberations and proposed communiqué wording | Official event-report level only; does not supply the Johannesburg Declaration or prove adoption of a communiqué |
+| SRC-AUSYM-20261224-002 | APRM, “Concept Note and Call for Papers - 4th African Union Studies Annual Symposium - 2026,” 3 Sep 2026. https://aprm.au.int/en/news/press-releases/2026-09-03/concept-note-and-call-papers-4th-african-union-studies-annual | Official concept note; planned scope, theme and event window | Pre-event document; planned dates differ from post-event report's 5–6 Nov event dates |
+| SRC-AUSYM-20261224-003 | AU Peace and Security Council, communiqué of the 1349th meeting, 21 May 2026. https://www.peaceau.org/en/article/communique-of-the-1349th-meeting-of-the-au-psc-held-on-21-may-2026-on-consideration-of-the-conclusions-of-the-fifth-joint-retreat-of-the-au-psc-and-the-african-peer-review-mechanism-aprm-held-from-29-to-30-april-2026-under-the-theme-governance-early-war | Official AU PSC communiqué; pre-symposium institutional baseline connecting APRM, APSA, AGA and Continental Early Warning System | Establishes the earlier normative/institutional baseline, not symposium outcomes; consult full official text for clause-level use |
+
+**Acquisition gap:** The Johannesburg Declaration announced in a 24 December 2026 notice supplied for this research was not acquired as a primary document. The issuing body's original URL, text, adoption metadata and relationship to the proposed Johannesburg Consensus Communiqué remain UNKNOWN. Do not cite the announcement as evidence of the declaration's contents.
+
+## Africa 2026 — East Africa country evidence batch — 2026-12-24
+
+| Source ID | Source | Supports | Limits / use |
+|---|---|---|---|
+| SRC-AFR-20261224-015 | African Development Bank, “Regional Economic Outlook 2026: New report shows East Africa can sustain strong regional growth through smarter financing, bold reforms,” 30 July 2026, https://www.afdb.org/en/news-and-events/regional-economic-outlook-2026-new-report-shows-east-africa-can-sustain-strong-regional-growth-through-smarter-financing-bold-reforms-95923 | AfDB regional estimate of 6.6% growth in 2025 and 5.9% forecast for 2026; Kenya Country Focus Report financing-needs estimate | Regional forecast and financing-gap estimates are attributed to AfDB; not actual 2026 outcome or funds mobilised. Geography/underlying tables require full report review. |
+| SRC-AFR-20261224-016 | IMF, Uganda: 2026 Article IV Consultation, Staff Report and related material, July/August 2026, https://www.elibrary.imf.org/view/journals/002/2026/215/article-A001-en.xml and https://www.elibrary.imf.org/view/journals/002/2026/215/article-A000-en.xml | Uganda FY2025/26 growth, inflation, debt and fiscal-risk statements | Fiscal-year and calendar-year figures are not interchangeable; distinguish staff assessment, observed data and projections. |
+| SRC-AFR-20261224-017 | UNECA, “Macroeconomic and social developments in Eastern Africa in 2026,” 2026, https://www.uneca.org/sites/default/files/icsoe/sa-ea-icsoe2026/macroeconomic_social_overview_2026_ea.pdf | September 2026 inflation comparisons and six-month maize-price movements across selected Eastern African states | Regional synthesis; country values must be checked against national statistical releases before policy use. |
+| SRC-AFR-20261224-018 | IGAD / ICPAC, “More than 40 million people in six IGAD Member States face high levels of acute food insecurity in 2026,” 24 September 2026, https://www.icpac.net/news/more-than-40-million-people-in-six-igad-member-states-face-high-levels-of-acute-food-insecurity-in-2026/ | 40.3m people / 34% of population analysed in Djibouti, Kenya, Somalia, South Sudan, Sudan and Uganda; 2026 food insecurity context | Six-country IGAD scope only; not all IGAD members, not all Eastern Africa, and not an AU-wide total. IPC period and population analysed must accompany reuse. |
+| SRC-AFR-20261224-019 | EAC Secretariat, “Message from the Secretary General of the East African Community on EAC Day, 2026,” 30 November 2026, https://www.eac.int/statements/3637-message-from-the-secretary-general-of-the-east-african-community-on-eac-day%2C-2027 | EAC Secretariat-reported trade estimates, intra-EAC trade, NTB resolution, and 7th EAC Development Strategy | Institution-reported figures; validate against EAC statistical annexes and partner-state customs data. Target of 50% intra-EAC trade share is a future goal, not achieved outcome. |
+| SRC-AFR-20261224-020 | EAC Secretariat, 48th Sectoral Council on Trade, Industry, Finance and Investment press release, 7 June 2026, https://www.eac.int/press-releases/142-customs/3544-eac-ministers-adopt-measures-to-strengthen-regional-trade-and-industrialization | Adopted customs, trade facilitation and industrialisation measures with implementation deadlines | Adoption and deadlines do not prove gazettement, implementation or measured trade impact. |
+| SRC-AFR-20261224-021 | OCHA, “Eastern Africa: Humanitarian Snapshot (As of October 2026),” https://www.unocha.org/publications/report/sudan/eastern-africa-humanitarian-snapshot-october-2026 | Regional humanitarian conditions, food insecurity, displacement, malnutrition and funding coverage | Regional aggregation; not a country-level substitute. Do not combine with IGAD figures without reconciling country coverage, reference period and methodology. |
+| SRC-AFR-20261224-022 | IGAD, “Communique of the 74th Extraordinary Session of the IGAD Council of Ministers,” 2026, https://igad.int/communique-of-the-74th-extraordinary-session-of-the-igad-council-of-ministers/ | IGAD Treaty ratification threshold, Sudan membership, regional security, South Sudan and Sudan diplomatic positions, climate outlook | Communiqué records institutional positions and decisions, not independent outcome verification. |
+
+## Epistemic sovereignty and colonial knowledge hierarchies — 25 December 2026
+
+These records support the initial D-60 synthesis [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md). Screening levels are stated per source; a source record is not proof that every underlying argument has been independently validated.
+
+### SRC-EPI-20261225-001 — Quijano, “Coloniality of Power and Eurocentrism in Latin America”
+- **Date:** 2000.
+- **Type:** Peer-reviewed theoretical article, *International Sociology*, 15(2), 215–232.
+- **URL:** https://doi.org/10.1177/0268580900015002005
+- **Use:** Theoretical foundation for examining how colonial relations and Eurocentric rationality may persist beyond formal colonial administration.
+- **Limitations:** The article is grounded in Latin American history. Application to African contexts requires independent regional evidence; it is not an Africa-specific empirical study.
+- **Review status:** Bibliographic and abstract-level screening.
+
+### SRC-EPI-20261225-002 — Linda Tuhiwai Smith, *Decolonizing Methodologies: Research and Indigenous Peoples*, 3rd edition
+- **Date:** 2021 (third-edition publication details vary by regional imprint; verify the edition in the consulted copy).
+- **Type:** Scholarly monograph, Bloomsbury Academic.
+- **URL:** https://www.bloomsbury.com/us/decolonizing-methodologies-9781350346086/
+- **Use:** Research methodology, imperialism in knowledge disciplines, indigenous research agendas, research authority and community-centred methods.
+- **Limitations:** Māori and wider Indigenous contexts inform the book; African applications require locally grounded adaptation and cannot be assumed equivalent.
+- **Review status:** Publisher metadata and contents screened; full-text chapter-level review pending.
+
+### SRC-EPI-20261225-003 — “Bibliometric Analysis and Systematic Review of Indigenous Knowledge from a Comparative African Perspective: 1990–2020”
+- **Date:** 2022.
+- **Type:** Peer-reviewed systematic and bibliometric review, *Land*, 11(8), 1167.
+- **URL:** https://doi.org/10.3390/land11081167
+- **Use:** African research coverage, publication patterns and the authors' assessment of gaps in African-centred knowledge production.
+- **Limitations:** Bibliometric coverage depends on databases, search terms, language and inclusion criteria; it does not measure all community knowledge or prove that African authorship is absent across all fields.
+- **Review status:** Abstract and article metadata screened; methods, dataset and supplementary material review pending.
+
+### SRC-EPI-20261225-004 — UNESCO LINKS, “Knowledge transmission”
+- **Date:** Page last updated 6 July 2023.
+- **Type:** UNESCO programme guidance.
+- **URL:** https://www.unesco.org/en/links/transmission
+- **Use:** Community-led research and documentation, intergenerational transmission, indigenous languages and protection of knowledge that communities may not wish to disclose publicly.
+- **Limitations:** Programme guidance does not independently establish the outcomes of every UNESCO or partner project.
+- **Review status:** Official page screened.
+
+### SRC-EPI-20261225-005 — IPBES, “Approach to recognizing and working with Indigenous and local knowledge”
+- **Date:** Adopted as Annex II to IPBES-5/1 in 2017.
+- **Type:** Intergovernmental methodological guidance.
+- **URL:** https://www.ipbes.net/sites/default/files/downloads/IPBES-4-7_EN.pdf
+- **Use:** Definitions and principles for participation, context-specific knowledge, consent, reciprocity, capacity-building and respect for rights.
+- **Limitations:** IPBES guidance is designed for its own assessment processes; national legal obligations and community protocols may differ.
+- **Review status:** Official document search result and text screened; full annex review pending.
+
+### SRC-EPI-20261225-006 — Kenya, Protection of Traditional Knowledge and Cultural Expressions Act, 2016 (Act No. 33 of 2016)
+- **Date:** 2016.
+- **Type:** Kenyan statute reproduced in WIPO Lex.
+- **URL:** https://www.wipo.int/wipolex/en/legislation/details/16294
+- **Use:** Sections 6–11 on protection criteria, voluntary registration, prior informed consent, holder rights, authorisation, prevention of exploitation and acknowledgement.
+- **Limitations:** WIPO Lex provides an accessible legislative record; current amendments, subsidiary rules, case law, county implementation and legal interpretation require separate verification against current Kenyan legal sources.
+- **Review status:** Statutory text screened at relevant sections.
+
+### SRC-EPI-20261225-007 — WIPO Treaty on Intellectual Property, Genetic Resources and Associated Traditional Knowledge
+- **Date:** Adopted 24 May 2024.
+- **Type:** International treaty and official WIPO treaty record.
+- **URL:** https://www.wipo.int/en/web/treaties/ip/gratk/index
+- **Use:** Treaty framework for patent disclosure when claimed inventions are materially/directly based on genetic resources and/or associated traditional knowledge; treaty entry into force is subject to its ratification/accession threshold.
+- **Limitations:** Adoption is not entry into force, national implementation or a complete remedy for misappropriation. Current contracting-party status must be checked before making a status claim.
+- **Review status:** Official treaty page and summary screened.
+
+### SRC-EPI-20261225-008 — WHO, *Global Traditional Medicine Strategy 2025–2034*
+- **Date:** 30 October 2025.
+- **Type:** World Health Assembly-adopted global health strategy.
+- **URL:** https://www.who.int/publications/i/item/9789240113176
+- **Use:** Global policy framework covering evidence, safety, regulation, health-system integration and cross-sectoral value.
+- **Limitations:** A global strategy does not establish the safety, efficacy, regulation or implementation status of any particular practice or national health system.
+- **Review status:** Official publication page screened.
+
+### SRC-EPI-20261225-009 — WHO, *Global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034*
+- **Date:** 16 September 2026.
+- **Type:** WHO research-priority publication.
+- **URL:** https://www.who.int/publications/i/item/9789240124738
+- **Use:** Research-priority framework and WHO's reported estimate that traditional, complementary and integrative medicine receives less than 1% of global health research funding.
+- **Limitations:** The funding statement is global, not an Africa-specific estimate; detailed methods and underlying funding dataset require review.
+- **Review status:** Official publication page screened.
