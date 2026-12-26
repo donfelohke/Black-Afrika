@@ -771,3 +771,49 @@ The branches #222, #224, #225 and #226 were based on earlier mainline snapshots 
 - Proposed institutional instruments remain proposed until formally adopted.
 
 **Status:** all eight repository documentation surfaces have received the current communication-doctrine reference correction. Five Corpus research drafts and the above evidence/acceptance gates remain open.
+
+
+## Architecture alignment and implementation controls — 27 December 2026
+
+**Execution authority:** The owner has explicitly approved proceeding with necessary improvements across the eight-repository ecosystem. This authorises focused, reviewable changes; it does not ratify the proposed Corpus Charter, approve every open PR for merge, or waive repository-specific review and verification.
+
+### Governing architecture
+
+The [FELOH 347-Question Architecture Consolidation](../docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) is the consolidated discovery baseline. It establishes FELOH as an independently authored, African-centred body of work and preserves the distinct responsibilities of FELOH, WARENA, NAKEBUSEN, IKAI and GENJE ZA WARENA. It is not a ratified constitution, legal entity, implementation report or deployment claim.
+
+The governing relationship is:
+- **FELOH** — authorship, research, shared governance and intellectual integration.
+- **WARENA** — technical foundations, systems engineering and infrastructure.
+- **NAKEBUSEN** — commercial and community-facing enterprise; the only transaction point in this defined ecosystem relationship.
+- **IKAI** — reflective-computing and computational-mirror research.
+- **GENJE ZA WARENA** — creative, computational and embodied practice.
+- **Gallery** — asset provenance, rights, consent and publication governance as a specialist repository.
+
+The ecosystem remains a federated polyrepo. Do not create a monorepo, new organisation or additional repository without an evidence-backed need.
+
+### Communication and Design Doctrine
+
+The [FELOH Communication & Design Doctrine](../docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) is the shared owner-directed working standard for communication across the ecosystem. It consolidates six disciplines: Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication.
+
+Apply the shared message architecture: **Outcome → Mechanism → Evidence → Boundary.**
+
+Apply the ten communication acceptance tests: accuracy, clarity, credibility, differentiation, hierarchy, usability, accessibility, consistency, integrity and maintainability. Critical inaccuracies, unsupported material claims, misleading instructions, privacy/consent failures and false maturity claims block release.
+
+The doctrine does not replace specialist authority. NAKEBUSEN owns current service and customer-operation facts; WARENA owns engineering and operational records; IKAI owns research methods and evidence; GENJE owns creative records; Gallery owns asset rights and publication records; the website repository owns rendered copy, browser behaviour and deployment evidence.
+
+The doctrine remains an owner-directed working standard pending formal institutional ratification. Existing historical standards remain preserved and cross-referenced; do not silently delete or rewrite their provenance.
+
+### Implementation sequence and control
+
+1. Complete the path-level audit tracked by [Corpus issue #229](https://github.com/donfelohke/feloh-corpus/issues/229), including documentation, source/evidence, workflows, links, tests, licences, dependencies, security and preservation.
+2. Reconcile all live PRs by current head SHA, full diff, review, checks, dependency and overlap. Historical PR counts and snapshots must not be reused as current state.
+3. Apply focused, repository-specific changes in small branches and PRs. Update indexes and registers alongside substantive documents.
+4. Verify each change at the appropriate level: documentation validation, software tests, reproducibility, browser/accessibility acceptance, deployment, or human/domain review. Do not conflate these.
+5. Record exact PR, commit, workflow/check, evidence, limitations and remaining work. Preserve rollback and recovery paths.
+
+### Current limitations and non-claims
+
+The eight-repository inventory and recursive trees have been observed, but the full audit remains incomplete. Source-code and dependency review, licence-by-file review, vulnerability/secret review, full claim-level research traceability, live-browser accessibility and language acceptance, item-level Gallery rights review, and operational restore/reproducibility exercises must not be marked complete without evidence.
+
+This authorisation does not permit destructive history rewriting, unreviewed merges, changes to permissions/secrets/settings/branch protection, licence changes, publication of restricted assets or participant data, or deployment without the applicable release gate.
+
