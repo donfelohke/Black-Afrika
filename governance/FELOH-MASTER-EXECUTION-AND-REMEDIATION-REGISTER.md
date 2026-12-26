@@ -933,3 +933,43 @@ These issues remain open because their acceptance criteria are not all complete.
 - Public homepage extraction now shows “Independent work & collaboration”, states **ONLY NAKEBUSEN TRANSACTS commercially**, and says NAKEBUSEN does not offer braiding. The former independent-work M-PESA section is absent.
 - The public research.html route was not independently inspected through the available browser extraction. Its source, internal links and Pages build are verified; manual desktop/mobile/keyboard acceptance remains open.
 - Corpus PR #254 current exact head: `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1`; knowledge-base run 1106 and eight-repository link-integrity run 626 both passed. External URL audit was skipped.
+
+
+## Current publication and review refresh — 27 December 2026, 22:48 UTC
+
+This is the latest live snapshot and supersedes the previous one-open-PR count.
+
+### Current main heads
+
+| Repository | main HEAD |
+|---|---|
+| donfelohke | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` |
+| Website | `9dd21713b75880e853f3b4d2bc2cc9d36440deba` |
+| FELOH Corpus | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` |
+| WARENA | `3325e85d5a2b3ac02551e735237586a28a82e3be` |
+| IKAI | `7230f72036a20ef9a0431a85d6b452cb743929b3` |
+| NAKEBUSEN | `99695dc4746a35d575a212364ad69b77ae7ed56e` |
+| GENJE | `f36b7ef5783f52226a6ef86f448147898b7c8611` |
+| Gallery | `34dec4708950912b1c2f0ea8dbb713465684ea4b` |
+
+### Current open PR inventory
+
+A fresh per-repository query returns **two open drafts**: Website #373 and FELOH Corpus #254. The other six repositories return no open PRs. Four non-PR issues remain open: Website #187/#35 and Corpus #229/#78.
+
+| Repository | PR | Head SHA | Files | State | Exact-head verification | Disposition |
+|---|---:|---|---:|---|---|---|
+| Website | [#373](https://github.com/donfelohke/donfelohke.github.io/pull/373) | `47c7a6ee5206064485a9b5484b93fcb696196dd7` | 3 | Draft | Site checks PASS run 610; Pages validation PASS run 1426; static validation run 1729 in progress at snapshot | Fixes the Pages allowlist so research.html is staged, adds a regression test and sitemap entry. Owner review; then merge/deploy and verify the route. |
+| FELOH Corpus | [#254](https://github.com/donfelohke/feloh-corpus/pull/254) | `a3d89a7423fac1aad6a0a44ace5de3e97101b4a1` | 2 | Draft | Knowledge-base PASS run 1106; eight-repository local-link integrity PASS run 626; external audit skipped | Current master execution and PR-disposition register. Owner review remains. |
+
+### Website deployment state
+
+Website #369 and #371 are merged. NAKEBUSEN #87 is merged. Website Pages run #1424 passed validation, build and deploy on main commit `9dd21713b75880e853f3b4d2bc2cc9d36440deba`. Public homepage extraction now confirms the non-financial collaboration route, **ONLY NAKEBUSEN TRANSACTS**, and no braiding offer.
+
+A further publication gap was identified: the Pages workflow stages index.html but had omitted research.html. Website #373 adds the research page to the artifact, adds a regression test and updates the sitemap. The research route is not considered published until #373 merges and a post-merge Pages deployment succeeds.
+
+### Remaining gates
+
+- Review and merge Website #373 only after exact-head checks pass; verify the deployed /research.html route.
+- Review Corpus #254 and merge only after current-head checks pass.
+- Keep Website #187 open for real-browser desktop/mobile, keyboard/focus, EN/SW and accessibility acceptance.
+- Continue the recursive file-level audit, security/branch-rule review, WARENA reproducibility qualification, IKAI prototype validation, Gallery rights/consent review and source-level research verification.
