@@ -675,49 +675,101 @@ Profile PR #64 is merged, as recorded in the 26 December issue #229 execution up
 This authorisation permits focused implementation through reviewable branches and PRs. It does not mark the recursive audit complete, approve every open PR for merge, ratify the proposed Charter, clear Gallery assets, change payment arrangements, or establish live deployment or technical qualification. No history was rewritten, no repository was deleted, and no secrets, permissions, branch protections or deployment settings were changed.
 
 
-## Execution correction — post-merge state, 27 December 2026
+## Execution addendum — 27 December 2026, implementation tranche
 
-This dated correction supersedes the open-PR counts and pending-publication wording in earlier 27 December snapshots above. Those snapshots remain preserved as historical observations.
+**Status:** OWNER-AUTHORISED IMPLEMENTATION · PARTIALLY INTEGRATED · VERIFICATION CONTINUES
 
-### Latest integrated state
+This update reconciles the implementation activity after the authorisation recorded in [FELOH Execution Authorisation and Implementation Plan](FELOH-EXECUTION-AUTHORIZATION-AND-IMPLEMENTATION-PLAN-2026-12-27.md). It records merged work, superseded branches, the live PR inventory and remaining publication/qualification gates. It does not declare the portfolio transformation complete.
 
-The following additional work has since merged:
+### Integrated changes
 
-- Corpus #241 — canonical FELOH Communication & Design Doctrine.
-- Corpus #228 — initial master documentation gap register. Its scope is explicitly index-level and does not complete the recursive audit.
-- Corpus #231 — ChatGPT website/reference recovery register. Its 103 exact URL records are a partial recovery baseline, not an exhaustive conversation export or live link-health result.
-- WARENA #122, IKAI #88, NAKEBUSEN #84, Gallery #58, GENJE #85, website #366 and profile #66 — repository-specific communication doctrine applications.
-- Website #366 is merged at `86b03d331046924b39eeaa0ac57fc93e7d6da7c3`; exact-head static validation, site checks, and Pages validate/build/deploy jobs succeeded.
+| Repository | PR | Integrated change | Verification / boundary |
+|---|---:|---|---|
+| FELOH Corpus | #238 | Owner authorisation, architecture boundaries and dependency-ordered implementation plan | Knowledge-base and cross-repository link checks passed before merge |
+| FELOH Corpus | #239 | Current-mainline execution-register reconciliation | Knowledge-base and cross-repository link checks passed before merge |
+| WARENA | #121 | Reconciled WARENA roadmap with merged PR history, supersession decisions and qualification gaps | Documentation-baseline check passed |
+| IKAI | #87 | Current-mainline foundations-aware Compute Mirror dossier, six research records and navigation | Build and validation passed; deployment skipped |
+| NAKEBUSEN | #83 | Canonical Payments & Support record, customer safeguards and workflow assertions | Documentation-baseline check passed |
+| Gallery | #57 | Independent lifecycle, rights/consent and channel-specific publication state model | Documentation-baseline check passed; no asset approved |
+| GENJE | #84 | Replaced superseded WARENA XR PR link with canonical merged research record | Documentation-baseline check passed |
+| Profile | #65 | Updated public research highlights and replaced closed/superseded source links | Source targets verified; no CI workflow was returned |
+| Public website | #366 | Updated public IKAI highlight to passive-first Compute Mirror and corrected research/payment source links | Site, static validation and publication regression checks passed; merged 27 Dec |
 
-### Current open Corpus PR inventory
+### Superseded PR branches
 
-A refreshed direct GitHub query returned **six open Corpus PRs**:
+- Corpus #237 was closed after #239 integrated its execution-register addendum onto current main; the original branch was preserved.
+- IKAI #79 was closed after #87 integrated the Compute Mirror research onto current foundations.
+- Gallery #53 was closed after #57 carried the asset state model onto current main and preserved the navigation change from #56.
 
-- #240 — draft execution-register reconciliation (the branch is based on an earlier mainline snapshot and is not the preferred final integration path).
-- #222 — Johannesburg symposium / AU–REC governance research.
-- #224 — East Africa 2026 country evidence.
-- #225 — epistemic sovereignty and African knowledge systems.
-- #226 — AU institutional capacity and productive transformation.
-- #232 — Africa and the future international order; stacked on #226.
+No branch was force-pushed and no historical source record was deleted.
 
-All five research PRs remain drafts. #222, #224, #225 and #226 have stale/dirty base relationships; #232 depends on #226. Existing CI passes on their historical heads do not resolve base divergence or replace claim/source review. Integrate them serially onto current `main`, preserving source provenance and distinct research scope. Do not merge the stack as a batch.
+### Current open pull-request inventory — refreshed 27 December 2026
 
-### Supersession of PR #240
+A direct per-repository query after the integrations returned **seven open PRs** at this snapshot:
 
-This current-mainline correction is carried in a fresh branch based on the post-#228/#231/#241 mainline. It supersedes PR #240's earlier snapshot. PR #240 should be closed only after the replacement passes current-mainline checks and merges; preserve its branch and history.
+- **One execution-register reconciliation:** #242 (current-mainline replacement for the stale #240 branch snapshot).
+- **Five research drafts:** #222 (Johannesburg/AU–REC governance), #224 (East Africa country evidence), #225 (D-60 epistemic sovereignty), #226 (AU institutional capacity), and #232 (Africa and the international order, stacked on #226).
+- **No open PRs returned** for WARENA, GENJE, IKAI, NAKEBUSEN, Gallery, public website or founder profile.
 
-### Website publication status
+Corpus #228 (documentation gap register) and #231 (ChatGPT master website/reference link register) have since merged. #240's branch was advanced with an addendum but its PR head snapshot did not refresh; #242 carries the same reconciled register content onto a fresh branch from current `main`.
 
-The Pages workflow for website commit `86b03d331046924b39eeaa0ac57fc93e7d6da7c3` completed `validate`, `build` and `deploy` successfully. Current source `main/index.html` contains the passive-first Compute Mirror presentation and no longer contains the old M1/XR portfolio labels. However, the available public text extraction still returns older M1/XR content, and no clean real-browser session was available. Website issue #187 remains open. Do not mark live content or accessibility acceptance complete until the served page is checked in a real browser against the deployed commit.
+The five research drafts remain separate research workstreams. PR #232 depends on #226 and must be integrated only after the institutional-capacity dossier is reconciled. Do not flatten the research domains or merge the stacked PR out of order.
 
-### Continuing acceptance gates
+### Website publication boundary
 
-1. Complete recursive file-level audit across all eight repositories.
-2. Reconcile the five research drafts and their dependencies serially.
-3. Verify the live website in a clean browser, including mobile, keyboard and accessibility.
-4. Verify branch protections/security controls; status remains NOT VERIFIED.
-5. Produce actual WARENA reproducible build, backup/restore and host qualification evidence before capability claims.
-6. Preserve asset-specific Gallery consent and publication decisions; no bulk asset approval.
-7. Keep research, proposal, prototype, tested implementation and deployment labels distinct.
+PR #366 merged to the website's `main` branch on 27 December after exact-head static validation and publication regression tests passed. The Pages workflow's configured deployment trigger is a push to `main`, but a successful live deployment and browser acceptance have not yet been independently verified. Website issue #187 remains open for deployed-commit, clean-browser, responsive, keyboard and accessibility acceptance.
 
-**Status:** focused cross-repository implementation is materially integrated; recursive audit and several acceptance gates remain open.
+### Specialist maturity and remaining gates
+
+- **NAKEBUSEN:** the canonical owner-approved Buy Goods and independent-support instructions are now in docs/payments-and-support.md. The workflow validates the canonical record and keeps payment identifiers out of the service catalogue. No M-PESA API, STK push or automated verification is claimed.
+- **IKAI:** the foundations hierarchy and passive-first Compute Mirror research are integrated. CLASSIC mirror operation remains independent of digital power; A/B/C are distinct research architectures. No assembled prototype, calibrated pipeline, accuracy result or participant study is claimed.
+- **Gallery:** lifecycle, rights/consent and publication decision are separate. The manifest remains a candidate intake register; no asset was admitted or published by PR #57.
+- **WARENA:** the read-only GNU/MAVERIK archive metadata auditor remains the bounded executable demonstration. Original archive authentication, workstation qualification, Guix reproducibility, recovery tests and production deployments remain open.
+- **GENJE:** its creative authorship, movement research, notation interoperability and cultural/participant consent remain specialist authority. No parser, converter or production movement-capture pipeline is inferred.
+- **Profile:** current Compute Mirror and African Digital Sovereignty links now point to specialist source records rather than superseded PRs.
+
+### Programme-wide outstanding work
+
+1. Complete the recursive path-level audit of all eight repositories, including source/claim traceability, licences, dependency provenance, workflow semantics and historical branch/tag disposition.
+2. Reconcile the seven open Corpus drafts and their dependencies without flattening distinct research domains.
+3. Complete website issue #187's human acceptance on the deployed commit after any separately authorised publication.
+4. Inspect branch protections/security controls through an authorised route; previous branch-protection inspection returned 403 and remains NOT VERIFIED.
+5. Establish actual host/workload baselines and reproducible build/restore evidence before WARENA qualification claims.
+6. Keep Gallery rights and consent decisions asset-specific and keep all public claims within their evidence maturity.
+7. Keep proposed charters and frameworks labelled proposed until adopted through the proper authority.
+
+**Acceptance consequence:** this tranche integrates focused, reviewable changes across the specialist repositories. It does not complete the full portfolio audit, qualify untested systems, approve Gallery assets, ratify institutional instruments or establish a new live website deployment.
+
+
+### Communication-doctrine integration — 27 December 2026
+
+The shared [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) was merged in Corpus PR #241 after knowledge-base and eight-repository link checks passed. Repository-specific applications were then merged:
+
+- WARENA #122 — engineering and infrastructure claims remain evidence-linked; no deployment or qualification is inferred.
+- IKAI #88 — research remains distinct from validated product or prototype.
+- NAKEBUSEN #84 — customer communication and transaction boundaries remain specialist-owned.
+- Gallery #58 — asset rights, consent and channel-specific approval remain separate.
+- GENJE #85 — creative authorship, embodiment and cultural attribution remain specialist-owned.
+- Public website #366 — text-first public presentation, NAKEBUSEN conversion path and source-linked research claims; merge completed 27 Dec.
+- Founder profile #66 — distinct practices, evidence-linked highlights and no unsupported credentials or maturity claims.
+
+Each specialist application passed its repository's reported validation workflow. These merges establish documentation guidance, not policy ratification, asset clearance, public browser acceptance or new technical capability.
+
+
+### Canonical doctrine-link reconciliation — 27 December 2026
+
+After the shared doctrine and local applications merged, a follow-up consistency pass replaced temporary feature-branch links with the canonical Corpus `main` URL in the root README, documentation index and local application record for each affected repository:
+
+| Repository | PR | Result |
+|---|---:|---|
+| WARENA | #123 | Merged; documentation-baseline passed |
+| GENJE | #86 | Merged; documentation-baseline passed |
+| IKAI | #89 | Merged; build and validation passed; deployment skipped |
+| NAKEBUSEN | #85 | Merged; documentation-baseline passed |
+| Gallery | #59 | Merged; documentation-baseline passed |
+| Public website | #367 | Merged; source validation and publication regression passed; deploy/build skipped for documentation-only changes |
+| Founder profile | #67 | Merged; local documentation-link validation passed |
+
+This is a navigation-integrity correction only. The shared doctrine remains an owner-directed working standard pending formal institutional ratification. Specialist repositories remain authoritative for their facts and decisions. No content maturity, product capability, rights clearance or policy status changed.
+
+**Verification boundary:** checks were inspected on the exact PR heads before merge. This does not establish a new Pages deployment or live browser acceptance; website issue #187 remains open.
