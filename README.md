@@ -135,3 +135,5 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 - [Country and Continental Implementation Tracker](docs/world-africa-today/AFRICA-2026-COUNTRY-AND-IMPLEMENTATION-TRACKER.md) — 55 AU Member State intake matrix and continental delivery tracker; all country rows begin NOT ASSESSED until country-specific evidence is collected.
 - **Evidence boundary:** IMF and World Bank growth estimates are retained separately; institutional announcements and targets are not treated as disbursements or outcomes; country conditions are not inferred from regional averages; outbreak status is tied to dated source cut-offs.
 - Status: YEAR-END SOURCE-LED SYNTHESIS / INITIAL REVIEW; not a complete country audit or official AU performance assessment.
+
+- [Johannesburg Declaration and AU–REC Governance Research](docs/JOHANNESBURG-DECLARATION-AND-AU-RECS-GOVERNANCE-RESEARCH-2026-12-24.md) — source-bounded record of the 4th African Union Studies Annual Symposium, its institutional context, peace financing, African philanthropy and early-warning themes. **The announced Declaration's primary text has not yet been acquired; no clauses are attributed to it.**
