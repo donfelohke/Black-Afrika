@@ -875,26 +875,54 @@ A fresh public-page text extraction still returned the older **Mirror M1** card.
 **Final status:** the approved documentation and research integration tranche is merged across the eight repositories and the open-PR queue is clear. The full portfolio audit and the gates above remain in progress.
 
 
-## Live eight-repository inventory — 27 December 2026, 22:46 UTC
+## Live eight-repository inventory and execution gates — 27 December 2026
 
-All eight repositories use `main` as their default branch. Current heads:
+This section is the current execution snapshot and supersedes earlier current-state counts and membership lists. Earlier dated inventories remain historical evidence, not live instructions.
 
-| Repository | Current main HEAD |
+### Eight-repository inventory
+
+All eight owned repositories use `main` as the default branch:
+
+| Repository | Current open PRs |
 |---|---|
-| [donfelohke](https://github.com/donfelohke/donfelohke) | `9b0d137fd75acbd46b59c984b70cc1ace3e416bc` |
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | `9dd21713b75880e853f3b4d2bc2cc9d36440deba` |
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | `d2d7c6587ecd9c9a51bd565eac65d989799b9b7f` |
-| [WARENA](https://github.com/donfelohke/WARENA) | `3325e85d5a2b3ac02551e735237586a28a82e3be` |
-| [Ikai](https://github.com/donfelohke/Ikai) | `7230f72036a20ef9a0431a85d6b452cb743929b3` |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | `99695dc4746a35d575a212364ad69b77ae7ed56e` |
-| [Genje](https://github.com/donfelohke/Genje) | `f36b7ef5783f52226a6ef86f448147898b7c8611` |
-| [Gallery](https://github.com/donfelohke/Gallery) | `34dec4708950912b1c2f0ea8dbb713465684ea4b` |
+| [Website](https://github.com/donfelohke/donfelohke.github.io) | [#372 — Research Atlas architecture extension](https://github.com/donfelohke/donfelohke.github.io/pull/372) |
+| [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) | [#255 — current register reconciliation](https://github.com/donfelohke/feloh-corpus/pull/255) |
+| [WARENA](https://github.com/donfelohke/WARENA) | None |
+| [GENJE](https://github.com/donfelohke/Genje) | None |
+| [IKAI](https://github.com/donfelohke/Ikai) | None |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | None |
+| [Gallery](https://github.com/donfelohke/Gallery) | None |
+| [Founder profile](https://github.com/donfelohke/donfelohke) | None |
 
-### Current open PRs
+**Current total: two open PRs across eight repositories.** Corpus #254 is closed as superseded by #255; Website #371 is merged and #370 is closed as superseded.
 
-| Repository | PR | State | Head / verification |
-|---|---:|---|---|
-| Website | [#372 — deepen FELOH Research Atlas](https://github.com/donfelohke/donfelohke.github.io/pull/372) | Draft | `0b07081c8d1c1237dc523803f0a7a785d46a3c7e`; mergeable; three PR workflows were in progress at snapshot. |
-| FELOH Corpus | This register refresh | Draft | Replaces stale PR #254 inventory; self-updating branch. |
+### Exact-head verification observed
 
-The other six repositories returned no open PRs. Website #371 and #369 are merged; Website #370 is closed. The prior Corpus register PR #254 is superseded by this refresh. No blanket merge approval is implied.
+- Website #372 head `0b07081c8d1c1237dc523803f0a7a785d46a3c7e`: Site checks, static site validation and GitHub Pages PR validation all completed successfully. The PR remains draft and unmerged. These PR checks do not constitute post-merge deployment or browser acceptance.
+- Corpus #255: Knowledge base documentation validation passed on the observed head. Ecosystem link integrity baseline was still in progress at the latest observation. Re-fetch both checks after this register update because this commit changes the PR head.
+- No unresolved inline review threads were returned for #255 or #372 at the latest inspection.
+
+### Current programme issues
+
+Four programme/acceptance issues remain open:
+
+- Website #187 — deployed-page and real-browser acceptance.
+- Website #35 — public website audit and implementation.
+- Corpus #229 — recursive file-level documentation, workflow and evidence audit.
+- Corpus #78 — coordinated ecosystem revamp programme.
+
+Do not close these issues based on repository inventory or documentation updates alone. Preserve each issue's acceptance criteria and evidence.
+
+### Remaining gates and explicit non-claims
+
+1. Complete Corpus #255 exact-head documentation and link-integrity checks; review the refreshed records and integrate only after both pass.
+2. Review Website #372's source and checks; if integrated, separately verify post-merge Pages deployment and the public `research.html` route.
+3. Complete Website #187 desktop/mobile, keyboard/focus, EN/SW, accessibility and customer-handoff acceptance against an identified deployed commit.
+4. Continue Corpus #229's path-level audit across all eight repositories. Tree enumeration and index checks do not equal recursive content review.
+5. Verify effective branch rules/security controls through an authorised route; do not infer settings from a protected-branch flag.
+6. Retain WARENA reproducibility/restore qualification, IKAI prototype/optical validation, Gallery asset-specific rights and consent, and research source-level verification as outstanding until evidence exists.
+7. Keep the proposed FELOH institutional charter and Communication & Design Doctrine's formal ratification status distinct from owner approval and working-standard publication.
+
+**Commercial boundary:** independent-work correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS.**
+
+**Status:** Research Atlas initial integration is merged; its architecture extension is under review. The Corpus register refresh is under validation. No full portfolio audit, browser acceptance, security assurance, technical qualification, research validation or institutional ratification is claimed.
