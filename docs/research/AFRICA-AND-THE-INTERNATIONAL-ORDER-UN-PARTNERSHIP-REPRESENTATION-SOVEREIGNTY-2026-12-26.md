@@ -241,6 +241,49 @@ A stronger UN–Africa relationship should therefore be judged by measurable inc
 
 **The objective is not an Africa isolated from the world. It is an Africa able to cooperate without surrendering the authority to define, finance and evaluate its own priorities.**
 
+## 12. Historical justice, slavery and reparatory justice: General Assembly resolution 80/250
+
+### Adopted text and vote
+
+On 25 March 2026, the General Assembly adopted resolution **A/RES/80/250**, *Declaration of the Trafficking of Enslaved Africans and Racialized Chattel Enslavement of Africans as the Gravest Crime Against Humanity*. Ghana led the initiative. The recorded vote was **123 in favour, 3 against and 52 abstentions** [SRC-UNAFR-20261227-001; SRC-UNAFR-20261227-002].
+
+The operative text is specific. Paragraph 2 declares the trafficking of enslaved Africans and racialized chattel enslavement of Africans to be **“the gravest crime against humanity.”** Paragraph 3 explains the declaration by reference to the historical rupture, scale, duration, systemic character, brutality and enduring consequences of the system. The resolution also condemns the transatlantic slave trade and slavery as an inhumane and enduring injustice. The formal title and operative wording should be used rather than paraphrases that imply a different legal formula.
+
+### Reparatory justice and continuing barriers
+
+The resolution moves beyond remembrance. Among other provisions, it:
+
+- recognises the profound and continuing impacts of slavery, colonialism, racial discrimination and neo-colonialism on Africans and people of African descent;
+- affirms the importance of addressing historical wrongs through justice, human rights, dignity and healing;
+- describes reparations claims as a concrete step towards remedying historical wrongs;
+- calls for inclusive, good-faith dialogue on reparatory justice, including apology, restitution, compensation, rehabilitation, satisfaction, guarantees of non-repetition and changes to laws, programmes and services addressing racism and systemic discrimination;
+- invites the African Union, CARICOM, the Organization of American States and other regional organisations to collaborate on dialogue, cooperation and action;
+- requests a Secretary-General report on implementation for the General Assembly's eighty-second session [SRC-UNAFR-20261227-001].
+
+In his remarks at the 25 March commemoration, Secretary-General António Guterres said: **“Now we must remove the persistent barriers that prevent so many people of African descent from exercising their rights and realizing their potential.”** The full transcript places this call alongside systemic racism, reparatory justice and inclusive development [SRC-UNAFR-20261227-003].
+
+The resolution therefore creates a useful framework for connecting historical recognition with present-day questions: access to rights, wealth and land, education, employment, cultural restitution, political participation, institutional discrimination, development finance and the continuing distribution of economic power. Those connections require specific country-level evidence; the resolution does not itself prove the scale or cause of every contemporary disparity.
+
+### Legal character and limits
+
+This is a General Assembly resolution, not a judgment of an international court, a treaty, or a domestic reparations statute. The UN explains that General Assembly resolutions generally express the views of Member States and provide policy recommendations; their legal effect depends on the nature of the particular resolution. Article 10 of the UN Charter authorises the Assembly to make recommendations [SRC-UNAFR-20261227-004].
+
+Accordingly, A/RES/80/250 is a significant political and normative act of recognition, but it should not be described as automatically creating an enforceable individual right to compensation, a binding reparations fund, a quantified state debt, or a judicial finding against a particular state. Its recognition of jus cogens in paragraph 4 is the Assembly's adopted position in this resolution; it is not a substitute for careful legal analysis of the content, scope, attribution, temporal application and remedies of relevant international law.
+
+The recorded vote also matters. The 123 affirmative votes represent a substantial majority, but the three negative votes and 52 abstentions show that the text did not achieve unanimity. The explanations of vote include legal objections to ranking one historical crime above others. These objections should be recorded and assessed, not used to erase the resolution's adoption or the historical specificity of racialized chattel enslavement [SRC-UNAFR-20261227-002].
+
+### Research implications and follow-up
+
+For African-centred research, the resolution is a new primary institutional source across the programmes **BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA**:
+
+1. **Historical reconstruction:** connect the trafficking and enslavement systems to African polities, communities, resistance, demographic disruption, extraction and global political economy using archival, archaeological, oral-history and scholarly evidence.
+2. **Continuities and transformation:** investigate how colonial rule, racialised property and labour regimes, discriminatory law, capital accumulation and postcolonial institutions shaped later conditions. Avoid assuming a single uniform causal pathway across African countries and diasporic communities.
+3. **Reparatory justice:** compare proposed forms of redress—apology, restitution of cultural property, compensation, rehabilitation, satisfaction, guarantees of non-repetition and institutional reform—against legal basis, affected communities' priorities, feasibility and measurable outcomes.
+4. **African and diaspora coordination:** track Ghana's diplomatic initiative, AU positions, the AU Decade of Reparations, CARICOM work and cooperation with other regional bodies. Do not treat one state's position as an adopted continental position unless an AU instrument confirms it.
+5. **Implementation monitoring:** track Member State responses, the Secretary-General's requested report, education and memorialisation programmes, restitution actions, legislative changes, funding and independent evaluation.
+
+**Research status:** SOURCE-VERIFIED INSTRUMENT AND ADOPTION / INITIAL ANALYTICAL UPDATE. This addition does not constitute a completed history of slavery, a legal opinion on individual reparations claims, a quantified reparations assessment or evidence that implementation has occurred.
+
 ## Sources and evidence controls
 
 The canonical source and claim records are maintained in [source-register.md](../source-register.md) and [claim-register.md](../claim-register.md). Source records describe the level of review actually completed. Official announcements are not treated as independent outcome evaluations. The CNBC Africa article is treated as attributed commentary; its statistics are not independently verified merely by being repeated in the article.
