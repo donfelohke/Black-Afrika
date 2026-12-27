@@ -962,3 +962,36 @@ These records support the initial D-60 synthesis [Epistemic Sovereignty: Colonia
 - **Use:** Research-priority framework and WHO's reported estimate that traditional, complementary and integrative medicine receives less than 1% of global health research funding.
 - **Limitations:** The funding statement is global, not an Africa-specific estimate; detailed methods and underlying funding dataset require review.
 - **Review status:** Official publication page screened.
+
+
+### SRC-UNAFR-20261227-001 — UN General Assembly resolution A/RES/80/250
+- **Date:** Adopted 25 March 2026; document dated 26 March 2026.
+- **Type:** Primary UN General Assembly resolution, 80th session, agenda item 119.
+- **URL:** https://digitallibrary.un.org/record/4107547/files/A_RES_80_250-EN.pdf
+- **Use:** Exact title, operative paragraphs, declaration concerning the trafficking of enslaved Africans and racialized chattel enslavement, reparatory-justice provisions, regional cooperation and requested Secretary-General report.
+- **Limitations:** Establishes the text adopted by the General Assembly; it is not a judicial judgment, a treaty, a domestic statute or proof of implementation or individual compensation entitlement.
+- **Review status:** Official resolution text and operative paragraphs screened.
+
+### SRC-UNAFR-20261227-002 — UN, 2026 Remembrance Programme and General Assembly observance
+- **Date:** 25 March 2026.
+- **Type:** Official UN observance page and institutional account of the adoption and recorded vote.
+- **URL:** https://www.un.org/en/rememberslavery/observance/2026
+- **Use:** Adoption context, Ghana's leadership, vote count (123 in favour, 3 against, 52 abstentions) and the UN's description of the 2026 observance.
+- **Limitations:** Institutional summary; the adopted resolution remains the controlling source for exact legal wording.
+- **Review status:** Official UN page screened.
+
+### SRC-UNAFR-20261227-003 — UN Transcripts, General Assembly 80th session, 75th plenary meeting
+- **Date:** 25 March 2026.
+- **Type:** Official meeting transcript.
+- **URL:** https://transcripts.un.org/en/ga/80/75
+- **Use:** Secretary-General António Guterres's remarks on persistent barriers preventing people of African descent from exercising their rights and realizing their potential; meeting context and explanations of vote.
+- **Limitations:** Transcript records attributed remarks and interventions; it is not itself an adopted legal instrument or independent outcome evaluation.
+- **Review status:** Official transcript searched and relevant passage screened.
+
+### SRC-UNAFR-20261227-004 — UN Charter, Article 10 and UN guidance on General Assembly resolutions
+- **Date:** Charter adopted 1945; UN guidance last updated 23 July 2026.
+- **Type:** Primary UN Charter text and UN Secretariat guidance.
+- **URL:** https://www.un.org/en/about-us/un-charter/chapter-4%20 · https://ask.un.org/faq/15010
+- **Use:** General Assembly recommendation-making power and caution that the legal effect of a resolution depends on its nature.
+- **Limitations:** Article 10 and general guidance do not resolve every question about the legal effects of a particular resolution or customary international law.
+- **Review status:** Official Charter provision and UN Secretariat guidance screened.
