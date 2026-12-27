@@ -260,7 +260,7 @@ The resolution moves beyond remembrance. Among other provisions, it:
 - invites the African Union, CARICOM, the Organization of American States and other regional organisations to collaborate on dialogue, cooperation and action;
 - requests a Secretary-General report on implementation for the General Assembly's eighty-second session [SRC-UNAFR-20261227-001].
 
-In his remarks at the 25 March commemoration, Secretary-General António Guterres said: **“Now we must remove the persistent barriers that prevent so many people of African descent from exercising their rights and realizing their potential.”** The full transcript places this call alongside systemic racism, reparatory justice and inclusive development [SRC-UNAFR-20261227-003].
+In his remarks at the 25 March commemoration, Secretary-General António Guterres said: **“Now we must remove the persistent barriers that prevent so many people of African descent from exercising their rights and realizing their potential.”** The Secretary-General's published statement places this call alongside systemic racism, reparatory justice and inclusive development [SRC-UNAFR-20261227-003]. The UN's automatically generated meeting transcript is useful for navigation but is not an official record [SRC-UNAFR-20261227-005].
 
 The resolution therefore creates a useful framework for connecting historical recognition with present-day questions: access to rights, wealth and land, education, employment, cultural restitution, political participation, institutional discrimination, development finance and the continuing distribution of economic power. Those connections require specific country-level evidence; the resolution does not itself prove the scale or cause of every contemporary disparity.
 
