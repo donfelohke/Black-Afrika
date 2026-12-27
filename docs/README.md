@@ -29,6 +29,10 @@
 
 - [Africa and the International Order — UN–Africa Partnership, Representation and Sovereignty](research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — updated with UN General Assembly resolution A/RES/80/250, the 25 March 2026 vote, the Secretary-General's remarks, reparatory-justice provisions, legal-effect limits and implementation research questions. **SOURCE-VERIFIED INSTRUMENT / INITIAL ANALYTICAL UPDATE; implementation not assumed.**
 
+## Repository discovery metadata · 27 December 2026
+
+- [FELOH Repository Metadata Standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — owner-approved descriptions and differentiated topic proposals for all eight public repositories. **SPECIFICATION RECORDED; GitHub repository settings not yet applied because the connected integration does not expose Administration-write operations.**
+
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
