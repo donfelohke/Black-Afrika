@@ -980,13 +980,21 @@ These records support the initial D-60 synthesis [Epistemic Sovereignty: Colonia
 - **Limitations:** Institutional summary; the adopted resolution remains the controlling source for exact legal wording.
 - **Review status:** Official UN page screened.
 
-### SRC-UNAFR-20261227-003 — UN Transcripts, General Assembly 80th session, 75th plenary meeting
+### SRC-UNAFR-20261227-003 — UN Secretary-General, remarks on the International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade
 - **Date:** 25 March 2026.
-- **Type:** Official meeting transcript.
+- **Type:** Official statement published by the UN Secretary-General's office.
+- **URL:** https://www.un.org/sg/en/content/sg/statements/2026-03-25/secretary-generals-remarks-the-international-day-of-remembrance-of-the-victims-of-slavery-and-the-transatlantic-slave-trade
+- **Use:** Authoritative published text of António Guterres's remarks, including the call to remove persistent barriers preventing people of African descent from exercising their rights and realizing their potential.
+- **Limitations:** Records the Secretary-General's attributed position and call to action; it does not quantify the barriers or establish the effectiveness of policy responses.
+- **Review status:** Official UN statement screened.
+
+### SRC-UNAFR-20261227-005 — UN Transcripts, General Assembly 80th session, 75th plenary meeting
+- **Date:** 25 March 2026.
+- **Type:** Automatically generated meeting transcript / navigation aid.
 - **URL:** https://transcripts.un.org/en/ga/80/75
-- **Use:** Secretary-General António Guterres's remarks on persistent barriers preventing people of African descent from exercising their rights and realizing their potential; meeting context and explanations of vote.
-- **Limitations:** Transcript records attributed remarks and interventions; it is not itself an adopted legal instrument or independent outcome evaluation.
-- **Review status:** Official transcript searched and relevant passage screened.
+- **Use:** Speaker sequencing, meeting context and locating interventions and explanations of vote.
+- **Limitations:** The transcript service explicitly states that its speech-recognition transcripts are not official records or official UN documents. Use the published Secretary-General statement and adopted resolution as primary sources.
+- **Review status:** Relevant passages screened; not treated as an authoritative transcript.
 
 ### SRC-UNAFR-20261227-004 — UN Charter, Article 10 and UN guidance on General Assembly resolutions
 - **Date:** Charter adopted 1945; UN guidance last updated 23 July 2026.
