@@ -907,3 +907,18 @@ These claims are bounded to the sources and screening levels recorded below. The
 - **Rationale:** This is a synthesis and normative research position, not a verbatim statement from a single source.
 - **Scope/limits:** The appropriate evidence standard varies across empirical, historical, legal, ethical, cultural and spiritual questions.
 - **Next check:** Test the framework against one empirical, one historical and one community-governance case study.
+
+
+### CLM-UNAFR-20261227-001 — General Assembly adoption of resolution 80/250
+- **Claim:** On 25 March 2026, the UN General Assembly adopted A/RES/80/250, declaring the trafficking of enslaved Africans and racialized chattel enslavement of Africans to be “the gravest crime against humanity”; the recorded vote was 123 in favour, 3 against and 52 abstentions.
+- **Sources:** SRC-UNAFR-20261227-001–002.
+- **Editorial status:** VERIFIED AGAINST THE ADOPTED UN TEXT AND OFFICIAL UN ADOPTION SUMMARY.
+- **Scope/limits:** Quote the adopted wording precisely. The resolution does not by itself establish a court judgment, binding individual compensation entitlement or completed implementation.
+- **Next check:** Track Member State implementation and the Secretary-General's report requested for the General Assembly's eighty-second session.
+
+### CLM-UNAFR-20261227-002 — Secretary-General's call to remove barriers affecting people of African descent
+- **Claim:** At the 25 March 2026 General Assembly commemoration, Secretary-General António Guterres called for the removal of persistent barriers preventing people of African descent from exercising their rights and realizing their potential.
+- **Sources:** SRC-UNAFR-20261227-003.
+- **Editorial status:** VERIFIED AS AN ATTRIBUTED STATEMENT IN THE OFFICIAL UN TRANSCRIPT.
+- **Scope/limits:** This records the Secretary-General's statement; it does not quantify the barriers or establish the effectiveness of any policy response.
+- **Next check:** Identify measurable national and regional indicators for rights, participation, discrimination and inclusive development.
