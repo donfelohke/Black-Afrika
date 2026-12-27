@@ -56,6 +56,8 @@ Research claims must retain sources, dates, methods, confidence and limitations.
 | Principle | Practice | Responsibility | Canonical repository |
 |---|---|---|---|
 | **GRACE** | **NAKEBUSEN · ROOT** | Loc care, beauty, heritage and enterprise | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) |
+
+NAKEBUSEN's destination-area research is maintained in its specialist repository: [Malel local-area access and walk-in directory](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). The specialist record distinguishes verified business/map listings from provisional walking radii and transport estimates.
 | **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering and infrastructure | [WARENA](https://github.com/donfelohke/WARENA) |
 | **GLORY** | **GENJE / GENJENESS · EXPRESSION** | Creative authorship, sound and movement | [GENJE](https://github.com/donfelohke/Genje) |
 
