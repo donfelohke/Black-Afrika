@@ -27,20 +27,28 @@ FELOH communication must:
 
 "Show" does not mean avoiding explanation. Demonstration earns attention; precise explanation makes the demonstration useful.
 
-## 2. Six connected disciplines
+## 2. Six connected copy disciplines
 
-These disciplines have different jobs but share one editorial foundation.
+These six disciplines are the named production domains requested for FELOH. They have different jobs but share one editorial foundation and the same evidence, identity and accessibility rules.
 
 | Discipline | Primary responsibility | Reader or user outcome |
 |---|---|---|
-| **Designcopy** | Language as visual design, hierarchy and interaction | Understand what matters, where to look and what can be done. |
-| **Techcopy** | Translate technical capability into human and operational value | Understand what a system enables, how it works and why it matters. |
-| **Technical communication** | Maintain accurate, structured, usable technical knowledge | Inspect, operate, reproduce, test and maintain the work. |
-| **Adcopy** | Communicate positioning, value and a relevant offer | Understand why an offer matters and how to respond. |
-| **UX microcopy** | Guide interaction and reduce uncertainty at the point of use | Complete the next step with confidence and without avoidable friction. |
-| **Research communication** | Present questions, methods, evidence, findings and uncertainty | Evaluate the reasoning and trace claims to their sources. |
+| **Designcopy** | Language as visual design, hierarchy, interface structure and interaction | Understand what matters, where to look and what can be done. |
+| **Techcopy** | Translate technical capability into human, operational and engineering value | Understand what a system enables, how it works, how to inspect it and where it stops. |
+| **Webcopy** | Compose audience-led pages, navigation, search snippets and web journeys | Find the right information, trust its scope and take the correct next step. |
+| **Adcopy** | Communicate positioning, value and a relevant, truthful offer | Understand why an offer matters and how to respond without being misled. |
+| **Brandcopy** | Express identity, promise, principles, distinctions and voice consistently | Recognise what the practice stands for through specific conduct and evidence. |
+| **Creative copy** | Give authored sound, code, movement, performance and cultural work an accurate expressive frame | Encounter the work, understand its context and recognise authorship and provenance. |
 
-Webcopy is the application of these disciplines to web journeys, pages, search snippets and conversion paths; it is not a separate institutional voice.
+### Cross-cutting communication modes
+
+These remain essential specialist modes; they support the six disciplines rather than replacing the six-part copy taxonomy:
+
+- **Technical communication:** structured knowledge that helps people inspect, operate, reproduce, test and maintain work.
+- **UX microcopy:** interaction language that guides a user and reduces uncertainty at the point of use.
+- **Research communication:** questions, methods, evidence, findings, attribution and uncertainty presented for evaluation.
+
+A single artefact may use several disciplines and modes. Name the primary job first; do not force every artefact into one exclusive category.
 
 ## 3. Three foundations: content, audience and voice
 
@@ -152,7 +160,52 @@ A README should answer:
 
 Do not use "production-ready", "secure", "high-performance", "fully automated", "industry-leading" or "works everywhere" without scoped, reproducible evidence.
 
-## 8. Technical communication: make knowledge reusable
+
+## 8. Webcopy: make the journey legible
+
+Webcopy is the audience-facing application of the shared doctrine across websites, landing pages, service pages, research indexes, repository directories, search snippets and calls to action.
+
+Requirements:
+- Identify the audience and the task each page serves; do not make one page speak to everyone at once.
+- Make the page promise, scope, proof and next action visible without requiring a reader to decode internal project language.
+- Keep navigation, page titles, headings, metadata and link labels consistent with the actual destination.
+- Put high-consequence information—price, eligibility, location, limitations, privacy, payment, booking and maturity—where the decision occurs.
+- Design for mobile reading, semantic structure, keyboard use, readable contrast and clear focus.
+- Do not use visual assets, testimonials, social proof, analytics or remote dependencies unless the relevant project has explicitly approved them and the evidence/rights gates are met.
+- Keep search snippets accurate; do not optimise for a promise the page does not fulfil.
+
+A web page is not successful because it looks polished. Validate the route, content, links, accessibility, responsive behaviour and actual next step.
+
+## 9. Brandcopy: make identity recognisable through conduct
+
+Brandcopy expresses the FELOH canon and each practice's distinct promise. It is not a layer of adjectives, slogans or visual styling detached from the work.
+
+Requirements:
+- Preserve the identity architecture: **GRACE = NAKEBUSEN; GRIT = WARENA; GLORY = GENJE / GENJENESS**.
+- Keep FELOH as the human author and connecting identity, not a fourth practice.
+- Keep IKAI as research/integration, FELOH Corpus as shared governance and Gallery as asset governance.
+- Preserve the commercial boundary: **ONLY NAKEBUSEN TRANSACTS**.
+- Use the approved vocabulary, naming, voice and visual rules; label authored interpretations as authored interpretations rather than universal linguistic facts.
+- Demonstrate the brand through actual service conduct, engineering choices, research methods, creative work, consent and accountability.
+- Avoid generic luxury clichés, empty innovation language, cultural flattening and unsupported claims of superiority.
+
+Brand consistency is measured by accurate distinctions and repeated conduct—not by repeating a tagline everywhere.
+
+## 10. Creative copy: frame the authored work
+
+Creative copy applies to music, sound, Genge and E-Genge, livecoding, audiovisual work, choreography, movement research, notation, performance and creative experiments.
+
+Requirements:
+- Name the medium, form, context and actual work; do not replace them with generic claims about creativity or disruption.
+- Credit creators, performers, composers, choreographers, notators, collaborators and source communities accurately.
+- Distinguish concept, research, work in progress, rehearsal, recording, public performance and released work.
+- Preserve cultural specificity and attribution; do not claim a single uniform African tradition, direct descent or uninterrupted continuity without evidence.
+- Record rights, permissions, consent, provenance and publication scope before public release.
+- Use expressive language to deepen the reader's encounter with the work, not to imply an event, audience, collaborator or achievement that did not occur.
+
+Creative expression remains authored human work. Technology may enable or document it; it does not become the author by default.
+
+## 11. Technical communication: make knowledge reusable
 
 Technical documentation should be organised around reader intent. Use the Diátaxis distinction where appropriate:
 
@@ -165,7 +218,7 @@ Examples must state versions, dependencies, environment, privileges and expected
 
 Case studies should use: **Context → Role → Constraints → Decisions → Work → Artifact → Verification → Maturity → Learning / Open questions.** Attribute upstream work and collaborators. Quantitative claims require definitions, measurement periods, methods and sources.
 
-## 9. Adcopy and commercial communication: make value actionable
+## 12. Adcopy and commercial communication: make value actionable
 
 Advertising must communicate a real offer to a relevant audience. It must not invent scarcity, guarantees, customers, testimonials, credentials, partnerships, availability or outcomes.
 
@@ -181,7 +234,7 @@ Calls to action must describe a real next step. Avoid generic "Learn More" where
 
 **Commercial boundary: ONLY NAKEBUSEN TRANSACTS.** WARENA provides capability; IKAI remains research; GENJE is creative expression; the Corpus is not a booking, checkout or payment interface. Voluntary support for independent works is distinct from payment for services.
 
-## 10. UX microcopy: remove avoidable friction
+## 13. UX microcopy: remove avoidable friction
 
 Microcopy should anticipate hesitation at the point it occurs.
 
@@ -199,7 +252,7 @@ Example patterns:
 - Prefer **"Review service scope"** to a vague **"Learn more"**.
 - Prefer **"Keep editing"** to an ambiguous cancellation label when that is the actual action.
 
-## 11. Research communication: make evidence accessible
+## 14. Research communication: make evidence accessible
 
 Research communication must preserve the distinction between source, fact, interpretation, opinion, testimony, hypothesis, proposal, implementation and unknown.
 
@@ -207,7 +260,7 @@ Use the Corpus evidence and provenance standards. Cite primary sources where ava
 
 For claims and public-facing summaries, use the existing claim-status vocabulary and provenance records. Do not force a single evidence hierarchy onto every discipline: standards, source code, tests, measurements, testimony and historical records establish different kinds of propositions.
 
-## 12. Claim maturity and proof rules
+## 15. Claim maturity and proof rules
 
 Keep claim status separate from implementation maturity.
 
@@ -217,7 +270,7 @@ Keep claim status separate from implementation maturity.
 
 A successful CI run proves only the checks it ran. A merged PR proves a source change entered a branch. A deployment workflow proves that workflow reported a deployment. None alone proves usability, accessibility, security, production readiness or user outcomes. State what was checked, where, when and with what limitations.
 
-## 13. Integrated production workflow
+## 16. Integrated production workflow
 
 1. **Research:** understand the subject, sources, evidence, context and constraints.
 2. **Audience:** identify readers, users, operators, buyers and their tasks.
@@ -230,7 +283,7 @@ A successful CI run proves only the checks it ran. A merged PR proves a source c
 
 Communication participates in discovery and architecture; it is not deferred until release.
 
-## 14. FELOH ecosystem application
+## 17. FELOH ecosystem application
 
 | Domain / repository | Communication priority | Authority boundary |
 |---|---|---|
@@ -244,7 +297,7 @@ Communication participates in discovery and architecture; it is not deferred unt
 
 Shared doctrine is referenced by specialist repositories; it does not duplicate their source records or override their facts.
 
-## 15. Quality and release acceptance
+## 18. Quality and release acceptance
 
 Review each substantial communication artefact against these tests:
 
@@ -261,7 +314,7 @@ Review each substantial communication artefact against these tests:
 
 Critical factual inaccuracies, unsupported material claims, misleading instructions, privacy or consent failures and false maturity claims are release blockers—not cosmetic defects.
 
-## 16. Governance, status and maintenance
+## 19. Governance, status and maintenance
 
 This document is an owner-directed working standard. Its publication does not itself ratify the FELOH Corpus Charter or convert every proposed companion document into binding policy. Formal institutional adoption must be recorded through the Corpus governance process with approving authority, scope, version and effective date.
 
@@ -273,7 +326,7 @@ Until then:
 
 Changes to shared identity, commercial boundaries, technical claims policy or institutional authority require focused review and provenance. Preserve dated source documents and mark superseded material rather than silently rewriting history.
 
-## 17. Reference lineage
+## 20. Reference lineage
 
 This doctrine consolidates and supersedes overlapping guidance; it does not erase historical records:
 
@@ -294,4 +347,4 @@ External examples and articles are references, not endorsements or evidence that
 
 ---
 
-**Revision record:** 2026-12-27 — consolidated six communication disciplines, shared foundations, outcome/mechanism/evidence messaging, audience routing, technical and research proof rules, commercial boundaries, quality gates and governance status.
+**Revision record:** 2026-12-29 — clarified the six named copy disciplines (Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy); retained technical communication, UX microcopy and research communication as cross-cutting modes; strengthened web journey, brand integrity and creative provenance requirements. The doctrine remains an owner-directed working standard pending formal Corpus ratification.
