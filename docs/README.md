@@ -18,7 +18,7 @@
 
 ## Communication and design doctrine · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — consolidated framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; defines shared content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, production workflow, specialist authority boundaries and quality acceptance. **OWNER-DIRECTED WORKING STANDARD; formal institutional ratification pending.**
+- [FELOH Communication & Design Doctrine](FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — consolidated framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy; Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes; defines shared content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, production workflow, specialist authority boundaries and quality acceptance. **OWNER-DIRECTED WORKING STANDARD; formal institutional ratification pending.**
 - [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline pending formal adoption of the consolidated doctrine.
 - [Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed technical-writing and case-study companion; proposal status retained.
 - [Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — dated practical companion and source lineage; use the consolidated doctrine as the shared framework.
