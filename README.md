@@ -30,7 +30,8 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 - [FELOH 347-Question Architecture Consolidation](docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — dated synthesis of the completed discovery interview and the shared ecosystem, research, technical, governance and transformation baseline. **Working discovery record; not a ratified institutional Charter or implementation claim.**
 - [GitHub Ecosystem Transformation Execution Record · 27 December 2026](docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — read-only inventory conclusion and first authorised implementation tranche.
-- [FELOH Repository Metadata Standard · 27 December 2026](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — approved descriptions and topic proposals for all eight repositories; settings application remains pending the required GitHub Administration-write capability.
+- [FELOH Repository Metadata Standard · 27 December 2026]
+- [SHOW, DON'T TELL implementation record · 29 December 2026](docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — commits, changed surfaces, acceptance criteria and explicit release boundaries.(docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — approved descriptions and topic proposals for all eight repositories; settings application remains pending the required GitHub Administration-write capability.
 
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
 
