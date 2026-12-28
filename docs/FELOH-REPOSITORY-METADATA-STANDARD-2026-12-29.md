@@ -12,7 +12,7 @@ The connected GitHub interface used for this work supports repository reads and 
 | `donfelohke/donfelohke.github.io` | Static, text-first FELOH public platform connecting NAKEBUSEN loc care, the founder portfolio, research and specialist projects. |
 | `donfelohke/Black-Afrika` | FELOH Corpus: shared research, identity, terminology, evidence, governance and provenance across specialist repositories. |
 | `donfelohke/NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl: loc care and dreadlock services in Eldoret, Kenya; the FELOH ecosystem's sole commercial transaction interface. |
-| `donfelohke/WARENA-Digital` | WARENA engineering: libre-first GNU/Linux systems, reproducible computing, local-first infrastructure and technical research. |
+| `donfelohke/WARENA-Digital` | WARENA — Warena Advanced Reproducible Extensible Networked Artefact/s. Libre-first GNU/Linux systems, reproducible computing, local-first infrastructure and technical research. |
 | `donfelohke/IKAI-Reflective-Computing` | IKAI reflective-computing research: mirror-computer primitives, optical systems and human-centred, privacy-preserving interfaces. |
 | `donfelohke/GENJE-Digital-Natives` | GENJE creative practice: Genge-rooted sound, livecoding, algorithmic music, movement, choreography and embodied performance. |
 | `donfelohke/Gallery` | Creative-asset governance for provenance, rights, consent, attribution, integrity and human-approved publication. |
@@ -31,3 +31,28 @@ The connected GitHub interface used for this work supports repository reads and 
 Before applying topics, retrieve each current topic set and merge deliberately. Verify every description and topic set with a read-back after settings changes. Do not overwrite metadata blindly.
 
 **State:** documentation prepared; GitHub settings mutation and verification remain outstanding.
+
+## GitHub profile settings proposal
+
+**Display name:** `F3L0H #HisGenjeness`
+
+**Biography (130 characters):**
+
+> Founder · CTO · Loctician · Creative Technologist | NAKEBUSEN · WARENA · GENJE | GNU/Linux · Libre Software · Reproducible Systems
+
+**Website:** `https://donfelohke.github.io`
+
+**Social:** `https://x.com/donfelohke`
+
+### Six pinned repositories — proposed order
+
+1. `donfelohke.github.io` — public front door and NAKEBUSEN customer route.
+2. `NAKEBUSEN-The-Black-Pearl` — GRACE / loc-care enterprise and sole transaction interface.
+3. `WARENA-Digital` — GRIT / systems engineering.
+4. `GENJE-Digital-Natives` — GLORY / creative practice.
+5. `IKAI-Reflective-Computing` — reflective-computing research.
+6. `Black-Afrika` — FELOH Corpus / shared research and governance.
+
+Gallery remains a supporting governance repository and is linked from the profile rather than displacing a primary practice in the six-pin set. The profile README repository itself is rendered automatically on the profile and does not need to consume a pin.
+
+**Application status:** all account-level profile settings and repository descriptions/topics remain proposals pending a supported settings-write path and explicit read-back verification.
