@@ -62,11 +62,11 @@ Research claims must retain sources, dates, methods, confidence and limitations.
 
 | Principle | Practice | Responsibility | Canonical repository |
 |---|---|---|---|
-| **GRACE** | **NAKEBUSEN · ROOT** | Loc care, beauty, heritage and enterprise | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) |
+| **GRACE** | **NAKEBUSEN · ROOT** | Loc care, beauty, heritage and enterprise | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) |
 
-NAKEBUSEN's destination-area research is maintained in its specialist repository: [Malel local-area access and walk-in directory](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). The specialist record distinguishes verified business/map listings from provisional walking radii and transport estimates.
-| **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering and infrastructure | [WARENA](https://github.com/donfelohke/WARENA) |
-| **GLORY** | **GENJE / GENJENESS · EXPRESSION** | Creative authorship, sound and movement | [GENJE](https://github.com/donfelohke/Genje) |
+NAKEBUSEN's destination-area research is maintained in its specialist repository: [Malel local-area access and walk-in directory](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). The specialist record distinguishes verified business/map listings from provisional walking radii and transport estimates.
+| **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering and infrastructure | [WARENA](https://github.com/donfelohke/WARENA-Digital) |
+| **GLORY** | **GENJE / GENJENESS · EXPRESSION** | Creative authorship, sound and movement | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) |
 
 **FELOH** is the human author and founder, not an additional practice domain. **IKAI** is reflective-computing research integrating NAKEBUSEN and WARENA; it remains R&D / work in progress, not a separate enterprise or released product. **Gallery** governs asset provenance, rights and approval.
 
@@ -96,7 +96,7 @@ All three published prices are fixed for their listed service scopes. NAKEBUSEN'
 
 ## Repository ownership
 
-The Corpus governs shared definitions and cross-project records. Specialist repositories own their detailed work: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN), [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai), [GENJE](https://github.com/donfelohke/Genje), [Gallery](https://github.com/donfelohke/Gallery), the [public website](https://github.com/donfelohke/donfelohke.github.io), and the [profile](https://github.com/donfelohke/donfelohke). External engineering references (not FELOH-owned): [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) and [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile).
+The Corpus governs shared definitions and cross-project records. Specialist repositories own their detailed work: [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl), [WARENA](https://github.com/donfelohke/WARENA-Digital), [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing), [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives), [Gallery](https://github.com/donfelohke/Gallery), the [public website](https://github.com/donfelohke/donfelohke.github.io), and the [profile](https://github.com/donfelohke/donfelohke). External engineering references (not FELOH-owned): [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) and [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile).
 
 No new repository is required. Resolve cross-project conflicts through dated, traceable decisions; do not create parallel masters.
 
@@ -106,3 +106,10 @@ No new repository is required. Resolve cross-project conflicts through dated, tr
 
 **FELOH · Beautiful Roots. Sovereign Systems.**  
 **AI suggests. The human decides.**
+
+
+## SHOW, DON'T TELL — communication and design system
+
+The current cross-portfolio production standard is [FELOH — SHOW, DON'T TELL](docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). It coordinates **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**, with technical communication, UX microcopy and research communication as cross-cutting practices. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**. Demonstrate real work; explain what it proves and what it does not. Specialist repositories retain authority over their own facts and maturity.
+
+The [29 December repository metadata standard](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) records proposed descriptions and topics for the current eight repositories; settings changes remain pending because this connection does not expose repository-administration writes.
