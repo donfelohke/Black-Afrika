@@ -11,9 +11,10 @@ This is the governing communication and design standard for the FELOH ecosystem.
 
 ## Full authoritative text
 
-The complete doctrine, including all six disciplines, the three foundations (Content / Audience / Voice), the eight quality principles, the integrated workflow, evidence and claims classification, ecosystem application table, and the ten acceptance tests, is maintained as a dated source record:
+The dated 27 December doctrine remains the historical consolidation. Its current six-discipline production extension, including DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY, BRANDCOPY and CREATIVE COPY, is maintained in the 29 December working system:
 
-**[FELOH Communication & Design Doctrine — 27 December 2026](../../docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md)**
+**[FELOH — SHOW, DON'T TELL: Communication, Brand and Creative Production System — 29 December 2026](../../docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md)**  
+Historical source: [FELOH Communication & Design Doctrine — 27 December 2026](../../docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
 
 That document is the single source of truth. Supporting discipline files and repository-local applications must reference it rather than restate its philosophy.
 
