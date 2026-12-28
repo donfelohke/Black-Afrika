@@ -12,9 +12,11 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Communication and editorial governance
 
+**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across all eight repositories. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
+
 **Canonical standards location:** [`standards/communication/`](standards/communication/)
 
-- [**FELOH Communication & Design Doctrine**](standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) — governing institutional standard for Designcopy, Techcopy, Technical Communication, Adcopy, UX Microcopy and Research Communication. Defines content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, quality gates and specialist-repository authority boundaries. **Owner-directed working standard; formal institutional ratification pending.**  
+- [**FELOH Communication & Design Doctrine**](standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) — governing institutional standard for Designcopy, Techcopy, Technical Communication, Adcopy, UX Microcopy and Research Communication. Defines content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, quality gates and specialist-repository authority boundaries. **Owner-approved working standard · 29 December 2026; formal institutional ratification remains a separate governance decision.**  
   Full dated source: [docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md](docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md)
 - [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline; remains in force pending formal adoption of the consolidated doctrine.
 - [Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed Diátaxis-informed technical writing, reproducible examples and case-study guidance; proposal status retained.
