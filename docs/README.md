@@ -35,7 +35,7 @@
 
 ## Portfolio ownership and authority · 21 December 2026
 
-The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
 
@@ -71,7 +71,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [FELOH Free Software, Free Culture and Libre Infrastructure Research Programme](FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) — FSF/FSFE campaigns, GNU freedoms and GPL family, GNU Coding Standards and maintainer practice, Free Culture, Creative Commons, Algorave/TOPLAP and historical LibreSource. Includes a proposed charter and African application work packages. RESEARCH / CHARTER PROPOSED; no licence adoption or campaign launch.
 - [FELOH GitHub Open PR Batch Reconciliation](FELOH-GITHUB-OPEN-PR-BATCH-RECONCILIATION-2026-12-24.md) — refreshed 24 December snapshot of 29 open PRs across eight owned repositories, with mergeability metadata, completed merges and dependency/overlap notes. READ-ONLY INVENTORY; no merge approval.
-- Completed upstream integrations: [WARENA #108](https://github.com/donfelohke/WARENA/pull/108) GNU engineering reference; [GENJE #75](https://github.com/donfelohke/Genje/pull/75) Free Culture/live-coding crosswalk; [Corpus #208](https://github.com/donfelohke/feloh-corpus/pull/208) Free Culture/LibreSource research map.
+- Completed upstream integrations: [WARENA #108](https://github.com/donfelohke/WARENA-Digital/pull/108) GNU engineering reference; [GENJE #75](https://github.com/donfelohke/GENJE-Digital-Natives/pull/75) Free Culture/live-coding crosswalk; [Corpus #208](https://github.com/donfelohke/Black-Afrika/pull/208) Free Culture/LibreSource research map.
 
 ## Master systems and research synthesis · 24 December 2026
 
@@ -79,12 +79,12 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 ## Specialist evidence updates · 24 December 2026
 
-- [WARENA #107 — PAPSS, GNU Taler, GNUnet and XR evidence](https://github.com/donfelohke/WARENA/pull/107) — focused payment-settlement and OpenXR/OVXR evidence addenda; includes unresolved PAPSS public timetable discrepancy.
-- [WARENA #108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) — GNU Coding Standards and maintainer guidance mapped to WARENA's existing controls; adopt selectively by reference.
-- [IKAI #72 — OpenXR and participant authority](https://github.com/donfelohke/Ikai/pull/72) — hand-tracking permission semantics remain distinct from informed consent and participant governance.
-- [NAKEBUSEN #74 — Payment research boundary](https://github.com/donfelohke/NAKEBUSEN/pull/74) — explicitly prevents WARENA's GNUnet/Taler/PAPSS research from being mistaken for a NAKEBUSEN checkout, service or payment change.
-- [GENJE #74 — Microsoft LabanotationSuite and movement tools](https://github.com/donfelohke/Genje/pull/74) — identifies the robotics-oriented Microsoft tool and compares annotation/notation tools; GENJE retains movement authorship.
-- [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/Genje/pull/75) — merged; canonical practice crosswalk: [GENJE Free Culture and Live-Coding Practice](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
+- [WARENA #107 — PAPSS, GNU Taler, GNUnet and XR evidence](https://github.com/donfelohke/WARENA-Digital/pull/107) — focused payment-settlement and OpenXR/OVXR evidence addenda; includes unresolved PAPSS public timetable discrepancy.
+- [WARENA #108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA-Digital/pull/108) — GNU Coding Standards and maintainer guidance mapped to WARENA's existing controls; adopt selectively by reference.
+- [IKAI #72 — OpenXR and participant authority](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/72) — hand-tracking permission semantics remain distinct from informed consent and participant governance.
+- [NAKEBUSEN #74 — Payment research boundary](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/74) — explicitly prevents WARENA's GNUnet/Taler/PAPSS research from being mistaken for a NAKEBUSEN checkout, service or payment change.
+- [GENJE #74 — Microsoft LabanotationSuite and movement tools](https://github.com/donfelohke/GENJE-Digital-Natives/pull/74) — identifies the robotics-oriented Microsoft tool and compares annotation/notation tools; GENJE retains movement authorship.
+- [GENJE #75 — Free Culture and live-coding practice](https://github.com/donfelohke/GENJE-Digital-Natives/pull/75) — merged; canonical practice crosswalk: [GENJE Free Culture and Live-Coding Practice](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
 
 All links above refer to review records unless explicitly stated otherwise. The Corpus index routes the work; it does not certify the specialist PRs or imply merge/deployment.
 
@@ -167,21 +167,21 @@ The imported report is historical input, not a current-state or deployment recor
 
 ## 5. Current cross-domain research additions · 27 November 2026
 
-- [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
-- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
+- [WARENA — Freedom in machine-learning applications](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — user freedom across code, models, weights, data, training, inference, hardware and governance.
+- [WARENA — Utility Shell, Kernel Boundaries and Composable Systems](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — separates shell, kernel, service, IPC and I/O responsibilities; reuse-first feasibility agenda.
 
 These are research briefs, not implementation or product announcements. WARENA owns the technical records; the Corpus provides cross-project navigation and governance.
 
 ## 6. Specialist workstreams
 
-- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/Genje/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
+- [GENJE TidalCycles, SuperCollider and live audiovisual research (2026-11-27)](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/TIDALCYCLES-SUPERCOLLIDER-LIVECODING-RESEARCH-2026-11-27.md) — proposed topology, editor roles, timing and reproducibility gates; no integrated rig is claimed.
 
 | Workstream | Canonical destination |
 |---|---|
-| **NAKEBUSEN · ROOT** | [Service catalogue](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/service-catalogue.md) · [Operating knowledge](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/locs-operating-knowledge.md) |
-| **WARENA · CAPABILITY** | [Technology Constitution](technology-policy-2026-11-17.md) · [Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) |
-| **IKAI · MIRROR** | [Research protocol](https://github.com/donfelohke/Ikai/blob/main/docs/RESEARCH-PROTOCOL.md) · [M1 optical/display validation](https://github.com/donfelohke/Ikai/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) |
-| **GENJE · EXPRESSION** | [Movement notation and interoperability validation](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) · [Creative provenance](https://github.com/donfelohke/Genje/blob/main/docs/creative-practice-and-provenance.md) |
+| **NAKEBUSEN · ROOT** | [Service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) · [Operating knowledge](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/locs-operating-knowledge.md) |
+| **WARENA · CAPABILITY** | [Technology Constitution](technology-policy-2026-11-17.md) · [Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) |
+| **IKAI · MIRROR** | [Research protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/RESEARCH-PROTOCOL.md) · [M1 optical/display validation](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) |
+| **GENJE · EXPRESSION** | [Movement notation and interoperability validation](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) · [Creative provenance](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/creative-practice-and-provenance.md) |
 | **Gallery · Asset governance** | [Asset manifest](https://github.com/donfelohke/Gallery/blob/main/ASSET-MANIFEST.md) · [Approval workflow](https://github.com/donfelohke/Gallery/blob/main/ASSET-APPROVAL-WORKFLOW.md) |
 | **Public website** | [Editorial copy](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBCOPY.md) · [Acceptance checklist](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBSITE-ACCEPTANCE-CHECKLIST.md) |
 | **Profile** | [Profile README](https://github.com/donfelohke/donfelohke/blob/main/README.md) · [Manual account settings](GITHUB-ACCOUNT-REVAMP-MANUAL-SETTINGS-2026-11-24.md) |
@@ -191,7 +191,7 @@ The four practice domains are distinct. **FELOH is the human author.** GENJE is 
 ## 6A. Santuri East Africa case study — 30 November 2026
 
 - [Santuri East Africa — Case Study and GENJE Implementation Roadmap](research/SANTURI-EAST-AFRICA-CASE-STUDY-AND-GENJE-IMPLEMENTATION-2026-11-30.md) — institutional model, regional comparators, financing and due-diligence boundaries, cultural rights, programme portfolio and phased implementation.
-- Specialist implementation records: [GENJE programme framework](https://github.com/donfelohke/Genje/blob/main/docs/SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) · [WARENA creative-technology reference architecture](https://github.com/donfelohke/WARENA/blob/main/docs/GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md).
+- Specialist implementation records: [GENJE programme framework](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/SANTURI-INSPIRED-GENJE-PROGRAMME-FRAMEWORK-2026-11-30.md) · [WARENA creative-technology reference architecture](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md).
 
 These are research and proposals only; they do not imply programme launch, integration, partnership or deployment.
 
@@ -230,7 +230,7 @@ Use the reference index for historical or specialist topic discovery. Use the cu
 ## Cooperative, federated computing and embodied interaction — 27 November 2026
 
 - [Cross-domain research synthesis](research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — Cathedral/Bazaar/Cooperative framework; GNU/Linux and GNU/Hurd service architecture; Guix; human-governed agents; spatial XR and real-time I/O; livecoding; Fediverse/federation; independent workers and cooperative infrastructure.
-- Specialist source records remain authoritative in [WARENA](https://github.com/donfelohke/WARENA), [IKAI](https://github.com/donfelohke/Ikai) and [GENJE](https://github.com/donfelohke/Genje). This synthesis does not create a new product, legal structure or implementation claim.
+- Specialist source records remain authoritative in [WARENA](https://github.com/donfelohke/WARENA-Digital), [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) and [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives). This synthesis does not create a new product, legal structure or implementation claim.
 
 ## 2026-11-30 service and publication decision
 
@@ -248,11 +248,11 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 ## NAKEBUSEN background intelligence foundation · 9 December 2026
 
-- [NAKEBUSEN — Background Intelligence Atlas](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, historical, linguistic, demographic, economic, personal-care and evidence architecture. RESEARCH / INCOMPLETE; no local TAM is claimed.
+- [NAKEBUSEN — Background Intelligence Atlas](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/BACKGROUND-INTELLIGENCE-ATLAS-2026-12-09.md) — foundational locality, historical, linguistic, demographic, economic, personal-care and evidence architecture. RESEARCH / INCOMPLETE; no local TAM is claimed.
 
 ## NAKEBUSEN locality and market intelligence · 9 December 2026
 
-- [NAKEBUSEN — Locality, Language & Market Intelligence](https://github.com/donfelohke/NAKEBUSEN/blob/main/docs/LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — distinguishes Lodwar origin/honour from Eldoret operations; records Turkana lexical evidence, town/county population baselines, local economic context and a validation-led loc-care TAM method. **RESEARCH BASELINE; no numeric local TAM is claimed.**
+- [NAKEBUSEN — Locality, Language & Market Intelligence](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/LOCALITY-LANGUAGE-AND-MARKET-INTELLIGENCE-2026-12-09.md) — distinguishes Lodwar origin/honour from Eldoret operations; records Turkana lexical evidence, town/county population baselines, local economic context and a validation-led loc-care TAM method. **RESEARCH BASELINE; no numeric local TAM is claimed.**
 
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
@@ -260,7 +260,7 @@ This is a bounded historical terminology study, not a universal identity taxonom
 
 ## Portfolio-wide quality standard
 
-- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
 ## Release evidence
 
@@ -292,7 +292,7 @@ The imported report is a partial, assistant-generated account of prior conversat
 
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability/tool register, repository ownership, adoption gates and evidence requirements.
-- [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — current desktop and package-management candidate boundaries.
+- [WARENA Desktop and Packaging Candidate Reconciliation](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — current desktop and package-management candidate boundaries.
 
 ## Portfolio technology and execution · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — pursuit-to-capability mapping, portfolio ownership, shared technology inventory, adoption gates and specialist repository boundaries.
@@ -304,12 +304,12 @@ The imported report is a partial, assistant-generated account of prior conversat
 
 ## Cross-project research work in review · 12 December 2026
 
-- [Corpus PR #164](https://github.com/donfelohke/feloh-corpus/pull/164) — Turkana lexical records and NAKEBUSEN naming evidence.
-- [Corpus PR #160](https://github.com/donfelohke/feloh-corpus/pull/160) — African technology sovereignty and industrial capacity.
-- [WARENA PR #89](https://github.com/donfelohke/WARENA/pull/89) — open AI/ML, decentralised networking and digital payment systems.
-- [NAKEBUSEN PR #66](https://github.com/donfelohke/NAKEBUSEN/pull/66) — loc-care hybrid access research.
-- [GENJE PR #63](https://github.com/donfelohke/Genje/pull/63) — Beauty Content & Experience programme.
-- [IKAI PR #59](https://github.com/donfelohke/Ikai/pull/59) — reflective surfaces, water mirrors and portal metaphors.
+- [Corpus PR #164](https://github.com/donfelohke/Black-Afrika/pull/164) — Turkana lexical records and NAKEBUSEN naming evidence.
+- [Corpus PR #160](https://github.com/donfelohke/Black-Afrika/pull/160) — African technology sovereignty and industrial capacity.
+- [WARENA PR #89](https://github.com/donfelohke/WARENA-Digital/pull/89) — open AI/ML, decentralised networking and digital payment systems.
+- [NAKEBUSEN PR #66](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/66) — loc-care hybrid access research.
+- [GENJE PR #63](https://github.com/donfelohke/GENJE-Digital-Natives/pull/63) — Beauty Content & Experience programme.
+- [IKAI PR #59](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/59) — reflective surfaces, water mirrors and portal metaphors.
 
 These are review branches, not merged or deployed work. Review each specialist repository independently.
 
@@ -347,7 +347,7 @@ These are review branches, not merged or deployed work. Review each specialist r
 
 - [Free Culture, LibreSource and Open Creative Practice — Research Map](FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — adoption map for GNU Coding Standards, Free Cultural Works, CC licences, TOPLAP, Algorave, Libre Graphics, open hardware, REUSE/SPDX and Local Contexts. RESEARCH / NO NEW STANDARD OR LICENCE.
 - [Software Freedom and GPL Governance Decision](decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md) — existing binding software policy; not extended to media or cultural works by assumption.
-- Specialist records: [WARENA engineering reference](https://github.com/donfelohke/WARENA/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) and [GENJE Free Culture / live-coding crosswalk](https://github.com/donfelohke/Genje/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
+- Specialist records: [WARENA engineering reference](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) and [GENJE Free Culture / live-coding crosswalk](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-FREE-CULTURE-AND-LIVE-CODING-PRACTICE-2026-12-24.md).
 
 ## Portfolio execution status · 24 December 2026
 
