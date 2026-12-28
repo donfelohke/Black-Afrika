@@ -1,9 +1,9 @@
 # Repository Ownership and Dependency Audit
 
-**Audit date:** 21 December 2026  
+**Audit date:** 29 December 2026  
 **Account checked:** [@donfelohke](https://github.com/donfelohke)  
 **Scope:** repository ownership, external dependency attribution, portfolio directories and historical pull-request references.  
-**Status:** VERIFIED INVENTORY / DOCUMENTATION CORRECTION IN REVIEW
+**Status:** VERIFIED INVENTORY / REPOSITORY-NAME RECONCILIATION
 
 ## Executive finding
 
@@ -16,11 +16,11 @@ The ten-source research inventory is therefore correctly interpreted as **eight 
 | Repository | Role |
 |---|---|
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public platform |
-| [feloh-corpus](https://github.com/donfelohke/feloh-corpus) | Shared canon, governance and evidence |
-| [WARENA](https://github.com/donfelohke/WARENA) | Engineering and infrastructure |
-| [Genje](https://github.com/donfelohke/Genje) | Creative and embodied practice |
-| [Ikai](https://github.com/donfelohke/Ikai) | Reflective-computing research |
-| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) | Loc-care enterprise |
+| [feloh-corpus](https://github.com/donfelohke/Black-Afrika) | Shared canon, governance and evidence |
+| [WARENA](https://github.com/donfelohke/WARENA-Digital) | Engineering and infrastructure |
+| [Genje](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative and embodied practice |
+| [Ikai](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research |
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance and publication governance |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile and repository navigation |
 
@@ -69,3 +69,21 @@ The old-owner repository references are not present in the authenticated owner i
 This audit verifies repository inventory and selected ownership references. It is not a complete content-level audit of every file, a source-code security review, a build qualification, a deployment test or a full external-link crawl. Open PRs unrelated to this ownership correction were left untouched. Branch protections, account settings and production deployment were not changed.
 
 **Disposition:** correct the website and Corpus ownership records; retain the two external repositories as explicitly external technical references; leave unresolvable PR references marked unverified.
+
+
+## Repository identity reconciliation — 29 December 2026
+
+The authenticated connected inventory was refreshed on 29 December 2026. The eight repository names below are the exact current GitHub repository slugs; earlier short-name links in older records were stale and have been corrected in the active README and navigation layer. Do not infer that a similarly named legacy URL remains valid.
+
+| Current repository | Canonical role |
+|---|---|
+| [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public platform |
+| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | GRACE · loc-care enterprise |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | GRIT · systems engineering |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GLORY · creative expression |
+| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research |
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus · shared governance and evidence |
+| [Gallery](https://github.com/donfelohke/Gallery) | Creative asset governance |
+
+The inventory confirms repository identity and access only. It does not establish current workflow health, deployment, release maturity, or the completeness of every document. The two `engstrand-config` repositories remain external references, not owned repositories.
