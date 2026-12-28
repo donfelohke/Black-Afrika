@@ -114,3 +114,10 @@ No new repository is required. Resolve cross-project conflicts through dated, tr
 ## SHOW, DON'T TELL — evidence in practice
 
 Show the source chain: citations, provenance, evidence class, method, confidence, dissent and unresolved questions. Distinguish source, interpretation, hypothesis, proposal, decision and adopted policy. Institutional ratification must never be implied before it occurs.
+
+
+## SHOW, DON'T TELL — communication and design system
+
+The current FELOH production standard is [FELOH — SHOW, DON'T TELL](docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). It coordinates **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**, with technical communication, UX microcopy and research communication as cross-cutting practices. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**. Specialist repositories remain authoritative for their own facts and maturity.
+
+See the [portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) and [repository metadata proposal](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). Repository settings remain pending; this documentation does not imply profile or repository administration changes.
