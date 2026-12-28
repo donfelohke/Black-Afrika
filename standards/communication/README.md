@@ -40,3 +40,6 @@ Every FELOH repository should apply the doctrine through:
 ---
 
 **FELOH · Beautiful Roots. Sovereign Systems.**
+
+
+Current extension: [FELOH — SHOW, DON'T TELL (29 December 2026)](../../docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md).
