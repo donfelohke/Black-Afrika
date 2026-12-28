@@ -11,20 +11,22 @@ This is the governing communication and design standard for the FELOH ecosystem.
 
 ## Full authoritative text
 
-The complete doctrine, including all six disciplines, the three foundations (Content / Audience / Voice), the eight quality principles, the integrated workflow, evidence and claims classification, ecosystem application table, and the ten acceptance tests, is maintained as a dated source record:
+The complete doctrine, including the six copy disciplines, cross-cutting communication modes, three foundations (Content / Audience / Voice), quality principles, integrated workflow, evidence and claims classification, ecosystem application table, and acceptance tests, is maintained as a dated source record:
 
 **[FELOH Communication & Design Doctrine — 27 December 2026](../../docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md)**
 
 That document is the single source of truth. Supporting discipline files and repository-local applications must reference it rather than restate its philosophy.
 
-## Six disciplines
+## Six copy disciplines
 
 1. **Designcopy** — Language as design  
-2. **Techcopy** — Technology as human value  
-3. **Technical Communication** — Knowledge as infrastructure  
-4. **Adcopy** — Value as persuasion  
-5. **UX Microcopy** — Interaction as conversation  
-6. **Research Communication** — Evidence as knowledge
+2. **Techcopy** — Technology as human and operational value  
+3. **Webcopy** — Audience-led pages, navigation and journeys  
+4. **Adcopy** — Truthful value communication and persuasion  
+5. **Brandcopy** — Identity expressed through specific conduct and evidence  
+6. **Creative copy** — Authored sound, code, movement and performance
+
+**Cross-cutting modes:** Technical Communication, UX Microcopy and Research Communication. These remain essential and support the six copy disciplines.
 
 ## Core requirements
 
