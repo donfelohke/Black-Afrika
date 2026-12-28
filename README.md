@@ -47,6 +47,8 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 - [**PEOPLES & HOMELANDS — Historical Framework**](docs/PEOPLES-AND-HOMELANDS-HISTORICAL-FRAMEWORK-2026-12-28.md) — provisional master architecture for self-grounded, multidisciplinary and globally connected historical research. Layered model, three independent timelines, twelve pillars, original-voices doctrine and evidence system. **RESEARCH ARCHITECTURE / WORKING FRAMEWORK; not a ratified Charter amendment.**
 
+- [**AFRICA: GOLDEN AGES & MODERN TRANSFORMATIONS**](docs/AFRICA-GOLDEN-AGES-AND-MODERN-TRANSFORMATIONS-2026-12-28.md) — comparative programme examining historical periods of flourishing, continuity, disruption and contemporary capability. Past achievement · Present reality · Future capability. **RESEARCH PROGRAMME / WORKING FRAMEWORK under PEOPLES & HOMELANDS.**
+
 - [UN General Assembly Resolution 80/250 — Slavery, Historical Justice and Reparatory Justice](docs/research/AFRICA-AND-THE-INTERNATIONAL-ORDER-UN-PARTNERSHIP-REPRESENTATION-SOVEREIGNTY-2026-12-26.md) — 27 December 2026 update to the existing Africa–international order dossier; official resolution, vote, Secretary-General's remarks, reparatory provisions and legal-effect boundaries. **INITIAL ANALYTICAL UPDATE; implementation not assumed.**
 
 - [THE LAND BEFORE KENYA — Master Synthesis](docs/THE-LAND-BEFORE-KENYA-MASTER-SYNTHESIS-2026-12-11.md) — historical and geographical framework for the lands now called Kenya within wider African and Indian Ocean systems. **RESEARCH / WORKING FRAMEWORK.**
