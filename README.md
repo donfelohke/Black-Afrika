@@ -113,3 +113,8 @@ No new repository is required. Resolve cross-project conflicts through dated, tr
 The current cross-portfolio production standard is [FELOH — SHOW, DON'T TELL](docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). It coordinates **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**, with technical communication, UX microcopy and research communication as cross-cutting practices. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**. Demonstrate real work; explain what it proves and what it does not. Specialist repositories retain authority over their own facts and maturity.
 
 The [29 December repository metadata standard](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) records proposed descriptions and topics for the current eight repositories; settings changes remain pending because this connection does not expose repository-administration writes.
+
+
+## Portfolio integration architecture
+
+[FELOH Portfolio Integration Architecture — 29 December 2026](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) maps the eight repositories, audience routes, shared design and communication system, source-of-truth boundaries and release gates.
