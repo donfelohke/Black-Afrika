@@ -123,3 +123,10 @@ This addendum supersedes any earlier statement in this register that describes t
 ### Release disposition
 
 Keep website issue [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and Corpus issue [#229](https://github.com/donfelohke/Black-Afrika/issues/229) open. The documentation corrections are meaningful but do not constitute a portfolio-wide completion certificate.
+
+
+### Subsequent README precision pass
+
+After the initial addendum, the website README received two further corrections:
+- Remaining links to the obsolete Corpus copy-system path were redirected to the canonical `standards/communication/` document (`efd551814c7092d778128c24984cef79b75ad218`).
+- The README now states accurately that EN/SW translation is currently implemented on the homepage only; the six subpages remain English-only. It also describes WCAG 2.2 as a target rather than a certified result (`d22340f5d65e3a86e27d9dc901e647f662fb64b8`).
