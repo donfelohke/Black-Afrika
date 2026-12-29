@@ -114,12 +114,19 @@ Research use: search queries, intent, customer vocabulary, query-to-page mapping
 
 ### 5.4 Adcopy, claims and consumer protection
 
-- [Advertising Standards Body of Kenya](https://advertisingstandards.or.ke/) — Kenyan advertising self-regulatory context and code resources; verify the current code edition before applying a rule.
-- [Competition Authority of Kenya](https://www.cak.go.ke/) — Kenyan competition and consumer-protection authority; use the relevant current law, guidance and decisions for specific claims.
-- [Federal Trade Commission — Advertising and Marketing](https://www.ftc.gov/business-guidance/advertising-marketing) — comparative reference for truthful advertising and substantiation. US jurisdiction; not Kenyan law.
-- [Federal Trade Commission — Health Products Compliance Guidance](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance) — specialist example of evidence standards for consequential product claims. US jurisdiction; not a general rule for all FELOH activity.
+**Kenyan primary and regulator sources first:**
 
-Research use: offer verification, price accuracy, comparative claims, testimonials, endorsements, guarantees, urgency, availability, fulfilment capacity and campaign measurement. Apply Kenyan law and relevant Kenyan standards first.
+- [Competition Authority of Kenya — Consumer Protection](https://cak.go.ke/consumer-protection) — regulator explanation of its consumer-protection mandate, including false or misleading representations, unconscionable conduct and complaint handling.
+- [Consumer Protection Act, 2012 (No. 46 of 2012)](https://www.parliament.go.ke/sites/default/files/2017-06/ConsumerProtectionActNo46of2012.pdf) — Kenyan primary legislation. Section 12 addresses false, misleading or deceptive representations; check the current consolidated text and amendments before relying on a provision.
+- [Competition Act, 2010 (No. 12 of 2010)](https://www.wipo.int/wipolex/en/legislation/details/11301) — legislation record and text, including section 55 on false or misleading representations in trade. Confirm the current Kenyan consolidated law and amendments before legal application.
+- [Advertising Standards Body of Kenya](https://advertisingstandards.or.ke/) — possible industry self-regulatory reference, **not treated as an authoritative current code source in this register**. The live site inspected on 29 December 2026 displayed placeholder text and incomplete public information; verify its current status and obtain the applicable code directly before citing or applying it.
+
+**Comparative reference only:**
+
+- [Federal Trade Commission — Advertising and Marketing](https://www.ftc.gov/business-guidance/advertising-marketing) — US guidance on truthful advertising and substantiation; not Kenyan law.
+- [Federal Trade Commission — Health Products Compliance Guidance](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance) — US specialist example of evidence standards for consequential product claims; not a general rule for FELOH activity.
+
+Research use: offer verification, price accuracy, comparative claims, testimonials, endorsements, guarantees, urgency, availability, fulfilment capacity and campaign measurement. Apply Kenyan law and current Kenyan regulator guidance first. This bibliography is a research aid, not legal advice; obtain qualified Kenyan legal review for consequential campaigns or disputed claims.
 
 ### 5.5 Privacy, consent and research ethics in Kenya
 
