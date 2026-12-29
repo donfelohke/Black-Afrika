@@ -97,3 +97,27 @@ Continue using feature branches and pull requests for substantive changes. Prese
 **Conclusion:** the eight-repository inventory and the seven website source routes have been rechecked. The system boundaries are explicit. The website's incomplete subpage translation and the broader file-level, metadata, deployment, accessibility and security checks remain open. Overall status remains **PARTIALLY VERIFIED**.
 
 **AI suggests. The human decides.**
+
+
+## Canonical repository identity tranche · 29 December 2026
+
+The owner-approved rule is now explicit: the exact eight existing GitHub repository slugs are the sole repository identities; project titles remain display identities and practice/domain names remain valid without becoming alternate repository slugs. No repository rename or additional repository is proposed.
+
+- [Canonical Repository Identity, Reference and Reconciliation Policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) defines canonical slugs, link patterns, historical-record treatment, authority boundaries and the full reconciliation checklist.
+- [Repository Metadata Standard · 29 December 2026](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) aligns descriptions and topic proposals to the existing names. GitHub settings remain unapplied because the connected interface has no repository-settings write capability.
+- The 27 December metadata proposal is marked superseded; its proposed `Black-Afrika` → `FELOH-Corpus` rename is withdrawn.
+- All eight repository README files now carry a canonical identity block and link to the shared policy. The profile and public-platform repository directories now display exact repository slugs.
+- The public-platform reconciliation branch updates identified stale repository destinations in historical plans, source indexes and research/copy records; IKAI's historical workflow URL is also corrected. Historical facts are preserved rather than silently erased.
+
+**Pull requests:**
+
+- [Profile #78](https://github.com/donfelohke/donfelohke/pull/78)
+- [Public platform #388](https://github.com/donfelohke/donfelohke.github.io/pull/388)
+- [FELOH Corpus #272](https://github.com/donfelohke/Black-Afrika/pull/272)
+- [NAKEBUSEN #95](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/95)
+- [WARENA #132](https://github.com/donfelohke/WARENA-Digital/pull/132)
+- [IKAI #99](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/99)
+- [GENJE #94](https://github.com/donfelohke/GENJE-Digital-Natives/pull/94)
+- [Gallery #64](https://github.com/donfelohke/Gallery/pull/64)
+
+At the time of this update, automated checks passed for the profile, public platform, Corpus, NAKEBUSEN, WARENA, GENJE and Gallery. IKAI validation was queued. This is a staged implementation tranche, not proof that every file, workflow, external integration, deployment or repository setting has been reconciled. Continue the full eight-repository search and inspect each match in context.
