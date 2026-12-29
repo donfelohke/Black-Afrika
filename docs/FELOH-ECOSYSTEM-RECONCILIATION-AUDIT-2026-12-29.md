@@ -148,3 +148,12 @@ The complete canonical dictionary was replicated to the same path in all eight c
 The seven non-master README files now link to their local dictionary copy and to the Black-Afrika master. The Black-Afrika README continues to link to the canonical master. Read-back verification confirmed the dictionary file exists in all eight repositories and that all eight README files contain the local path and master reference.
 
 The local copies are controlled mirrors, not independent authorities. Future dictionary changes must be made in Black-Afrika first, then propagated to all seven mirrors, with README/index links and hashes checked. A successful file read-back verifies presence and linkage; it does not by itself certify all other repository metadata settings or release gates.
+
+
+## Owner-approved About copy and dictionary synchronisation · 29 December 2026
+
+The owner reconfirmed the exact About description strings for Black-Afrika, WARENA-Digital, GENJE-Digital-Natives, IKAI-Reflective-Computing and NAKEBUSEN-The-Black-Pearl, explicitly requesting verbatim use. A content read-back confirmed each exact string appears in its repository README identity block and in the canonical dictionary. No copy edits were needed.
+
+The seven local dictionary mirrors were then refreshed from the current Black-Afrika master. Each mirror contains the same substantive content as the master, with one local-copy authority line identifying it as a controlled mirror. The eight README files continue to link to their local dictionary path and the Black-Afrika master.
+
+This is a repository-content reconciliation. GitHub repository About, homepage and Topics are separate settings and are not changed by README or dictionary commits. The connected GitHub toolset exposes no repository-settings mutation; do not report these settings as newly applied.
