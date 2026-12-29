@@ -425,3 +425,8 @@ The files above port the unique substantive additions from the earlier Before Af
 - Existing topic authority retained: **D-60**, routed through T-01, T-02, T-03, T-04, T-07, T-15, T-18, T-19, T-20 and T-21. No new topic or dossier ID is created.
 
 - [GitHub ecosystem reconciliation · 29 December 2026](FELOH-GITHUB-ECOSYSTEM-RECONCILIATION-2026-12-29.md) — eight-repository inventory, README and local-application commits, six-discipline correction, and explicit settings/deployment boundaries.
+
+
+## SHOW, DON'T TELL application
+
+- [SHOW, DON'T TELL application](SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — FELOH Corpus-specific application across Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy.
