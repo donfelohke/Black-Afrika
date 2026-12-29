@@ -205,3 +205,20 @@ Direct GitHub API read-back confirmed five repository About descriptions match t
 - Live public verification of five website routes, responsive/keyboard/screen-reader/reduced-motion/zoom QA and final accessibility review remain open.
 - GitHub description/topic/homepage settings, profile biography/website and pinned-repository order require authorized settings writes and read-back.
 - External URL audit and rendered IKAI portal local-route check must complete before the cross-repository workflow can be called fully green.
+
+## Execution addendum — canonical identity, metadata and Markdown alignment · 29 December 2026
+
+### Applied and read-back scope
+
+The following direct-to-main content changes were made after inspecting the canonical metadata standard, dictionary, identity policy and SHOW, DON'T TELL production system:
+
+- The eight root README files were checked against the canonical repository inventory and exact GitHub About description strings. Missing canonical About strings were added to the F3L0H profile, FELOH Public Platform, GENJE and Gallery READMEs; existing NAKEBUSEN, WARENA, IKAI and FELOH Corpus strings already matched the metadata baseline.
+- All eight docs/README.md indexes now link to the shared repository metadata standard, canonical dictionary, identity/reference policy and communication/production standard.
+- Malformed duplicated repository URL suffixes were corrected in active website documentation and research records, including the alignment record, publication register, ecosystem update, research integration, show-the-work audit, compare/contrast, quality review, navigation audit, website copy implementation, brand/business blueprint, editorial/page plan and public facts register.
+- The changed README and index files were committed separately per repository. The website link corrections were committed file by file. Subsequent fetch_file read-backs confirmed the sampled corrected files no longer contain the duplicated NAKEBUSEN or WARENA slug strings.
+
+### Important boundary
+
+This execution is a targeted identity/metadata and known-link correction pass, **not certification that every Markdown file in all eight repositories has been semantically reviewed**. The authenticated inventory remains 917 tracked files across eight repositories; this pass did not rewrite historical snapshots, archived records or specialist technical/research documents merely to repeat shared identity language. Historical wording remains subject to provenance rules. A complete recursive Markdown inventory and semantic review, followed by per-file link validation and relevant CI checks, remains open. GitHub's code-search index returned stale excerpts after writes, so direct file read-back—not search snippets—was used to confirm sampled changes.
+
+Repository Description, topics, homepage and profile settings are separate GitHub Administration data. This execution changed repository content only; it did not change those settings.
