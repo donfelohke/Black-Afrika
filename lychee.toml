@@ -1,6 +1,5 @@
-# Lychee configuration for the eight-owned-repository ecosystem audit.
-# Exclude raw Jekyll/Liquid sources and Markdown files copied into the
-# generated IKAI site; the rendered HTML pages remain in the audit.
+# Lychee configuration for the eight-repository ecosystem audit.
+# Audit IKAI's source Markdown directly and its generated portal HTML separately.
 max_concurrency = 4
 host_concurrency = 2
 host_request_interval = "250ms"
@@ -10,8 +9,6 @@ include_fragments = "anchor-only"
 method = "get"
 
 exclude_path = [
-  "(^|/)repositories/Ikai/",
-  "(^|/)repositories/Ikai/wiki/",
-  "(^|/)repositories/Ikai/index\\.html$",
-  "(^|/)repositories/Ikai/_site/.*\\.md$",
+  "(^|/)repositories/IKAI-Reflective-Computing/_layouts/",
+  "(^|/)repositories/site-root/Ikai/.*\\.md$",
 ]
