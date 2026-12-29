@@ -16,7 +16,7 @@ A project, practice, brand, research programme, person or public-facing title ma
 |---|---|---|
 | `donfelohke` | F3L0H | Founder profile and portfolio orientation |
 | `donfelohke.github.io` | FELOH Public Platform | Public website and audience routing |
-| `Black-Afrika` | Black-Afrika / FELOH Corpus | Afrika-focused research, recovery and documentation; shared identity, governance, terminology, research methods, evidence, provenance and cross-project navigation |
+| `Black-Afrika` | Black-Afrika | Afrika-focused research, recovery, preservation and documentation; hosts the canonical FELOH Corpus governance framework and records, without absorbing specialist authority |
 | `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | Loc-care enterprise, customer operations, service scope, prices and sole commercial transaction interface |
 | `WARENA-Digital` | WARENA | Systems engineering, infrastructure, libre-first computing and reproducibility |
 | `GENJE-Digital-Natives` | GENJE | Creative practice, sound, livecoding, movement, choreography and performance |
@@ -51,7 +51,7 @@ Where an old record remains useful, add a current canonical destination and clar
 ## 6. Cross-repository authority and information flow
 
 - `donfelohke.github.io` presents and routes; it does not supersede specialist sources.
-- `Black-Afrika` carries the Afrika research, recovery and documentation programme and houses the FELOH Corpus shared layer for identity, terminology, evidence, research method and portfolio coordination; it does not absorb specialist ownership.
+- `Black-Afrika` is the Afrika research and knowledge-preservation practice. The FELOH Corpus is the shared cross-ecosystem governance and knowledge-coordination framework, with its canonical documentation housed in `Black-Afrika`; it serves specialist repositories without absorbing their ownership or authority.
 - `NAKEBUSEN-The-Black-Pearl` alone owns loc-care commercial facts and transactions. **ONLY NAKEBUSEN TRANSACTS.**
 - `WARENA-Digital` owns engineering and infrastructure implementation/research records.
 - `GENJE-Digital-Natives` owns creative practice and authorship records.
