@@ -236,3 +236,7 @@ The following source updates were committed during this alignment pass:
 - The founder profile's communication-doctrine link now points to the canonical Black-Afrika repository path.
 
 **Validation:** Site checks and static-site validation completed successfully on the latest website source commit observed in this pass. GitHub Pages deployment was still queued at the last read-back; live deployment and rendered visual review are not yet confirmed. Repository Administration settings (About descriptions not already live, topics, homepages and pins) remain outside the connected integration's write scope.
+
+## Canonical dictionary and metadata vocabulary
+
+The [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) is the controlling shared lexicon for repository identities, metadata descriptions, naming, project roles, evidence and maturity terms, copy disciplines and cross-project boundaries. This alignment document applies that dictionary; specialist repositories remain authoritative for domain facts and release evidence.
