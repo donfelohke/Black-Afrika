@@ -187,3 +187,37 @@ These are the latest commit/run observations available to this checkpoint, not a
 6. Re-run and complete external URL and rendered IKAI route validation; record any advisory failures separately from local-link correctness.
 
 **Status remains PARTIALLY VERIFIED.** This addendum updates the evidence ledger; it is not a completion certificate or institutional ratification.
+
+## Continuation checkpoint · canonical links, copy doctrine and release evidence · 29 December 2026
+
+### Repository identity and active references
+
+All eight current README files were directly re-fetched. Each declares the exact canonical slug and the `ONLY NAKEBUSEN TRANSACTS` boundary. Active stale destinations discovered in `AGENTS.md`, `GOVERNANCE.md`, skills/research indexes and subdirectory README files were corrected to the exact canonical repository URLs. The exact obsolete URL-root search now returns no current matches for the former `NAKEBUSEN/`, `WARENA/`, `Genje/`, `Ikai/` or `feloh-corpus` destinations, apart from the website regression test's deliberate negative fixtures.
+
+`Black-Afrika` is the canonical repository slug for the FELOH Corpus project. The earlier proposal to rename it to `FELOH-Corpus` is withdrawn; no rename or replacement repository is intended.
+
+### Copy and communication standard
+
+The canonical owner-approved working standard is [SHOW, DON'T TELL Communication & Production System](../standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). The shared taxonomy is six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy—with Copy Research / Researchcopy as the cross-cutting evidence discipline, not a seventh production channel. The shared `COMMUNICATION-AND-DESIGN-DOCTRINE.md` was corrected to remove its former seven-discipline contradiction. All eight repository-local SHOW, DON'T TELL applications now link to the canonical standard and state the shared taxonomy. Repository-specific communication-doctrine applications were aligned; Gallery's stale standard link was corrected.
+
+### Cross-repository link-integrity workflow
+
+The Corpus workflow now checks exact checkout identities and README declarations, rejects non-canonical destinations in active front doors/workflows, checks local Markdown/HTML/Org links across the eight-repository scope, and validates the rendered IKAI Jekyll portal separately. Jekyll's extensionless `permalink: pretty` wiki routes are excluded from the raw source-file pass and checked in generated HTML instead.
+
+Run `52442299718` at head `992b745890fdf613ce2ce4328350397daaea2697` has passed canonical README identity checks, active destination rejection and local Markdown/HTML/Org link checks. The external URL advisory audit was still in progress and the rendered IKAI portal-route check was pending at the time of this checkpoint. Overall workflow completion is not yet claimed.
+
+### Website regression and deployment
+
+Website commit `583036ccb7a99b58e2a7a486226c4f994b8466f4` passed Static site validation, Site checks and GitHub Pages deployment in run `52441688090`. Artifact `github-pages` (ID `18111296718`, 37,564 bytes) was uploaded and deployed. A new test covers all seven routes for canonical repository destinations, image/SVG/iframe absence and remote-font/CDN/tracking absence. The public homepage and Research Atlas were retrieved; the other five routes are present in the successful artifact and sitemap but not individually verified by the current web client. Browser/device/accessibility acceptance remains open.
+
+### GitHub metadata read-back
+
+Direct GitHub API read-back confirms five descriptions match the approved metadata standard: `Black-Afrika`, `NAKEBUSEN-The-Black-Pearl`, `WARENA-Digital`, `GENJE-Digital-Natives` and `IKAI-Reflective-Computing`. The founder-profile description differs from its proposed text; website and Gallery descriptions are absent. All eight topic sets and homepage fields are empty. No repository-settings write capability is exposed by the connected GitHub interface; the outstanding settings remain unapplied.
+
+### Remaining gaps
+
+- Full semantic review of all 917 tracked files remains in progress; inventory and link validation are not equivalent to reviewing every file.
+- The homepage retains EN/SW support, but six secondary pages remain English-only. Portfolio-wide bilingual parity is incomplete.
+- Five secondary routes still require individual public/browser verification; responsive, keyboard, screen-reader, contrast, zoom and reduced-motion QA remain open.
+- Repository description/topic/homepage settings, profile biography/website and pinned-repository order require authorized GitHub settings writes and read-back.
+- External URL advisory and rendered IKAI portal-route checks must complete before the cross-repository audit can be called fully green.
