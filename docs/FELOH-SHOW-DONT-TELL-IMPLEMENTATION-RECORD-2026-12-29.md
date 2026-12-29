@@ -90,8 +90,7 @@ This follow-up did not change repository settings, account profile fields, websi
 
 ### IKAI language-context follow-up
 
-- [IKAI PR #94](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/94) qualifies the founder-provided Akai / Ikai / Ekai context as house/homestead, identifies Akai as the clearest current word-level gloss, and removes unverified gendered naming assertions from active public records.
-- This PR remains **OPEN / VALIDATION PENDING** at the time of this record. Do not treat it as merged.
+- [IKAI PR #94](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/94) — merge commit `2d7fddbdf829540d789b01cbcd81a0900229ce51`. Qualifies the founder-provided Akai / Ikai / Ekai context as house/homestead, identifies Akai as the clearest current word-level gloss, and removes unverified gendered naming assertions from active public records. **MERGED · validation passed.**
 
 ### Settings and naming not applied
 
@@ -106,6 +105,7 @@ This follow-up did not change repository settings, account profile fields, websi
 - [x] Main-branch GitHub Pages validation, build and deployment succeeded.
 - [x] Website source now uses canonical repository URLs and non-financial correspondence language.
 - [ ] Fresh external/live-page content verification after cache propagation.
-- [ ] IKAI PR #94 validation and merge.
+- [x] IKAI PR #94 validation and merge.
+- [x] Corpus execution-record PR [#265](https://github.com/donfelohke/Black-Afrika/pull/265) merged at `c88b22e73c807865f16b458f3177b2c9a9514b99`; documentation validation and eight-repository link-integrity baseline passed.
 - [ ] Repository About descriptions and topics applied and read-back verified.
 - [ ] FELOH Corpus repository slug rename, if still approved after checking links and redirect implications.
