@@ -135,3 +135,6 @@ See the [portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-AR
 ## Live portfolio reconciliation · 29 December 2026
 
 The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
+
+
+Canonical repository identity and cross-project link rules are governed by the [Repository Identity & Canonical Reference Policy](docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md). The canonical repository slug is `Black-Afrika`; FELOH Corpus is the project identity, not a second repository name.
