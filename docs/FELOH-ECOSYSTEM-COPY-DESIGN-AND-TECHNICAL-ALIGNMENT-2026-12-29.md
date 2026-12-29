@@ -222,3 +222,17 @@ Before publishing a copy/design/technical change:
 - [Eight-Repository File-Level Reconciliation](FELOH-EIGHT-REPOSITORY-FILE-LEVEL-RECONCILIATION-2026-12-29.md)
 - [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md)
 - [Public website design system](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-WEBSITE-DESIGN-SYSTEM-AND-INTEGRATION-2026-12-29.md)
+
+
+## Execution record · 29 December 2026
+
+The following source updates were committed during this alignment pass:
+
+- Website technical copy replaced the superseded NAKEBUSEN DIGITAL service narrative with the current WARENA / IKAI / GENJE technical communication boundaries.
+- Website About page now identifies Black-Afrika / FELOH Corpus and Gallery as supporting governance and provenance roles.
+- All eight canonical repository READMEs link to this shared alignment standard.
+- Website design-system, designcopy conversion, page-by-page blueprint and WEBCOPY documents now point to the same seven-page architecture and record the homepage-only EN/SW limitation.
+- Legacy single-page navigation, AMOLED, audience research and extracted HTML-corpus documents are explicitly marked historical where their former LOCS / DIGITAL model could be mistaken for current direction.
+- The founder profile's communication-doctrine link now points to the canonical Black-Afrika repository path.
+
+**Validation:** Site checks and static-site validation completed successfully on the latest website source commit observed in this pass. GitHub Pages deployment was still queued at the last read-back; live deployment and rendered visual review are not yet confirmed. Repository Administration settings (About descriptions not already live, topics, homepages and pins) remain outside the connected integration's write scope.
