@@ -360,3 +360,18 @@ Direct post-write reads confirmed the changed content. The changes are committed
 ## Validation repair — canonical practice identity regression assertion · 29 December 2026
 
 The first Corpus documentation-validation run after the README practice-table correction failed because the workflow still asserted the superseded literal **GENJE / GENJENESS · EXPRESSION**. The README was intentionally corrected to show **GLORY · GENJE / GENJENESS**, with EXPRESSION explained as a functional descriptor. The regression assertion was updated to test the canonical **GLORY · GENJE** table row rather than the obsolete combined label. Workflow file: `.github/workflows/knowledge-base-validation.yml`; correction commit: `19c0a3ee6b553ddc29d041eddadf228f78e173b7`. A new validation run is required; the earlier failure is recorded, not hidden.
+
+
+## Execution addendum — exact repository register and historical identity correction · 29 December 2026
+
+A further source-level pass used the current canonical metadata standard and repository identity policy as controlling references.
+
+- Read back the canonical discovery metadata sections in all eight docs/PROJECT-OVERVIEW-2026-12-29.md files. Each records the exact current slug, the repository's canonical About description, the public platform homepage and its differentiated topic set. The five owner-confirmed descriptions supplied on 29 December are present verbatim in their respective project overviews.
+- Updated the public platform's docs/ECOSYSTEM.md to show all eight exact repository slugs in a dedicated first column, separate project identities from repository destinations, and correct the founder repository link to https://github.com/donfelohke/donfelohke. Commit: 8b712586d438e0ba378c150ec94c3c657d9eee6c.
+- Added a site regression test requiring all eight canonical repository destinations and the current metadata standard reference. The legacy URL strings in the existing test are explicitly documented as negative fixtures, not live links. Commit: 8799afdfb43f610cea8e8ecb75c1cb6507c4bdbc.
+- Updated the 24 November brand-architecture research record with a current identity correction: its earlier GLORY-to-founder mapping is superseded; GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE. F3L0H remains the founder / author identity. The original table is retained as historical provenance. Commit: 537945baf49240e98d4bdcf055b2a769723dfaf5.
+- Targeted indexed code searches for the old short repository URL forms did not surface a live old URL in the reviewed results. The old /Ikai string surfaced in the public site's test denylist as an intentionally forbidden destination. This is not proof that all 937 files are free of stale links; the complete file-level audit remains open.
+
+Direct post-write read-back confirmed the updated ecosystem register and test source. The GitHub connector returned no workflow run associated with the test commit, so test execution is not yet verified. No CI pass is claimed for this tranche.
+
+Scope limit: canonical discovery metadata presence is verified in all eight project overviews; this does not establish that every Markdown, HTML, CSS, YAML, JSON, TOML or other tracked file has passed semantic review. Repository settings, profile settings, deployment, browser behaviour and accessibility remain separate verification gates.
