@@ -149,3 +149,12 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 ## Canonical dictionary and metadata vocabulary
 
 Use the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/Black-Afrika`  
+**Public identity:** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
