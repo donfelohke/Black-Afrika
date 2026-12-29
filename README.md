@@ -12,7 +12,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Communication and editorial governance
 
-**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—across all eight repositories. Copy Research / Researchcopy is the cross-cutting evidence discipline informing all six; it is not a seventh production channel. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
+**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy—across all eight repositories. Copy Research / Researchcopy is the cross-cutting evidence discipline informing all six; it is not a seventh production channel. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
 
 **Canonical standards location:** [`standards/communication/`](standards/communication/)
 
@@ -119,6 +119,6 @@ Show the source chain: citations, provenance, evidence class, method, confidence
 
 ## SHOW, DON'T TELL — communication and design system
 
-The current FELOH production standard is [FELOH — SHOW, DON'T TELL](docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). It coordinates **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**, with technical communication, UX microcopy and research communication as cross-cutting practices. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**. Specialist repositories remain authoritative for their own facts and maturity.
+The current FELOH production standard is the [29 December SHOW, DON'T TELL Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). It governs **BRANDCOPY · DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · CREATIVE COPY**. Copy Research / Researchcopy is the cross-cutting evidence discipline, not a seventh production channel. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Specialist repositories remain authoritative for their own facts and maturity.
 
 See the [portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) and [repository metadata proposal](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). Repository settings remain pending; this documentation does not imply profile or repository administration changes.
