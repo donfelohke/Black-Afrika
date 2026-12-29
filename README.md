@@ -18,7 +18,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 - [**FELOH Communication & Design Doctrine**](standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) — governing institutional standard for Designcopy, Techcopy, Technical Communication, Adcopy, UX Microcopy and Research Communication. Defines content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, quality gates and specialist-repository authority boundaries. **Owner-approved working standard · 29 December 2026; formal institutional ratification remains a separate governance decision.**  
   Full dated source: [docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md](docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md)
-- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline; remains in force pending formal adoption of the consolidated doctrine.
+- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — historical public editorial baseline, retained for provenance; the owner-approved 29 December SHOW, DON'T TELL Communication & Production System is the current working production standard.
 - [Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed Diátaxis-informed technical writing, reproducible examples and case-study guidance; proposal status retained.
 - [Designcopy, Techcopy, Webcopy & Adcopy Playbook](docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — dated practical companion and source lineage for the consolidated doctrine; consult the doctrine for the unified framework.
 
@@ -31,7 +31,6 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 - [FELOH Portfolio Documentation Reconciliation · 29 December 2026](docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md) — live eight-repository README review, canonical ownership boundaries, validation limits, outstanding workstreams and completion acceptance criteria. **PARTIALLY VERIFIED; not a completion certificate.**
 - [FELOH 347-Question Architecture Consolidation](docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — dated synthesis of the completed discovery interview and the shared ecosystem, research, technical, governance and transformation baseline. **Working discovery record; not a ratified institutional Charter or implementation claim.**
 - [GitHub Ecosystem Transformation Execution Record · 27 December 2026](docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — read-only inventory conclusion and first authorised implementation tranche.
-- [FELOH Repository Metadata Standard · 27 December 2026]
 - [SHOW, DON'T TELL implementation record · 29 December 2026](docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — commits, changed surfaces, acceptance criteria and explicit release boundaries.
 - [FELOH Repository Metadata Standard · 27 December 2026](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — approved descriptions and topic proposals for all eight repositories; settings application remains pending the required GitHub Administration-write capability.
 
