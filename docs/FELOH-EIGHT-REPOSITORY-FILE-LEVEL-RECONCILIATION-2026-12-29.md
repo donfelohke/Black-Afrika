@@ -101,8 +101,8 @@ Shared page contract:
 - IKAI's current name note treats Akai as the clearest founder-provided Turkana word-level gloss for house/homestead and marks spelling and community/linguistic validation as pending.
 
 ### Conflicts or stale records found
-1. **WARENA name note:** the current `WARENA-Digital/docs/WARENA-NAME-NOTE.md` still calls “Warena Architecture Re Network/ed Artefact” the current construction, while the current WARENA Technology Constitution and README specify “Warena Advanced Reproducible Extensible Networked Artefact/s.” This is a live authority conflict requiring correction.
-2. **IKAI policy mirror:** `IKAI-Reflective-Computing/docs/IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md` is a duplicate WARENA policy document and contains stale WARENA expansion and an unqualified “name means home” statement. WARENA should remain canonical for technology policy; IKAI's current name note should govern the linguistic context.
+1. **WARENA name note — RESOLVED:** the baseline exposed the conflict between `WARENA-Digital/docs/WARENA-NAME-NOTE.md` and the Technology Constitution/README. The name note now uses “Warena Advanced Reproducible Extensible Networked Artefact/s” and retains the former construction as historical context. Correction merged in [WARENA PR #131](https://github.com/donfelohke/WARENA-Digital/pull/131), merge SHA `0d4ac9e6bc253cc6d79739c785532050cce4d453`.
+2. **IKAI policy mirror — RESOLVED:** the baseline exposed a duplicate WARENA policy document in `IKAI-Reflective-Computing/docs/IDENTITY-AND-NATIVE-TECHNOLOGY-BOUNDARY-2026-11-17.md` with stale name language. It is now explicitly marked as a historical mirror, points to WARENA's canonical Technology Constitution and uses the current qualified IKAI name context. Correction merged in [IKAI PR #98](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/98), merge SHA `7dfd8f60d2c757f6adcb01c49831340875e12e9d`.
 3. **Historical website records:** search results include older copy and dated records that mention former service/payment language or stronger IKAI etymology. Preserve records explicitly marked historical/superseded; do not silently reuse them as current public copy.
 4. **Bilingual parity:** six secondary pages are not translated. Do not imply the website is fully bilingual.
 5. **CSS consolidation and browser QA:** shared styles are present, but the cascade and visual system still require source mapping and rendered testing.
@@ -147,4 +147,4 @@ This audit is complete only when:
 - repository metadata and profile settings are either read-back verified or clearly marked as unapplied;
 - the resulting registers identify evidence, commit SHAs, open risks and accountable next actions.
 
-**Current completion:** inventory baseline established; selected controlling documents reviewed; two authority conflicts identified; semantic review of all 914 files, complete website redesign/QA and bilingual parity remain in progress.
+**Current completion:** inventory baseline established; selected controlling documents reviewed; two confirmed authority conflicts resolved through merged specialist PRs; semantic review of all 914 files, complete website redesign/QA and bilingual parity remain in progress.
