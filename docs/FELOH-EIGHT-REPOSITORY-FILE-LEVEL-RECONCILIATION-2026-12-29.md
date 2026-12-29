@@ -242,3 +242,15 @@ A fresh read-back pass checked the root README and the dated project overview in
 - **7/8 documentation indexes:** each index links to the current metadata standard, canonical dictionary, identity policy and communication/production system. The Black-Afrika index was the exception: it still showed an older 914-file count and omitted the current metadata and identity-policy pointers. This was corrected in commit `f8baf0ebb47becad470b78bc9c6f7a9700ce4ae3`; read-back confirms the current 936-file count and the full canonical source set are now present.
 
 The eight root README read-backs and eight project-overview read-backs were direct file fetches, not stale code-search excerpts. This verifies the principal orientation surfaces only. It does **not** establish that every specialist document, research dossier, source record, code comment, configuration or historical file uses current shared data. Documents should inherit only the canonical facts relevant to their function; historical records retain dated provenance and specialist sources remain authoritative for specialist facts.
+
+
+## Specialist site identity correction · IKAI · 29 December 2026
+
+A targeted cross-repository search found a live configuration mismatch in `donfelohke/IKAI-Reflective-Computing`: `_config.yml` still used the pre-rename Jekyll project path `/Ikai`, and the primary navigation template linked to `https://github.com/donfelohke/Ikai`. The canonical repository is `donfelohke/IKAI-Reflective-Computing`. Both active files were corrected:
+
+- `_config.yml`: `baseurl` now matches `/IKAI-Reflective-Computing`; the Jekyll site description now matches the canonical IKAI About description verbatim.
+- `_layouts/default.html`: the repository navigation link now targets the canonical repository URL.
+
+Commits: config `ce562be0dd261f4472eb246ff84b27f73c56f362`; layout `7295b3c082bd524bcee6659481fe0d900b27d2c2`.
+
+**Deployment qualification:** GitHub repository metadata still reports `has_pages: false`. The corrected base path is therefore the canonical intended project-site path, not evidence that a Pages site is currently deployed. Do not describe the IKAI site as live until Pages is enabled, a successful deployment is recorded, and the published URL is checked.
