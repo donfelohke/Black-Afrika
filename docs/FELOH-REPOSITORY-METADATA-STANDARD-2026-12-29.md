@@ -50,7 +50,7 @@ The 26 December 2026 discovery consolidation is the governing working architectu
 - **`Black-Afrika`:** `research-governance`, `african-research`, `evidence`, `provenance`, `documentation`, `knowledge-commons`, `governance`, `research-methodology`
 - **`NAKEBUSEN-The-Black-Pearl`:** `loc-care`, `dreadlocks`, `sisterlocks`, `haircare`, `eldoret`, `kenya`, `beauty`, `small-business`
 - **`WARENA-Digital`:** `systems-engineering`, `gnu-linux`, `guix`, `free-software`, `reproducible-builds`, `local-first`, `offline-first`, `digital-sovereignty`, `infrastructure`
-- **`GENJE-Digital-Natives`:** `genge`, `livecoding`, `algorave`, `creative-coding`, `music`, `movement`, `choreography`, `performance`, `creative-practice`
+- **`GENJE-Digital-Natives`:** `genje-za-warena`, `genge`, `livecoding`, `algorave`, `creative-coding`, `music`, `movement`, `choreography`, `performance`, `creative-practice`
 - **`IKAI-Reflective-Computing`:** `reflective-computing`, `human-computer-interaction`, `privacy`, `local-first`, `optical-computing`, `research`, `human-centered-design`
 - **`Gallery`:** `digital-asset-management`, `asset-provenance`, `copyright`, `consent`, `licensing`, `creative-assets`, `governance`
 
@@ -66,7 +66,7 @@ Do not rename repositories as part of this reconciliation. In particular, `Black
 
 **Biography:**
 
-> Founder · CTO · Loctician · Creative Technologist | NAKEBUSEN · WARENA · GENJE | GNU/Linux · Libre Software · Reproducible Systems
+> Founder · CTO · Loctician · Creative Technologist | FELOH · WARENA · GENJE ZA WARENA · NAKEBUSEN · IKAI | GNU/Linux · Libre Software
 
 **Website:** `https://donfelohke.github.io`
 
