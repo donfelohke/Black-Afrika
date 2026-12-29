@@ -8,12 +8,36 @@
 **Identity boundary:** The repository slug is Black-Afrika. FELOH Corpus is its public project title, not an alternate repository name or URL.
 <!-- End canonical repository identity -->
 
+## Q347 canonical identity baseline · 26 December 2026
+
+FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
+
+| Identity | Responsibility | Boundary |
+|---|---|---|
+| **FELOH** | Human authorship, research direction, intellectual synthesis and cross-project governance | Overarching authorship identity; not a separate practice or checkout |
+| **WARENA** | Systems engineering, computing, infrastructure, technical research and qualification | Technical foundation; not a parallel transaction point |
+| **GENJE ZA WARENA** | Creative, computational and embodied practice | Independent creative authorship; not a WARENA subsidiary |
+| **NAKEBUSEN** | Beauty and loc-care enterprise, customer relationships and service transactions | Sole commercial service transaction authority |
+| **IKAI** | Reflective computing, computational mirror, perception and spatial-interface research | Research / work in progress; not a released product, diagnostic authority or surveillance system |
+| **FELOH Corpus** | Shared identity, terminology, governance records, evidence, provenance and cross-project navigation | Shared source of record; does not replace specialist authorities |
+| **Gallery** | Asset provenance, rights, consent and publication approval | Asset governance; asset presence does not grant publication rights |
+
+**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
+
+**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially. Voluntary support for independent works, where owner-approved, is distinct from a service sale, booking or NAKEBUSEN transaction.
+
+**Human authority:** AI suggests. The human decides. Consent, privacy, dignity, community authority, attribution and evidence remain controlling requirements.
+
+**Status:** Consolidated discovery baseline / working architecture. It does not ratify the proposed FELOH Corpus Charter, create a legal institution, certify implementation or authorise deployment.
+
+**This repository's role:** Black-Afrika carries Afrika-focused research, recovery and documentation and houses the FELOH Corpus shared governance layer. Specialist repositories remain authoritative for their own engineering, enterprise, research, creative and asset records.
+
 **GitHub About (canonical):** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru.
 
 > **Institutional foundation in review · 23 December 2026**  
 > FELOH Corpus is being constituted as an independent intellectual institution originating from and supported by the FELOH ecosystem. The proposed [Charter](CHARTER.md), [institutional architecture](docs/INSTITUTIONAL-ARCHITECTURE.md), [decision register](docs/INSTITUTIONAL-DECISION-REGISTER.md) and [stewardship framework](docs/STEWARDSHIP-AND-CONTINUITY.md) are **PROPOSED, not yet ratified**. Existing accepted policies remain in force pending review. The Corpus does not claim statutory incorporation or an appointed steward body.
 
-**One corpus · three practices · shared authority.**
+**One FELOH ecosystem · distinct practices · shared authority.**
 
 Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. The FELOH Corpus is the shared source of record for identity, terminology, governance, research methods, evidence, provenance and cross-project navigation, housed in this repository alongside the Afrika research programme. Specialist repositories remain authoritative for their own engineering, creative work, business operations and assets. This repository connects those records; it does not duplicate or replace specialist ownership.
 
