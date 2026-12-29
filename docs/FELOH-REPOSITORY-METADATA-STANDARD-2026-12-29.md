@@ -94,3 +94,20 @@ The remaining three repository descriptions retain their existing canonical base
 The canonical dictionary was synchronised from the Black-Afrika master into all seven local mirrors. The local copies retain only a repository-specific mirror-authority line; the substantive dictionary body is identical to the master. README local-copy and master links remain in place.
 
 **Important distinction:** repository file updates do not mutate GitHub's Settings → General → Description, homepage or Topics fields. The previous settings read-back recorded five About descriptions matching and three outstanding; no repository-settings write capability is exposed in the connected GitHub toolset. Therefore this execution confirms exact repository-file copy and mirror synchronisation, not a fresh mutation of the GitHub About fields.
+
+## Project-overview metadata population · 29 December 2026
+
+All eight repositories now contain a dedicated **Canonical GitHub discovery metadata** section in `docs/PROJECT-OVERVIEW-2026-12-29.md`. Each section records the exact existing repository slug, canonical About description, shared public homepage, and repository-specific recommended topic set. The five owner-confirmed specialist descriptions are preserved verbatim. The three remaining descriptions retain the canonical baseline above.
+
+This is a repository-content update, not a GitHub Settings mutation. The sections explicitly distinguish documented metadata from values actually applied in Settings. All eight project-overview files were read back after writing and verified to contain the metadata section, matching repository slug, homepage and topics field. Commits:
+
+- `donfelohke`: `79d58a4fb842ba25980b576ce2db49c6f54e0f9b`
+- `donfelohke.github.io`: `24bc42afa91a663c32b0c25b8d409c00a5c9abfd`
+- `NAKEBUSEN-The-Black-Pearl`: `9b2879e01a0b1a4b72c7487eb32ab1cdbc78e945`
+- `WARENA-Digital`: `7721068da2195d389599bd85a5aac23e8e5f56b0`
+- `GENJE-Digital-Natives`: `1f4decbc01529c92efea9f099f801071bfecadd3`
+- `IKAI-Reflective-Computing`: `a98d4fb9b1e867ef5fdfba65b548b359a125fdd9`
+- `Black-Afrika`: `28fcac333f4f7d0547d068b8c79f71af0af5d356`
+- `Gallery`: `0fa35c031a241f749ffd49fdef762ec800a27be2`
+
+**Outstanding:** apply and independently read back the About descriptions, topics and homepage fields through GitHub repository administration. Do not report these settings as updated until the live repository objects confirm them.
