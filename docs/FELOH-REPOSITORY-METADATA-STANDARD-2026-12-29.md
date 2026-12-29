@@ -111,3 +111,9 @@ This is a repository-content update, not a GitHub Settings mutation. The section
 - `Gallery`: `0fa35c031a241f749ffd49fdef762ec800a27be2`
 
 **Outstanding:** apply and independently read back the About descriptions, topics and homepage fields through GitHub repository administration. Do not report these settings as updated until the live repository objects confirm them.
+
+## Documentation propagation record · 29 December 2026
+
+The canonical identity and public description are now repeated in the primary orientation set for every owned repository: root `README.md`, `docs/README.md` and `docs/PROJECT-OVERVIEW-2026-12-29.md`. These 24 files carry each repository's exact slug, current identity statement, canonical public platform and link to the master dictionary. The five owner-approved descriptions are retained verbatim. F3L0H, the public platform and Gallery have distinct functional identities and must not be represented as substitutes for the five specialist descriptions.
+
+This propagation is documentation-level. GitHub About description, homepage and topics remain separate repository Settings fields and require an administration-capable operation plus read-back verification. Do not mark those settings as applied based solely on documentation commits.
