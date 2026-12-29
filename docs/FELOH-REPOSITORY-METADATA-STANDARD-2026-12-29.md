@@ -1,6 +1,6 @@
 # FELOH Repository Metadata Standard — 29 December 2026
 
-**Status:** Owner-approved metadata values for application; GitHub settings not yet applied.  
+**Status:** Owner-approved canonical descriptions; the five owner-supplied specialist About descriptions were read back and verified as matching on 29 December 2026. Topic settings and the remaining three repository descriptions still require separate read-back / reconciliation.  
 **Scope:** The eight canonical public repositories owned by `donfelohke`.  
 **Authority:** Exact repository names below are canonical. Project identities are display names, not alternative repository slugs. The [Canonical Repository Identity, Reference and Reconciliation Policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) governs all copies and links.
 
@@ -30,7 +30,7 @@
 
 ## Application and verification
 
-Repository descriptions and topics are GitHub settings, separate from repository files. The connected GitHub interface used for this reconciliation exposes repository reads and content writes but does not expose repository Administration settings writes. Therefore descriptions and topics remain **PROPOSED FOR APPLICATION**, not applied. Before applying topics, retrieve current topic sets and reconcile them deliberately. After any settings change, read back all eight repository objects and topic endpoints and compare exact values.
+Repository descriptions and topics are GitHub settings, separate from repository files. The five owner-supplied specialist descriptions in this document were read back through the connected repository search and matched the approved text exactly; those five description fields therefore required no change. The other three repository descriptions and all topic sets still require dedicated read-back and reconciliation. The connected GitHub interface exposes repository reads and content writes but does not expose repository Administration settings writes, so any required settings mutations must be made through an authorized GitHub settings interface. After any settings change, read back all eight repository objects and topic endpoints and compare exact values.
 
 Do not rename repositories as part of this reconciliation. In particular, `Black-Afrika` remains the canonical repository name for the FELOH Corpus project. Do not use `FELOH-Corpus` or `feloh-corpus` as a repository slug or destination.
 
@@ -57,4 +57,4 @@ Do not rename repositories as part of this reconciliation. In particular, `Black
 
 `Gallery` remains a supporting governance repository. The profile README is rendered automatically and need not consume a pin.
 
-**Application status:** profile settings, repository descriptions and topic sets are not changed by this document. Apply only through an authorized settings-write path and verify by read-back.
+**Application status:** the five specialist About descriptions above were already aligned and verified; no settings mutation was required for them. The other repository descriptions, topic sets, profile settings and pin order remain subject to separate verification and authorized settings changes.
