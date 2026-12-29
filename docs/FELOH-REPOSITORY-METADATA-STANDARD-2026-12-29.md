@@ -8,7 +8,13 @@
 
 ## Canonical domain categories & statements · owner-supplied verbatim
 
-The following four repository domain labels and statements are canonical metadata values. Preserve spelling, punctuation and wording verbatim in repository documentation and public identity surfaces. They are distinct from GitHub About descriptions and do not replace specialist README content.
+The following five repository domain labels and statements are canonical metadata values. Preserve spelling, punctuation and wording verbatim in repository documentation and public identity surfaces. They are distinct from GitHub About descriptions and do not replace specialist README content.
+
+### 01 · Black-Afrika
+
+**Category:** Research & Knowledge Preservation
+
+**Canonical domain statement:** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future.
 
 ### 02 · WARENA-Digital
 
