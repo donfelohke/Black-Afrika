@@ -12,7 +12,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Communication and editorial governance
 
-**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy across all eight repositories. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
+**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs the six copy disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—across all eight repositories. Researchcopy, technical communication and UX microcopy remain cross-cutting modes. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
 
 **Canonical standards location:** [`standards/communication/`](standards/communication/)
 
