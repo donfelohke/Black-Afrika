@@ -24,7 +24,7 @@ Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, h
 
 **SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy—across all eight repositories. Copy Research / Researchcopy is the cross-cutting evidence discipline informing all six; it is not a seventh production channel. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
 
-**Canonical standards location:** [`standards/communication/`](standards/communication/)
+**Canonical standards location:** [communication standards index](standards/communication/README.md)
 
 - [**FELOH Communication & Design Doctrine**](standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) — principle and design foundation for the six production disciplines: Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy. Copy Research / Researchcopy is the cross-cutting evidence discipline, not a seventh production channel. Defines clarity, evidence, accessibility, quality gates and specialist-repository authority boundaries. **Owner-approved working standard · 29 December 2026; formal institutional ratification remains a separate governance decision.**  
   Full dated source: [docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md](docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md)
