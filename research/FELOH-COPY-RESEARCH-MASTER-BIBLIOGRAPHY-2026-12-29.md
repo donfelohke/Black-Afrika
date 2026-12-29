@@ -88,7 +88,7 @@ Never promote a proposal to implementation, a passing test to deployment, a merg
 ### 5.1 Audience research and content strategy
 
 - [University of Washington — Content Strategy](https://www.washington.edu/docs/best-practices/universal/content-strategy/) — content planning, audience research, audits, governance and measurement. University guidance; adapt methods to the project's actual users.
-- [Digital.gov — Plain Language](https://digital.gov/guides/plain-language/) — reader-centred government communication, clear structure and usable language. Useful for public-service and task-oriented content.
+- [Digital.gov — Plain Language Guide Series](https://digital.gov/guides/plain-language) — reader-centred government communication, clear structure and usable language. Useful for public-service and task-oriented content.
 - [GOV.UK Service Manual — Writing for User Interfaces](https://www.gov.uk/service-manual/design/writing-for-user-interfaces) — task-focused interface content, labels, actions and user needs. Strong reference for practical UX content design.
 - [Nielsen Norman Group — UX Writing Study Guide](https://www.nngroup.com/articles/ux-writing-study-guide/) — UX writing practice, interface language and research-oriented guidance. Practitioner synthesis; distinguish research findings from editorial recommendations.
 
@@ -153,7 +153,7 @@ Research use: distinguish music traditions, software tools, notation systems, mo
 
 - [UNESCO](https://www.unesco.org/en) — institutional research, heritage, education, language and cultural documentation resources; cite the specific programme or publication, not the institution generically.
 - [UNESCO Memory of the World](https://www.unesco.org/en/memory-world) — documentary heritage programme and register.
-- [Yale Library — African Studies Research Guides](https://guides.library.yale.edu/african) — research pathways into African collections and scholarly resources.
+- [Yale University Library — African Studies Research Methods Guide](https://guides.library.yale.edu/african-studies-research) and [African Collection Guide](https://guides.library.yale.edu/african-collection) — research pathways into African collections and scholarly resources.
 - [World Digital Library — Library of Congress](https://www.loc.gov/collections/world-digital-library/about-this-collection/) — digitised documentary and cultural materials; check provenance, catalogue metadata and rights.
 - [African Journals Online](https://www.ajol.info/) — African-published scholarly journals; assess each journal, article and review process individually.
 
