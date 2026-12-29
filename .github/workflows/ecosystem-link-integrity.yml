@@ -118,7 +118,7 @@ jobs:
       - name: Verify canonical portfolio checkout identities
         shell: bash
         run: |
-          workflow=".github/workflows/ecosystem-link-integrity.yml"
+          workflow="repositories/Black-Afrika/.github/workflows/ecosystem-link-integrity.yml"
           for repository in \
             donfelohke/donfelohke \
             donfelohke/donfelohke.github.io \
@@ -133,6 +133,20 @@ jobs:
             else
               grep -q "repository: $repository" "$workflow"
             fi
+          done
+          for entry in \
+            'donfelohke/donfelohke|repositories/donfelohke' \
+            'donfelohke/donfelohke.github.io|repositories/donfelohke.github.io' \
+            'donfelohke/Black-Afrika|repositories/Black-Afrika' \
+            'donfelohke/NAKEBUSEN-The-Black-Pearl|repositories/NAKEBUSEN-The-Black-Pearl' \
+            'donfelohke/WARENA-Digital|repositories/WARENA-Digital' \
+            'donfelohke/GENJE-Digital-Natives|repositories/GENJE-Digital-Natives' \
+            'donfelohke/IKAI-Reflective-Computing|repositories/IKAI-Reflective-Computing' \
+            'donfelohke/Gallery|repositories/Gallery'; do
+            IFS='|' read -r repository directory <<< "$entry"
+            expected="**Canonical repository:** \`$repository\`"
+            grep -Fq "$expected" "$directory/README.md" || { echo "::error::README identity mismatch: $repository"; exit 1; }
+            grep -Fqi 'ONLY NAKEBUSEN TRANSACTS' "$directory/README.md" || { echo "::error::Missing sole transaction boundary: $repository"; exit 1; }
           done
           if grep -nE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)|path: repositories/(feloh-corpus|NAKEBUSEN|WARENA|Genje|Ikai)([[:space:]]|$)' "$workflow"; then
             echo "::error::The audit workflow contains a non-canonical repository identity."
