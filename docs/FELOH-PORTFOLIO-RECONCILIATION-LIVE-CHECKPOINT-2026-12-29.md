@@ -121,3 +121,31 @@ The owner-approved rule is now explicit: the exact eight existing GitHub reposit
 - [Gallery #64](https://github.com/donfelohke/Gallery/pull/64)
 
 At the time of this update, automated checks passed for the profile, public platform, Corpus, NAKEBUSEN, WARENA, GENJE and Gallery. IKAI validation was queued. This is a staged implementation tranche, not proof that every file, workflow, external integration, deployment or repository setting has been reconciled. Continue the full eight-repository search and inspect each match in context.
+
+## Canonical destination and documentation reconciliation continuation · 29 December 2026
+
+Following the initial identity tranche, a further source-level cleanup was committed directly to the public-platform default branch. The outdated repository-bootstrap plan was replaced with a current eight-repository operating plan, and the bootstrap runbook was replaced with present-day portfolio operations and release controls. Identified old repository URL destinations in dated alignment, publication, ecosystem, research, copy, comparison, archive and evidence documents were redirected to the exact canonical repository slugs. Historical project names and dated claims remain as provenance; only operational destinations were corrected.
+
+Commits on `donfelohke/donfelohke.github.io` include:
+
+- `b4380a4833bda271b5a6d8e8f5e7dcf288b950bb` — current repository plan.
+- `701f06ecc067b9cf1a82392de708547c0c8ebcaa` — current operations runbook.
+- `814d47dd476bd96f6d25bc4c48a52fe334101a64` — FELOH alignment references.
+- `a46237a0432d31a0581a4a00cdaed1b1c662b4c7` — publication register.
+- `8f197ddd2867c17bce1eb1f69df9fddd8a3bdd99` — platform comparison.
+- `05004575d727770c07a7b6c33f4244577983922c` — platform quality review references.
+- `f1433f18bd0d966ee425602d4be703d6ba0bbda6` and `f1efa51f415a851b1a2e6c0804b01abac1b3dafe` — research and navigation audit references.
+- `c1df2dd03a8a8dc0925cc5f82b6ed5734cf47cc0` and `f9ae761c8404c88b76c092e110ccafe75481ab2c` — canonical alignment and copy research references.
+- `c3452bcec222c350aa6deba984ac3b1a8a62f582` and `daf1703b333679a08389714074dc08ec8cbb42b4` — archived research and design snapshot links.
+- `00b33a09bb6415c846cb92c380aad3d159525094` — editorial design/page plan references.
+- `b69f32873d394f75b38f6cb3965a8187809b425e`, `fc5d12bb425c4537bfc399144a43074b6b160ed8`, `a9c847e74ca0ddbb24c009e6cab4a1fd694e2a5d` and `341430f277639784409384d09835a5c2df84eccc` — ecosystem update, research integration, public facts and brand blueprint links.
+
+Directly fetched current public HTML routes (`index.html`, `about.html`, `nakebusen.html`, `practices.html`, `work.html`, `research.html`, `visit.html`) and current ecosystem directory documents. No old repository URL roots were found in those current files. GitHub code-search results can lag behind the default branch; the direct fetch is the basis for this route-level observation.
+
+The Corpus link-integrity workflow run `52439294837` has completed checkout, configuration validation, obsolete-owner-URL rejection and local Markdown/HTML/Org link checks across the seven checked-out portfolio repositories successfully. Its external-URL advisory audit and rendered IKAI portal-route check were still running at the last inspection; no overall success is claimed yet.
+
+The website workflow run for commit `701f06ecc067b9cf1a82392de708547c0c8ebcaa` passed Site checks and static site validation, while its Pages deployment job was cancelled after subsequent documentation-only commits. Later documentation commits did not produce a new Pages run. Therefore the current published deployment state remains unverified.
+
+Repository metadata proposals remain proposals: the connected GitHub tools expose repository reads but no description/topics/profile settings write operation. Do not claim descriptions, topics, pinned repositories, branch protections, or Pages settings were changed. The exact canonical inventory and README identities were verified; settings review remains a separate owner/admin gate.
+
+**Updated status:** repository identity and current public-route destinations have been reconciled at source level for the website. Local link-integrity checks are passing in the cross-repository audit workflow. External URL audit, rendered IKAI routes, full exhaustive file-level review, repository settings, Pages deployment, and real-browser/device/accessibility checks remain open. Overall portfolio status remains **PARTIALLY VERIFIED**, not complete.
