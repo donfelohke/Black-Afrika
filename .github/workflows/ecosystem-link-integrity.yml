@@ -159,7 +159,7 @@ jobs:
           grep -Fq 'Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey.' repositories/donfelohke.github.io/README.md
           grep -Fq 'baseurl: "/IKAI-Reflective-Computing"' repositories/IKAI-Reflective-Computing/_config.yml
           grep -Fq 'https://github.com/donfelohke/IKAI-Reflective-Computing' repositories/IKAI-Reflective-Computing/_layouts/default.html
-          if grep -Eq 'site-root/Ikai|baseurl: "/Ikai"|github.com/donfelohke/Ikai(["/]|$)' "$workflow" repositories/IKAI-Reflective-Computing/_config.yml repositories/IKAI-Reflective-Computing/_layouts/default.html; then
+          if grep -Eq 'baseurl: "/Ikai"|github.com/donfelohke/Ikai(["/]|$)' repositories/IKAI-Reflective-Computing/_config.yml repositories/IKAI-Reflective-Computing/_layouts/default.html; then
             echo "::error::Former IKAI repository path remains in active configuration."
             exit 1
           fi
