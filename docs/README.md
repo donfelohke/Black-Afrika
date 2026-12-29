@@ -439,3 +439,12 @@ The files above port the unique substantive additions from the earlier Before Af
 ## Current ecosystem copy and design authority
 
 - [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) — canonical cross-repository identity, metadata baseline, production copy disciplines, seven-page website map, design constraints, technical maturity and acceptance gates.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/Black-Afrika`  
+**Public identity:** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
