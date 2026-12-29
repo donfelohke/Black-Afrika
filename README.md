@@ -15,7 +15,7 @@
 
 **One corpus · many views · one practice.**
 
-The FELOH Corpus is the shared source of record for identity, terminology, governance, evidence, provenance and cross-project navigation. Specialist repositories remain authoritative for their own research, engineering, creative work, business operations and assets. This repository connects those records; it does not duplicate or replace them.
+Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. The FELOH Corpus is the shared source of record for identity, terminology, governance, research methods, evidence, provenance and cross-project navigation, housed in this repository alongside the Afrika research programme. Specialist repositories remain authoritative for their own engineering, creative work, business operations and assets. This repository connects those records; it does not duplicate or replace specialist ownership.
 
 **Founder and author:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/) · [GitHub portfolio](https://github.com/donfelohke?tab=repositories)
