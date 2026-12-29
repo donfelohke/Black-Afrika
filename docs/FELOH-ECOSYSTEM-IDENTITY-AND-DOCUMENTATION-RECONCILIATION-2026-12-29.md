@@ -89,3 +89,19 @@ No GitHub settings mutation is claimed here. Apply any approved description, top
 ## 7. Release discipline
 
 Keep all draft PRs open for review. Do not merge them as a batch without checking each repository's current head, checks, diff and local consequences. The public website remains unchanged until its PR is merged and a successful deployment is verified independently.
+
+
+## 6. Correction pass · 29 December 2026
+
+A deeper review of the proposed reconciliation PRs identified and corrected several inconsistencies before merge:
+
+- The canonical domain-statement inventory is **five**, not four. Black-Afrika is now explicitly statement 01, followed by WARENA, GENJE, IKAI and NAKEBUSEN.
+- **GENJE ZA WARENA** is the preferred expression; **GENJE WORKS** is retired and must not be described as preferred.
+- WARENA spelling guidance now explicitly identifies **Warna** as a misspelling.
+- The metadata standard now lists five domain statements.
+- The audit found two existing local dictionary copies at the same path (IKAI and the public website), not seven. Both were replaced from the corrected Black-Afrika master and checked for substantive equality. The other five repositories do not contain that dictionary at the same path.
+- The homepage repository directory now has Kiswahili translations for all nine entries. Regression tests cover those translations and the custom 404 page.
+- The architecture documentation now accurately records browser-local `localStorage` language preference persistence.
+- The independent-work support panel now distinguishes voluntary support from NAKEBUSEN service transactions. It explicitly warns against using NAKEBUSEN Till 3511456 for independent-work contributions. A separate recipient and payment destination remain unverified and must be confirmed before a payment CTA or instructions can be published.
+
+The Black-Afrika and IKAI correction commits passed their repository workflows. Website workflow validation is pending for the latest support-policy and regression-test updates. No PR was merged, and no production deployment was performed.
