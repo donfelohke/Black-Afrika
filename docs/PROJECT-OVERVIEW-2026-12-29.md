@@ -38,11 +38,11 @@ It does not replace specialist records, imply that all research is complete, rat
 Maintain source-linked programme indexes, regional evidence records, bibliographies, terminology registers, decision logs and cross-repository reconciliation. Prefer one authoritative record with clear mirrors over parallel competing masters.
 
 ## Start here
-- [Corpus documentation index](docs/README.md)
-- [Canonical dictionary](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md)
-- [Portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md)
-- [Repository identity policy](docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md)
-- [Evidence and editorial standards](EVIDENCE-AND-EDITORIAL-STANDARDS.md)
+- [Corpus documentation index](README.md)
+- [Canonical dictionary](FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md)
+- [Portfolio integration architecture](FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md)
+- [Repository identity policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md)
+- [Evidence and editorial standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md)
 
 ## Canonical GitHub discovery metadata
 
