@@ -7,7 +7,7 @@
 
 ## 1. Executive disposition
 
-The 29 December integration pass is merged across all eight repositories. The shared identity and practice boundaries are materially consistent in the current README openings. The multi-page website has been merged into `main`; PR #386 also corrected the About page's role line. The initial Pages deploy succeeded, and the post-#386 Pages workflow is still running. A post-deployment fetch returned the prior homepage snapshot, while the new routes were not accessible to the web verification client; CDN propagation or public-route availability therefore remains unverified. The Research Atlas now has expanded output and contribution sections, and its obsolete Corpus links were corrected. IKAI's canonical cross-repository links and naming-context corrections were merged. Profile, WARENA, GENJE and NAKEBUSEN identity/portfolio documents have also received focused canon corrections. The ecosystem is **not yet fully reconciled**: GitHub repository descriptions/topics remain stale or absent, the profile documentation index has a pending link-correction PR, and historical documentation and every individual About section have not yet received a complete line-by-line audit.
+The 29 December integration pass is merged across all eight repositories. The shared identity and practice boundaries are materially consistent in the current README openings. The multi-page website has been merged into `main`; PR #386 also corrected the About page's role line. The initial Pages deploy succeeded, and the post-#386 Pages workflow `52428254773` is still running. A post-deployment fetch returned the prior homepage snapshot, while the new routes were not accessible to the web verification client; CDN propagation or public-route availability therefore remains unverified. The Research Atlas now has expanded output and contribution sections, and its obsolete Corpus links were corrected. IKAI's canonical cross-repository links and naming-context corrections were merged. Profile, WARENA, GENJE and NAKEBUSEN identity/portfolio documents have also received focused canon corrections. The ecosystem is **not yet fully reconciled**: GitHub repository descriptions/topics remain stale or absent, the profile documentation index has a pending link-correction PR, and historical documentation and every individual About section have not yet received a complete line-by-line audit.
 
 This register distinguishes verified work from remaining work. It must be updated as each follow-up is merged and independently checked.
 
@@ -84,7 +84,7 @@ This is a bounded reconciliation snapshot, not a claim that every file has been 
 
 ## 8. Current pull-request state
 
-A live open-PR search across the eight repositories returned **zero open pull requests** after the first integration phase. Subsequent focused reconciliation PRs have since been merged; the post-merge open-PR count must be refreshed before declaring the queue empty. This is a point-in-time status, not a guarantee that new PRs will not appear.
+A refreshed live open-PR search across all eight repositories returned **zero open pull requests** after the focused reconciliation merges. The website's post-#386 Pages workflow remains an asynchronous deployment check, not an open PR. This is a point-in-time status, not a guarantee that new PRs will not appear.
 
 ## 9. Completion rule
 
