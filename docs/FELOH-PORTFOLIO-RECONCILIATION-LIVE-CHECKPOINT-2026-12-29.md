@@ -10,7 +10,7 @@ This checkpoint supplements, and does not silently replace, the [initial portfol
 
 ## Repository inventory and access
 
-The authenticated GitHub repository listing returned these eight public repositories, all on `main`, all unarchived, with administrative/push permissions available to the connected account:
+The authenticated GitHub repository listing returned these eight public repositories, all on `main` and unarchived. Content-write operations are available through the connected integration; repository Administration settings writes are not exposed by that interface:
 
 | Repository | Canonical role |
 |---|---|
