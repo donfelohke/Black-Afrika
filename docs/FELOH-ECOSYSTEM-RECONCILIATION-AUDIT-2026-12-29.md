@@ -112,3 +112,19 @@ The connected GitHub toolset available in this workflow exposes repository reads
 The ecosystem is ready to be called fully reconciled only when repository identities and settings are verified, all active copy agrees with specialist authority, all seven routes pass bilingual and browser acceptance, all links resolve, the latest deployment is verified, and historical conflicts have explicit dispositions.
 
 **Current assessment:** architecture and core copy materially aligned; homepage collaboration language corrected; full-site bilingual parity, repository metadata read-back/application, exhaustive link review, rendered-browser acceptance and latest deployment verification remain open.
+
+## Canonical dictionary established
+
+The [FELOH Canonical Dictionary & Metadata Vocabulary](FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) is now the shared lexical and metadata contract. It defines:
+
+- Exact repository slugs, project identities, ownership and authority boundaries.
+- Eight canonical GitHub About descriptions and proposed repository topic vocabulary.
+- FELOH / F3L0H, GRACE / NAKEBUSEN, GRIT / WARENA, GLORY / GENJE, IKAI, FELOH Corpus and Gallery.
+- WARENA acronym and casing; GENJE preferred expression; heritage/linguistic uncertainty notes.
+- Six copy-production disciplines and the cross-cutting Copy Research / Researchcopy role.
+- Evidence classes, maturity labels, decision states, NAKEBUSEN commercial vocabulary and Gallery asset states.
+- Source-of-truth precedence and a change-control protocol for future updates.
+
+All eight repository READMEs now link to the same canonical dictionary. The repository metadata standard, ecosystem copy/design/technical alignment document, website proposal and both principal documentation indexes also point to it. The dictionary is centralized rather than copied in full into every repository; this avoids creating eight divergent glossaries. Specialist READMEs retain local facts and point to the central vocabulary.
+
+A code search also surfaced dated historical website records containing older names, positioning or superseded route language. Those matches must be treated according to each document's explicit historical/superseded status, not silently treated as current identity. A complete historical-file disposition is still a separate release gate.
