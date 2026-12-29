@@ -55,3 +55,10 @@ No service prices, payment instructions, location facts, product maturity, resea
 7. Workflow and live deployment status are verified separately from source commits.
 
 **SHOW, DON'T TELL.** Demonstrate the work. Preserve the evidence. Keep the boundaries clear.
+
+
+## Follow-up reconciliation · 29 December 2026
+
+A second pass corrected a discipline-count inconsistency between the owner's six copy disciplines and an earlier seven-discipline phrasing. The canonical system now defines Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy as the six disciplines; Researchcopy, technical communication and UX microcopy are cross-cutting modes. All eight repository READMEs and six local application records were updated to align with that correction. The detailed inventory, commits and boundaries are recorded in [FELOH GitHub Ecosystem Reconciliation · 29 December 2026](FELOH-GITHUB-ECOSYSTEM-RECONCILIATION-2026-12-29.md).
+
+This follow-up did not change repository settings, account profile fields, website design, service terms, technical capability claims, research conclusions, asset permissions or deployment state. It is not evidence that all historical documentation or workflows have been audited.
