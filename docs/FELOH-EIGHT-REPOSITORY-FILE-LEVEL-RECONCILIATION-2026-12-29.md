@@ -137,7 +137,7 @@ Every change is to be made through focused branches and pull requests with passi
 ## 8. Completion criteria
 
 This audit is complete only when:
-- all 914 tracked files have an explicit disposition or a documented reason they cannot yet be classified;
+- all 917 tracked files have an explicit disposition or a documented reason they cannot yet be classified;
 - every active authority conflict is resolved or explicitly escalated;
 - all local and cross-repository links and references are checked;
 - each repository's tests/workflows and specialist validation gates are recorded;
@@ -147,7 +147,7 @@ This audit is complete only when:
 - repository metadata and profile settings are either read-back verified or clearly marked as unapplied;
 - the resulting registers identify evidence, commit SHAs, open risks and accountable next actions.
 
-**Current completion:** inventory baseline established; selected controlling documents reviewed; two confirmed authority conflicts resolved through merged specialist PRs; semantic review of all 914 files, complete website redesign/QA and bilingual parity remain in progress.
+**Current completion:** inventory baseline established; selected controlling documents reviewed; two confirmed authority conflicts resolved through merged specialist PRs; semantic review of all 917 files, complete website redesign/QA and bilingual parity remain in progress.
 
 
 ## Implementation addendum · seven-page metadata tranche · 29 December 2026
