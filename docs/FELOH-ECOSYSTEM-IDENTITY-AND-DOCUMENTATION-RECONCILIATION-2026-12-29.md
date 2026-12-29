@@ -63,7 +63,8 @@ At the latest checked commits:
 - GENJE repository baseline validation: **passed**.
 - IKAI validation and portal build: **passed**.
 - Gallery governance baseline validation: **passed**.
-- Website static-site validation and site checks had been running at the latest recorded head; GitHub Pages workflow was pending. Recheck the latest PR head before review or merge.
+- Website static-site validation, site checks and the GitHub Pages PR workflow: **passed** on the latest recorded website head. The PR workflow builds a review artifact; it does not deploy the production site.
+- The latest Black-Afrika audit-report/index commit has triggered fresh documentation-validation and ecosystem-link-integrity workflows; both were queued/pending at the time of this update. The immediately preceding Black-Afrika PR head had both checks passing. Recheck the newest head before review or merge.
 
 These workflow results validate the repository-specific automated checks. They do not constitute a human editorial approval, full documentation proofread, real-device accessibility sign-off or production deployment.
 
