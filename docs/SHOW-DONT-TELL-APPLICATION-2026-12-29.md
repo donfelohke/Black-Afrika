@@ -45,3 +45,11 @@ The Corpus charter and institutional architecture remain working proposals until
 - [ ] Corpus institutional status is not overstated.
 - [ ] Rights, consent and provenance are explicit.
 - [ ] Public navigation points to current canonical repository URLs.
+
+## Shared production taxonomy
+
+Apply the owner-approved FELOH SHOW, DON'T TELL Communication & Production System as the single cross-project standard: [canonical standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
+The six production disciplines are **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy**. **Copy Research / Researchcopy is the cross-cutting evidence discipline** informing all six; it is not a seventh production channel. Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes with their own specialist methods.
+
+Use **AUDIENCE → OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Preserve specialist source authority, evidence maturity, consent, accessibility and the actual channel constraints. This local application explains how the shared standard operates in this repository; it does not replace the canonical standard or claim formal institutional ratification.
