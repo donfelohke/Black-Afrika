@@ -76,13 +76,13 @@ Research claims must retain sources, dates, methods, confidence and limitations.
 
 | Principle | Practice | Responsibility | Canonical repository |
 |---|---|---|---|
-| **GRACE** | **NAKEBUSEN · ROOT** | Loc care, beauty, heritage and enterprise | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) |
+| **GRACE** | **NAKEBUSEN** | Loc care, beauty, heritage and enterprise; ROOT is a functional descriptor, not a practice identity | [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) |
 
 NAKEBUSEN's destination-area research is maintained in its specialist repository: [Malel local-area access and walk-in directory](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md). The specialist record distinguishes verified business/map listings from provisional walking radii and transport estimates.
-| **GRIT** | **WARENA · CAPABILITY** | Libre-first systems engineering and infrastructure | [WARENA](https://github.com/donfelohke/WARENA-Digital) |
-| **GLORY** | **GENJE / GENJENESS · EXPRESSION** | Creative authorship, sound and movement | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) |
+| **GRIT** | **WARENA** | Libre-first systems engineering and infrastructure; CAPABILITY is a functional descriptor, not a practice identity | [WARENA](https://github.com/donfelohke/WARENA-Digital) |
+| **GLORY** | **GENJE / GENJENESS** | Creative authorship, sound and movement; EXPRESSION is a functional descriptor, not a practice identity | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) |
 
-**FELOH** is the human author and founder, not an additional practice domain. **IKAI** is reflective-computing research integrating NAKEBUSEN and WARENA; it remains R&D / work in progress, not a separate enterprise or released product. **Gallery** governs asset provenance, rights and approval.
+**FELOH** is the human author and founder, not an additional practice domain. **IKAI** is reflective-computing research, not a fourth practice; **Gallery** is asset governance, not a practice. ROOT, CAPABILITY, INTEGRATION and EXPRESSION describe functions only. **IKAI** is reflective-computing research integrating NAKEBUSEN and WARENA; it remains R&D / work in progress, not a separate enterprise or released product. **Gallery** governs asset provenance, rights and approval.
 
 **NAKEBUSEN · Powered by WARENA**  
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
