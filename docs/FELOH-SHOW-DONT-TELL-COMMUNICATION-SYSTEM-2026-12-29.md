@@ -6,6 +6,8 @@
 **Authority:** FELOH Corpus maintains shared communication doctrine. Each specialist repository remains authoritative for its own facts, work, operations, research, creative authorship and asset decisions.  
 **Scope:** Founder profile, all owned repositories, public website, product and service narratives, interfaces, technical documentation, research publications, campaigns and creative work.
 
+**Document role:** Expanded explanatory and implementation companion. The normative cross-project working standard is [`standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md`](../standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). If wording differs, the standards document controls; this companion explains application and does not create a competing authority.
+
 > **COMMUNICATION IS DESIGN. DESIGN IS COMMUNICATION.**
 >
 > **SHOW, DON'T TELL. PROVE, DON'T PROMISE. MAKE THE NEXT STEP CLEAR.**
