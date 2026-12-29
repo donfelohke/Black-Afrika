@@ -7,7 +7,7 @@
 
 ## 1. Executive disposition
 
-The 29 December integration pass is merged across all eight repositories. The shared identity and practice boundaries are materially consistent in the current README openings. The multi-page website has been merged into `main`, and its GitHub Pages build/deploy workflow completed successfully. However, a post-deployment fetch still returned the prior homepage snapshot, while the new routes were not accessible to the web verification client; CDN propagation or public-route availability therefore remains unverified. The Research Atlas now has expanded output and contribution sections, and its obsolete Corpus links were corrected. IKAI's canonical cross-repository links and naming-context corrections were merged. The ecosystem is **not yet fully reconciled**: GitHub repository descriptions/topics remain stale or absent, the profile documentation index has a pending link-correction PR, and historical documentation and every individual About section have not yet received a complete line-by-line audit.
+The 29 December integration pass is merged across all eight repositories. The shared identity and practice boundaries are materially consistent in the current README openings. The multi-page website has been merged into `main`; PR #386 also corrected the About page's role line. The initial Pages deploy succeeded, and the post-#386 Pages workflow is still running. A post-deployment fetch returned the prior homepage snapshot, while the new routes were not accessible to the web verification client; CDN propagation or public-route availability therefore remains unverified. The Research Atlas now has expanded output and contribution sections, and its obsolete Corpus links were corrected. IKAI's canonical cross-repository links and naming-context corrections were merged. Profile, WARENA, GENJE and NAKEBUSEN identity/portfolio documents have also received focused canon corrections. The ecosystem is **not yet fully reconciled**: GitHub repository descriptions/topics remain stale or absent, the profile documentation index has a pending link-correction PR, and historical documentation and every individual About section have not yet received a complete line-by-line audit.
 
 This register distinguishes verified work from remaining work. It must be updated as each follow-up is merged and independently checked.
 
@@ -15,12 +15,12 @@ This register distinguishes verified work from remaining work. It must be update
 
 | Repository | Current role and README assessment | Outstanding reconciliation |
 |---|---|---|
-| `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | PR #75 merged as `8c01d5520796af0ff76ed4a108ba0e72455d4dcc`, updating the documentation index's old repository links. GitHub repository description/topics remain unapplied. Review older identity/portfolio documents for superseded wording and duplicate authority. |
-| `donfelohke/donfelohke.github.io` | Public platform. README describes the customer-first NAKEBUSEN route and wider FELOH discovery experience. | PR #385 merged as `7a24c76c53863e52a973c4cfcd64759def61bd09`; GitHub Pages build and deploy run `52426990082` succeeded. Public verification client still returns the previous homepage and cannot access the six additional route URLs; confirm propagation and all seven routes independently. |
-| `donfelohke/NAKEBUSEN-The-Black-Pearl` | GRACE / ROOT. README states Eldoret as current operating base, Lodwar/Kanamkemer as provenance, published services and direct enquiry, and ONLY NAKEBUSEN TRANSACTS. | Repository description/topics remain stale. Reconcile all historical location, pricing, service and payment copy against the current business source before changing it. |
-| `donfelohke/WARENA-Digital` | GRIT / CAPABILITY. README states WARENA's recursive acronym, engineering remit, executable demonstration boundary and NAKEBUSEN commercial boundary. | Repository description/topics remain stale. Review older service claims and engineering maturity records for deployment language that exceeds evidence. |
-| `donfelohke/IKAI-Reflective-Computing` | Reflective-computing research. README explicitly states research/work-in-progress status, NAKEBUSEN + WARENA relationship, no independent business, and qualified Turkana naming context. | PR #96 merged as `c6f1878344624357655cd4bd09c44fc35222d235`: active docs, knowledge-base index and wiki references now use current repository slugs; founder-provided naming context is qualified. Further historical source and evidence audit remains open. Repository description/topics remain stale. |
-| `donfelohke/GENJE-Digital-Natives` | GLORY / EXPRESSION. README describes Genge-rooted sound, livecoding, music, movement, choreography and embodied performance; distinguishes it from engineering and commerce. | Repository description/topics remain stale. Review older project names, creative claims, authorship and provenance. |
+| `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | PR #75 merged as `8c01d5520796af0ff76ed4a108ba0e72455d4dcc` (documentation links); PR #76 merged as `35cdd79708826ad32b71960051265a8e6c15a178` (canonical identity and portfolio system). GitHub repository description/topics remain unapplied. Historical portfolio records still need a bounded audit. |
+| `donfelohke/donfelohke.github.io` | Public platform. README describes the customer-first NAKEBUSEN route and wider FELOH discovery experience. | PR #385 merged as `7a24c76c53863e52a973c4cfcd64759def61bd09`; PR #386 merged as `f683002f9133dcdb63e7ccda6f672253f71fd827` to correct About roles. Initial Pages deploy succeeded; the post-#386 Pages workflow is pending. Public verification client still returns a previous homepage snapshot and cannot access the new route URLs; confirm propagation and all seven routes independently. |
+| `donfelohke/NAKEBUSEN-The-Black-Pearl` | GRACE / ROOT. README states Eldoret as current operating base, Lodwar/Kanamkemer as provenance, published services and direct enquiry, and ONLY NAKEBUSEN TRANSACTS. | PR #93 merged as `5ad095d13a362dd302b763ba1f7cef2050aeb622`, aligning two heritage notes with the current proposition and Corpus link. Repository description/topics remain stale; historical service/location/payment copy still needs a bounded audit. |
+| `donfelohke/WARENA-Digital` | GRIT / CAPABILITY. README states WARENA's recursive acronym, engineering remit, executable demonstration boundary and NAKEBUSEN commercial boundary. | PR #130 merged as `2442226ab4899ceaf00a814bddc103b371c7d82a`, correcting the Technology Constitution's WARENA expansion and IKAI naming context. Repository description/topics remain stale; continue auditing dated engineering maturity claims. |
+| `donfelohke/IKAI-Reflective-Computing` | Reflective-computing research. README explicitly states research/work-in-progress status, NAKEBUSEN + WARENA relationship, no independent business, and qualified Turkana naming context. | PR #96 merged as `c6f1878344624357655cd4bd09c44fc35222d235` (active links and knowledge index); PR #97 merged as `4f8285a51707b4ecefd2e57338ad806315662b20` (remaining legacy naming and self-links). Further historical source and evidence audit remains open. Repository description/topics remain stale. |
+| `donfelohke/GENJE-Digital-Natives` | GLORY / EXPRESSION. README describes Genge-rooted sound, livecoding, music, movement, choreography and embodied performance; distinguishes it from engineering and commerce. | PR #93 merged as `bafc7da06a6b53f9993356f92e2357ef586e57c8`, aligning active identity documents with GENJE = GREATNESS, WARENA = THE POWERFUL and distinct practice boundaries. Repository description/topics remain stale; continue authorship/provenance review. |
 | `donfelohke/Black-Afrika` | README's primary identity is FELOH Corpus, the shared governance, evidence, terminology, provenance and navigation layer. | Repository slug remains `Black-Afrika`; do not silently rename. The proposed `FELOH-Corpus` rename requires a separate redirect/link impact check. Repository description/topics remain stale. |
 | `donfelohke/Gallery` | Creative-asset governance. README correctly states that repository presence or merge does not grant publication approval. | Repository description/topics remain absent. Continue asset-manifest and approval-state review before any public media use. |
 
@@ -47,7 +47,12 @@ The About page's Open Graph title was inconsistent with its document title; the 
 Merged PR: https://github.com/donfelohke/donfelohke.github.io/pull/385  
 Merge commit: `7a24c76c53863e52a973c4cfcd64759def61bd09`  
 IKAI link reconciliation: https://github.com/donfelohke/IKAI-Reflective-Computing/pull/96 (merged)  
-Profile documentation link reconciliation: https://github.com/donfelohke/donfelohke/pull/75 (merged; `8c01d5520796af0ff76ed4a108ba0e72455d4dcc`)
+Profile documentation link reconciliation: https://github.com/donfelohke/donfelohke/pull/75 (merged; `8c01d5520796af0ff76ed4a108ba0e72455d4dcc`)  
+Profile identity/portfolio reconciliation: https://github.com/donfelohke/donfelohke/pull/76 (merged; `35cdd79708826ad32b71960051265a8e6c15a178`)  
+WARENA constitution reconciliation: https://github.com/donfelohke/WARENA-Digital/pull/130 (merged; `2442226ab4899ceaf00a814bddc103b371c7d82a`)  
+GENJE identity reconciliation: https://github.com/donfelohke/GENJE-Digital-Natives/pull/93 (merged; `bafc7da06a6b53f9993356f92e2357ef586e57c8`)  
+NAKEBUSEN heritage identity reconciliation: https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/93 (merged; `5ad095d13a362dd302b763ba1f7cef2050aeb622`)  
+Website About role correction: https://github.com/donfelohke/donfelohke.github.io/pull/386 (merged; `f683002f9133dcdb63e7ccda6f672253f71fd827`)
 
 ## 5. Repository metadata status
 
@@ -64,10 +69,10 @@ The connected GitHub integration used for this pass exposes repository reads and
 
 | Priority | Work | Acceptance condition |
 |---|---|---|
-| P0 | Verify merged multi-page Pages deployment | GitHub Pages build/deploy succeeded; confirm CDN propagation and that all seven public routes and local assets return the new content. |
+| P0 | Verify merged multi-page Pages deployment | Confirm the post-#386 Pages workflow succeeds, CDN propagation completes, and all seven public routes/local assets return the new content. |
 | P0 | Check obsolete Corpus URL across all public pages and repositories | Research Atlas links are corrected; broader link inventory must confirm no remaining stale `feloh-corpus` slug references. |
 | P1 | Apply eight repository descriptions and differentiated topics | GitHub settings read-back exactly matches approved descriptions and topics. |
-| P1 | Audit every About section and repository documentation index | Inventory records each occurrence, disposition and source of authority; profile index PR #75 is checked/merged; all remaining obsolete claims corrected through focused PRs. |
+| P1 | Audit every About section and repository documentation index | README and documentation-index surfaces have been checked across eight repos; profile index PR #75 and profile identity PR #76 are merged. Finish historical About/identity references and maintain an occurrence/disposition inventory. |
 | P1 | Reconcile historical and current material | No unresolved conflict in identity, service scope, location, commercial boundary, technical maturity, research status or provenance. |
 | P1 | Complete public-page QA | Mobile/desktop, keyboard, focus, contrast, 200% zoom, reduced motion, canonical metadata, sitemap, internal links and published content checked. |
 | P2 | Decide whether to rename `Black-Afrika` to `FELOH-Corpus` | Owner decision, link inventory, redirect behaviour and all references verified before any rename. |
@@ -79,7 +84,7 @@ This is a bounded reconciliation snapshot, not a claim that every file has been 
 
 ## 8. Current pull-request state
 
-A live open-PR search across the eight repositories returned **zero open pull requests** after merges of website PR #385, Corpus PR #268, IKAI PR #96 and profile PR #75. This is a point-in-time status, not a guarantee that new PRs will not appear.
+A live open-PR search across the eight repositories returned **zero open pull requests** after the first integration phase. Subsequent focused reconciliation PRs have since been merged; the post-merge open-PR count must be refreshed before declaring the queue empty. This is a point-in-time status, not a guarantee that new PRs will not appear.
 
 ## 9. Completion rule
 
