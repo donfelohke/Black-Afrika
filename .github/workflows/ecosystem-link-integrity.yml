@@ -80,7 +80,7 @@ jobs:
         uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1.0.13
         with:
           source: repositories/IKAI-Reflective-Computing
-          destination: repositories/site-root/Ikai
+          destination: repositories/site-root/IKAI-Reflective-Computing
 
       - name: Check out GENJE
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -113,7 +113,7 @@ jobs:
       - name: Verify audit configuration path
         run: |
           test -f repositories/Black-Afrika/lychee.toml
-          test -d repositories/site-root/Ikai
+          test -d repositories/site-root/IKAI-Reflective-Computing
 
       - name: Verify canonical portfolio checkout identities
         shell: bash
@@ -204,7 +204,7 @@ jobs:
             --index-files index.html
             --fallback-extensions html
             --config repositories/Black-Afrika/lychee.toml
-            './repositories/site-root/Ikai/**/*.html'
+            './repositories/site-root/IKAI-Reflective-Computing/**/*.html'
           fail: true
           format: markdown
           output: lychee/ikai-out.md
