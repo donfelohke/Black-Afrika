@@ -122,3 +122,8 @@ Show the source chain: citations, provenance, evidence class, method, confidence
 The current FELOH production standard is the [29 December SHOW, DON'T TELL Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). It governs **BRANDCOPY · DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · CREATIVE COPY**. Copy Research / Researchcopy is the cross-cutting evidence discipline, not a seventh production channel. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Specialist repositories remain authoritative for their own facts and maturity.
 
 See the [portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) and [repository metadata proposal](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). Repository settings remain pending; this documentation does not imply profile or repository administration changes.
+
+
+## Live portfolio reconciliation · 29 December 2026
+
+The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
