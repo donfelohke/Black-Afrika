@@ -140,3 +140,8 @@ The current eight-repository inventory, source-level website inspection, confirm
 
 
 Canonical repository identity and cross-project link rules are governed by the [Repository Identity & Canonical Reference Policy](docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md). The canonical repository slug is `Black-Afrika`; FELOH Corpus is the project identity, not a second repository name.
+
+
+## Shared copy, design and technical authority
+
+Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
