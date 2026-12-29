@@ -1,7 +1,7 @@
 # FELOH Ecosystem Identity & Documentation Reconciliation
 
 **Date:** 29 December 2026  
-**Status:** Proposed reconciliation register; changes are in open draft pull requests and are not yet merged.  
+**Status:** Proposed reconciliation register; seven documentation PRs are open and ready for review; the public website PR remains draft. None is merged.  
 **Authority:** FELOH Corpus, repository `donfelohke/Black-Afrika`.  
 **Scope:** Canonical identity surfaces, repository READMEs, documentation indexes, controlled dictionary mirrors and active public-website architecture records.
 
@@ -39,7 +39,7 @@ The wider architecture also includes supporting identities and functions:
 
 ## 3. Proposed changes by repository
 
-All links below are open draft pull requests. None has been merged.
+All links below are open pull requests. The seven documentation PRs are ready for review; the website PR remains draft pending physical-device accessibility checks. None has been merged.
 
 | Repository | Draft PR | Scope |
 |---|---|---|
@@ -64,7 +64,7 @@ At the latest checked commits:
 - IKAI validation and portal build: **passed**.
 - Gallery governance baseline validation: **passed**.
 - Website static-site validation, site checks and the GitHub Pages PR workflow: **passed** on the latest recorded website head. The PR workflow builds a review artifact; it does not deploy the production site.
-- The latest Black-Afrika audit-report/index commit has triggered fresh documentation-validation and ecosystem-link-integrity workflows; both were queued/pending at the time of this update. The immediately preceding Black-Afrika PR head had both checks passing. Recheck the newest head before review or merge.
+- The latest Black-Afrika audit-report/index commit has triggered fresh documentation-validation and ecosystem-link-integrity workflows; both were queued/pending at the time of this update. The immediately preceding Black-Afrika PR head had both checks passing. Recheck this latest report-only commit before merge.
 
 These workflow results validate the repository-specific automated checks. They do not constitute a human editorial approval, full documentation proofread, real-device accessibility sign-off or production deployment.
 
