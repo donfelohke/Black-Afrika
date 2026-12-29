@@ -7,7 +7,7 @@
 
 ## 1. Executive disposition
 
-The 29 December integration pass is merged across all eight repositories. The shared identity and practice boundaries are materially consistent in the current README openings. The ecosystem is **not yet fully reconciled**: GitHub repository descriptions/topics remain stale or absent; the multi-page website remains in an open PR; a stale FELOH Corpus URL was found in the Research Atlas and is being corrected in that PR; and historical documentation and every individual About section have not yet received a complete line-by-line audit.
+The 29 December integration pass is merged across all eight repositories. The shared identity and practice boundaries are materially consistent in the current README openings. The ecosystem is **not yet fully reconciled**: GitHub repository descriptions/topics remain stale or absent; the multi-page website has been merged into `main`; the two stale FELOH Corpus URLs found in the Research Atlas were corrected before merge; and historical documentation and every individual About section have not yet received a complete line-by-line audit.
 
 This register distinguishes verified work from remaining work. It must be updated as each follow-up is merged and independently checked.
 
@@ -16,7 +16,7 @@ This register distinguishes verified work from remaining work. It must be update
 | Repository | Current role and README assessment | Outstanding reconciliation |
 |---|---|---|
 | `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | GitHub repository description/topics remain unapplied. Review older identity/portfolio documents for superseded wording and duplicate authority. |
-| `donfelohke/donfelohke.github.io` | Public platform. README describes the customer-first NAKEBUSEN route and wider FELOH discovery experience. | PR #385 is still open. Merge only after its updated validation passes; then verify Pages deployment and all seven public routes. |
+| `donfelohke/donfelohke.github.io` | Public platform. README describes the customer-first NAKEBUSEN route and wider FELOH discovery experience. | PR #385 was merged as `7a24c76c53863e52a973c4cfcd64759def61bd09`. Verify the resulting Pages deployment and all seven public routes. |
 | `donfelohke/NAKEBUSEN-The-Black-Pearl` | GRACE / ROOT. README states Eldoret as current operating base, Lodwar/Kanamkemer as provenance, published services and direct enquiry, and ONLY NAKEBUSEN TRANSACTS. | Repository description/topics remain stale. Reconcile all historical location, pricing, service and payment copy against the current business source before changing it. |
 | `donfelohke/WARENA-Digital` | GRIT / CAPABILITY. README states WARENA's recursive acronym, engineering remit, executable demonstration boundary and NAKEBUSEN commercial boundary. | Repository description/topics remain stale. Review older service claims and engineering maturity records for deployment language that exceeds evidence. |
 | `donfelohke/IKAI-Reflective-Computing` | Reflective-computing research. README explicitly states research/work-in-progress status, NAKEBUSEN + WARENA relationship, no independent business, and qualified Turkana naming context. | Repository description/topics remain stale. Review all older device, sensing, privacy and naming claims against current research status and evidence. |
@@ -40,11 +40,12 @@ The current README openings support these shared boundaries:
 
 The multi-page website proposal contains seven routes: Home, About, NAKEBUSEN, Practices, Work, Research and Visit. Its stated architecture preserves static HTML/CSS, no framework, no tracking, no remote font/CDN dependency, no decorative images, and NAKEBUSEN as the only transaction interface.
 
-Review of `research.html` on PR #385 found two links using the obsolete repository URL `github.com/donfelohke/feloh-corpus`. These must point to the actual current repository `github.com/donfelohke/Black-Afrika` until a repository rename is completed. The Research Atlas already includes the three programmes, source-linked records, disciplines, repository authority, research lifecycle and evidence classes [S/P/C/U]. The follow-up adds explicit research-output types and contribution/review guidance, and adds regression assertions for those sections.
+Review of `research.html` in PR #385 found two links using the obsolete repository URL `github.com/donfelohke/feloh-corpus`. Both were corrected to `github.com/donfelohke/Black-Afrika` before merge. The Research Atlas includes the three programmes, source-linked records, disciplines, repository authority, research lifecycle and evidence classes [S/P/C/U]. The merged follow-up adds explicit research-output types and contribution/review guidance, and regression assertions for those sections.
 
 The About page's Open Graph title was inconsistent with its document title; the follow-up aligns it to “About FELOH · F3L0H”.
 
-PR: https://github.com/donfelohke/donfelohke.github.io/pull/385
+Merged PR: https://github.com/donfelohke/donfelohke.github.io/pull/385  
+Merge commit: `7a24c76c53863e52a973c4cfcd64759def61bd09`
 
 ## 5. Repository metadata status
 
@@ -61,8 +62,8 @@ The connected GitHub integration used for this pass exposes repository reads and
 
 | Priority | Work | Acceptance condition |
 |---|---|---|
-| P0 | Complete PR #385 Research and multi-page validation | All checks pass at final head; merge recorded; Pages deploy succeeds; all seven routes and local assets return successfully. |
-| P0 | Correct obsolete Corpus URL in public Research Atlas | No live site or repository page links to the obsolete `feloh-corpus` slug unless an actual rename and redirect are verified. |
+| P0 | Verify merged multi-page Pages deployment | All seven routes and local assets return successfully after the merge; deployment workflow and live content are confirmed. |
+| P0 | Check obsolete Corpus URL across all public pages and repositories | Research Atlas links are corrected; broader link inventory must confirm no remaining stale `feloh-corpus` slug references. |
 | P1 | Apply eight repository descriptions and differentiated topics | GitHub settings read-back exactly matches approved descriptions and topics. |
 | P1 | Audit every About section and repository documentation index | Inventory records each occurrence, disposition and source of authority; obsolete claims corrected through focused PRs. |
 | P1 | Reconcile historical and current material | No unresolved conflict in identity, service scope, location, commercial boundary, technical maturity, research status or provenance. |
