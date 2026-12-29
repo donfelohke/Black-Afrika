@@ -42,7 +42,7 @@ Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, h
 - [FELOH 347-Question Architecture Consolidation](docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — dated synthesis of the completed discovery interview and the shared ecosystem, research, technical, governance and transformation baseline. **Working discovery record; not a ratified institutional Charter or implementation claim.**
 - [GitHub Ecosystem Transformation Execution Record · 27 December 2026](docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — read-only inventory conclusion and first authorised implementation tranche.
 - [SHOW, DON'T TELL implementation record · 29 December 2026](docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — commits, changed surfaces, acceptance criteria and explicit release boundaries.
-- [FELOH Repository Metadata Standard · 27 December 2026](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — approved descriptions and topic proposals for all eight repositories; settings application remains pending the required GitHub Administration-write capability.
+- [FELOH Repository Metadata Standard · 29 December 2026](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — canonical descriptions and topic proposals with direct GitHub read-back: five descriptions match; the profile differs, website and Gallery descriptions are absent, and all eight topic sets remain empty. Repository-settings writes require an authorized GitHub Administration interface.
 
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
 
