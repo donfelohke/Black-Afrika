@@ -280,3 +280,14 @@ A subsequent workflow read-back supersedes the earlier statement that no workflo
 - Corpus Ecosystem link integrity baseline run [#822](https://github.com/donfelohke/Black-Afrika/actions/runs/52451390785) remained pending at the latest read-back. The preceding run #821 was cancelled; do not treat it as a pass.
 
 These results verify the named workflow jobs only. They do not complete the full semantic review or the external URL advisory scan.
+
+
+## Further identity propagation and metadata read-back · 29 December 2026
+
+The practice-label reconciliation was extended from the front-door README and documentation indexes into 15 IKAI research records. The notices distinguish the three practices (**GRACE · NAKEBUSEN**, **GRIT · WARENA**, **GLORY · GENJE**) from IKAI's reflective-computing research role and clarify that “MIRROR” is a research theme / embodiment, not a fourth practice. The IKAI name note now explicitly limits itself to founder-provided language context. The IKAI master dossier and 24 November ecosystem snapshot also use the current identity mapping and preserve dated historical provenance.
+
+The Corpus validation assertion was updated after a run exposed its obsolete expectation of `GENJE / GENJENESS · EXPRESSION`. The revised regression check tests the canonical `GLORY · GENJE / GENJENESS` practice row. Knowledge-base validation passed on commit `0eed711b07d88d6d8d49d160e4c8a5a1fb5ada0a` (run `52451132380`). WARENA repository validation passed on its updated README commit `ebce0d16403b58b9b759eddcef27e6b7d6eb33eb` (run `52451189426`). IKAI's latest validation after the 15-record propagation was queued at last read-back (run `52451502531`); no pass is claimed yet. The latest Corpus link-integrity workflow has passed local link and rendered IKAI route checks, while its external URL advisory remains in progress / pending final outcome.
+
+A fresh API read-back confirms the same GitHub Settings gap: five descriptions exact, founder profile description still old, Gallery and website descriptions absent, all eight topic arrays empty and all eight homepage fields empty. These values are documented but have not been mutated because the connected GitHub interface exposes no Administration/profile-settings write operation.
+
+**Status remains PARTIALLY VERIFIED.** The 937-file inventory is unchanged; targeted semantic propagation is not a completion certificate for all 860 Markdown files. Website bilingual parity, browser/accessibility acceptance, profile/pin administration, IKAI Pages enablement and full specialist research/technical semantic review remain open.
