@@ -54,6 +54,8 @@ These are the canonical domain definitions for the four specialist practice repo
 
 ## Current canonical source set · 29 December 2026
 
+- [FELOH Ecosystem Identity & Documentation Reconciliation — 29 December 2026](FELOH-ECOSYSTEM-IDENTITY-AND-DOCUMENTATION-RECONCILIATION-2026-12-29.md) — cross-repository identity map, README/index reconciliation, validation status and remaining release gates.
+
 - [FELOH Canonical Dictionary & Metadata Vocabulary](FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) — exact repository identities, verbatim About descriptions, role boundaries, terminology, evidence/maturity vocabulary and copy disciplines.
 - [FELOH Repository Metadata Standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — canonical description strings, repository-specific topic proposals, homepage policy and the distinction between documentation and live GitHub Settings.
 - [Repository Identity, Canonical Reference and Reconciliation Policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) — exact current slugs, link policy, authority precedence and historical-name handling.
