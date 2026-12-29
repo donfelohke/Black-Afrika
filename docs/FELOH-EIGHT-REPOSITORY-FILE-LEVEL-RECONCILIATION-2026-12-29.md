@@ -160,3 +160,34 @@ The website's seven public routes received a shared social-metadata contract in 
 - PR static publication regression tests and static validation passed. The merge's GitHub Pages deployment is being checked separately; browser and accessibility acceptance remain open.
 
 This improves share-preview and search metadata consistency; it does not constitute the complete visual redesign, full Kiswahili translation, human language review or seven-route browser acceptance.
+
+
+## Live recursive-tree refresh · 29 December 2026
+
+This addendum records a new authenticated recursive-tree snapshot after subsequent 29 December documentation commits. It supersedes the earlier 914-file count as the current inventory, while preserving that earlier count as a dated baseline. Every response reported `truncated=false`.
+
+| Repository | Main commit SHA | Recursive tree SHA | Files | Directories | Workflow files |
+|---|---|---|---:|---:|---:|
+| `donfelohke` | `477bec1438315f3deda1c85f4614a782485bfcee` | `a873ced584f980a8f8a40014031cbb984f76cbf8` | 29 | 3 | 1 |
+| `donfelohke.github.io` | `a6f1b90523945513a607aa5d58face5119646af0` | `02f3aec841d77220148565894fc413db21a293a7` | 160 | 9 | 3 |
+| `Black-Afrika` | `3ab5e88f39ef441854e51e33732327c4070ed0df` | `67d8746232076d3cfa0d791c4f16471c59a9f913` | 333 | 47 | 2 |
+| `NAKEBUSEN-The-Black-Pearl` | `ef8a5cfbc3e923ab19543dd717db99214c9d1bd4` | `4f27dd9fdaeee14c175cc41c9313a18b439b61f7` | 62 | 3 | 1 |
+| `WARENA-Digital` | `de78399f8865c55a15abfde5b648ddbc18ffa270` | `d486ad22e70d3f99b9456077e2f77cfebb1cb5fb` | 146 | 11 | 1 |
+| `IKAI-Reflective-Computing` | `e063c775840ca824ee0ffbb7c8bb7c1cd5ccea6e` | `11bcfc1e073c0c31a0cd8f12a6e871ffc63ad3aa` | 96 | 17 | 1 |
+| `GENJE-Digital-Natives` | `76afc4a075e029e189233882a8e8272531ce2d53` | `f9c99c31d887dc75012b565bbf4163079040ad15` | 59 | 4 | 1 |
+| `Gallery` | `0a41bf7ea74485aee56f19145ad938960c930e04` | `6ff0e5c03ef13a3368753aa5554a9d221de08129` | 32 | 3 | 1 |
+| **Total** | **8 repositories** | — | **917** | **97** | **11** |
+
+The earlier 914-file register and 913-file issue note refer to earlier snapshots and are not the current count. The current 917-file total is reproducible from the exact commit/tree SHAs above. The increase relative to the 914-file baseline is concentrated in the Corpus repository (330 → 333); the other seven repository file counts are unchanged in this refresh.
+
+### Current audit boundary
+
+- The 917 count establishes the current tracked-file inventory at the listed commits; it does **not** mean all 917 files have been semantically reviewed.
+- The seven-page route inventory remains unchanged.
+- The eight repositories returned no open pull requests in the authenticated read-back.
+- The website's six secondary routes remain English-only; portfolio-wide EN/SW parity is not complete.
+- Repository topic sets were empty on all eight repositories at read time. The website and Gallery descriptions were null. Existing proposed descriptions/topics remain unapplied because the connected integration does not expose repository Administration settings writes.
+- The website's newest Pages, Site checks and Static site validation runs for commit `a6f1b90523945513a607aa5d58face5119646af0` were pending/queued at the time of observation; do not infer their final result from this snapshot.
+- Real-browser acceptance, full accessibility review, and deployed-page parity remain open under website issue [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187).
+
+This addendum refreshes the inventory evidence only. It does not close the semantic file review, metadata application, website acceptance, security/governance review or final release gates.
