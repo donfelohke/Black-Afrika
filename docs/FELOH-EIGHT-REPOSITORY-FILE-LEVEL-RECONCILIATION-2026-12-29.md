@@ -283,3 +283,21 @@ The IKAI repository validation workflow reported **success** for the layout/base
 The ecosystem link-integrity workflow now checks all eight checked-out repository READMEs for their exact canonical About description strings, in addition to the canonical repository identity and sole transaction boundary. It also checks the IKAI Jekyll `baseurl`, the canonical repository link in the active layout, and rejects the former `/Ikai` path in active configuration. Change committed as `b6d1a361e69935276bc197ab8f994c8a51a684d7`.
 
 The workflow is a regression guard for the eight README metadata strings and active IKAI path configuration. It is not a semantic parser for all documentation and does not replace the remaining file-by-file audit. The latest run triggered by this commit must pass before this new guard is counted as CI-verified.
+
+
+## Canonical practice mapping and specialist-copy alignment · 29 December 2026
+
+The shared dictionary now explicitly distinguishes the canonical practice identities from functional descriptors:
+
+- **GRACE · NAKEBUSEN** — loc-care enterprise and sole commercial transaction interface.
+- **GRIT · WARENA** — systems engineering and technical capability.
+- **GLORY · GENJE / GENJENESS** — creative expression and digital-native practice.
+- **IKAI** — reflective-computing research; not a fourth practice.
+- **FELOH Corpus** — shared canon and governance; **F3L0H** is the connecting founder/author identity.
+- **Gallery** — asset provenance, rights, consent and publication governance.
+
+`ROOT`, `CAPABILITY`, `INTEGRATION` and `EXPRESSION` are now explicitly documented as functional descriptors only; they must not replace the GRACE · GRIT · GLORY mapping. This clarification was added to the canonical dictionary in Black-Afrika (commit `6ecb48aca7ef85baedd006200ebec04bb4b169be`) and its controlled IKAI mirror (commit `f22ba826d2589d679611a04b8d52438174698f86`).
+
+The active IKAI root README and documentation index were also aligned with the canonical mapping. The IKAI README's founder-provided Turkana name context now uses the attributed wording “house or homestead”; the docs index uses the same wording. The spelling relationship and community interpretation remain explicitly unverified. Commits: README `59347eac15dfc388afe2dead7a77db697a0e0eb0` and related-repository map `6f74ce2f9a9d2cd1ece6954b2321101ccef17c24`; docs index mapping `821da3db41a1a893da23fc8232b9d16b0064de05` and name wording `e93cb356c3465e0f72d8f8dc7473f6cbb7364411`.
+
+The Corpus link-integrity workflow now contains exact-string regression checks for all eight README About descriptions, canonical repository identity blocks, the sole transaction boundary and IKAI's active project-site path. The new checks are committed in `b6d1a361e69935276bc197ab8f994c8a51a684d7`. The latest run triggered by the subsequent canonical-dictionary update is still required for final CI confirmation.
