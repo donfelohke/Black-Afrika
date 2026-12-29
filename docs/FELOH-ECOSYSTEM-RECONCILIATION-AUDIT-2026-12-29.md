@@ -128,3 +128,23 @@ The [FELOH Canonical Dictionary & Metadata Vocabulary](FELOH-CANONICAL-DICTIONAR
 All eight repository READMEs now link to the same canonical dictionary. The repository metadata standard, ecosystem copy/design/technical alignment document, website proposal and both principal documentation indexes also point to it. The dictionary is centralized rather than copied in full into every repository; this avoids creating eight divergent glossaries. Specialist READMEs retain local facts and point to the central vocabulary.
 
 A code search also surfaced dated historical website records containing older names, positioning or superseded route language. Those matches must be treated according to each document's explicit historical/superseded status, not silently treated as current identity. A complete historical-file disposition is still a separate release gate.
+
+
+## Canonical dictionary replication — 29 December 2026
+
+The complete canonical dictionary was replicated to the same path in all eight canonical repositories:
+
+`docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md`
+
+- `donfelohke` — `eeca95297044bc7a641c14d650f9c017de3999bc`
+- `donfelohke.github.io` — `c166e819eb62b5c8255d71b891aa693ae8b53d9c`
+- `NAKEBUSEN-The-Black-Pearl` — `6644292c6905fd78be64bcf3b8c05a22990d789f`
+- `WARENA-Digital` — `ce5fe0438379a61f2a8b3a9e297fab0ec7335dd9`
+- `GENJE-Digital-Natives` — `0e11ee5cd6da41d1fe77828b22f73cbbeeb2bd60`
+- `IKAI-Reflective-Computing` — `ad3faf21b69ccabee50151289e36a028fa029f8e`
+- `Black-Afrika` — canonical master, already present
+- `Gallery` — `49ea330585a3c459944714ca01c40cd1f648f9d0`
+
+The seven non-master README files now link to their local dictionary copy and to the Black-Afrika master. The Black-Afrika README continues to link to the canonical master. Read-back verification confirmed the dictionary file exists in all eight repositories and that all eight README files contain the local path and master reference.
+
+The local copies are controlled mirrors, not independent authorities. Future dictionary changes must be made in Black-Afrika first, then propagated to all seven mirrors, with README/index links and hashes checked. A successful file read-back verifies presence and linkage; it does not by itself certify all other repository metadata settings or release gates.
