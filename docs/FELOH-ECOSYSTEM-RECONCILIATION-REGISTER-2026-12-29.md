@@ -130,3 +130,53 @@ Keep website issue [#187](https://github.com/donfelohke/donfelohke.github.io/iss
 After the initial addendum, the website README received two further corrections:
 - Remaining links to the obsolete Corpus copy-system path were redirected to the canonical `standards/communication/` document (`efd551814c7092d778128c24984cef79b75ad218`).
 - The README now states accurately that EN/SW translation is currently implemented on the homepage only; the six subpages remain English-only. It also describes WCAG 2.2 as a target rather than a certified result (`d22340f5d65e3a86e27d9dc901e647f662fb64b8`).
+
+
+## 6. Approved ecosystem-wide update · 29 December 2026
+
+### Website shared experience
+
+The six subpages now share the homepage's identity header structure, primary route navigation and five-action floating dock. They also load the shared editorial stylesheet. Source changes are committed to the website `main` branch:
+
+- `about.html` — `2a83d1d2ec2980b2e4581f9937f7de99001d7458`
+- `nakebusen.html` — `22ef6218167a3a72b5176bdbfcdcaef57c1daa0b`
+- `practices.html` — `d316435d0009e013ec21b466ba1b774ab9123732`
+- `work.html` — `2fb2af25a3920d7894e4215a493bc490ba8cb07d`
+- `research.html` — `6e6e3d2800637b8d3efa564c6e285b6c16d5f4c8`
+- `visit.html` — `6142e12cf97523136181e21e41e299e153371525`
+
+The homepage remains the only route with a working EN/SW toggle and translated strings. The other six pages are still English-only. No inert language control was added. The seven routes are source-aligned for header and dock, but real-browser validation remains required.
+
+### Copy-system normalization
+
+The canonical production standard now uses the founder-approved discipline label **CREATIVE COPY** consistently, not the concatenated label `Creativecopy`. The six production disciplines are **Brandcopy · Designcopy · Techcopy · Webcopy · Adcopy · Creative Copy**. **Copy Research / Researchcopy** remains the cross-cutting evidence discipline, not a seventh production channel.
+
+- Canonical standard commit: `29e7ca838e808cd42e19f5ffe231ce0ffc3a1ba4`
+- Corpus README commit: `ecb39edb989b94b98f078fd6d8f1a275a75c3ce6`
+
+### Website governance and documentation
+
+- Website `AGENTS.md`, content governance and site architecture now identify the current 29 December production system and the approved bilingual requirement.
+- The site architecture now describes seven HTML routes on `main`, eight owned repositories and the actual minimal-JavaScript use for the homepage language toggle.
+- Current multi-page implementation and browser checklists now record the shared shell as source-implemented, with visual acceptance still open.
+- Historical documents remain dated and retained; active source-of-truth links have been corrected to the current `Black-Afrika` Corpus repository and the canonical production standard.
+- `Creativecopy` terminology was normalized in the website and IKAI communication-application records.
+
+### Validation snapshot
+
+The website static validation passed on commit `7a7489a13552b088f14d213f058776fcf5b48056`. A Pages deployment for that commit was cancelled after subsequent commits superseded it; do not call that deployment successful. The latest Corpus documentation validation passed on `7682feccc0e0601c019e460261be5bd7656b471d`; its link-integrity run was cancelled after a later commit. Later source commits are queued for fresh checks.
+
+WARENA, GENJE, NAKEBUSEN, Gallery and the F3L0H profile latest baseline/documentation workflows passed at the last observed run. IKAI validation was running at last observation. These checks do not replace a full deployed browser review.
+
+### Remaining execution gates
+
+1. Complete Kiswahili translation and human review on all six subpages.
+2. Run a real browser/device acceptance pass across all seven routes, including mobile safe-area, dock overlap, header fit, keyboard, focus, contrast, zoom, reduced motion and all CTA destinations.
+3. Verify a fresh successful Pages deployment and compare the deployed routes with the reviewed `main` source.
+4. Finish the full file-level audit of the eight repositories; the current inventory is not a line-by-line certification.
+5. Apply the approved repository descriptions, homepage URLs and topics through GitHub repository-administration settings. The available connected GitHub actions in this session do not expose repository-settings write access; this remains an administrative action, not a completed update.
+6. Review and configure branch governance / rulesets through GitHub repository-administration settings. Current rulesets do not establish mandatory PR review and required status checks for the portfolio; the connected actions do not expose ruleset write access.
+7. Reconcile licence metadata against root `LICENSE` files and confirm the profile repository's GPL-3.0 file/metadata consistency.
+8. Reconcile the 1,012-entry current tree count with the earlier 874-entry baseline and identify additions, moves, removals and duplicates.
+
+Keep website issue #187 and Corpus issue #229 open until their acceptance criteria have actual evidence. This addendum records implementation, not full completion.
