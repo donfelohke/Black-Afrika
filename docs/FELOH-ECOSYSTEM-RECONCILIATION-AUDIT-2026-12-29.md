@@ -157,3 +157,11 @@ The owner reconfirmed the exact About description strings for Black-Afrika, WARE
 The seven local dictionary mirrors were then refreshed from the current Black-Afrika master. Each mirror contains the same substantive content as the master, with one local-copy authority line identifying it as a controlled mirror. The eight README files continue to link to their local dictionary path and the Black-Afrika master.
 
 This is a repository-content reconciliation. GitHub repository About, homepage and Topics are separate settings and are not changed by README or dictionary commits. The connected GitHub toolset exposes no repository-settings mutation; do not report these settings as newly applied.
+
+## Canonical identity documentation pass · 29 December 2026
+
+The current canonical repository identity and public description have been propagated into the primary orientation documents of all eight repositories: each repository's `README.md`, `docs/README.md` and `docs/PROJECT-OVERVIEW-2026-12-29.md`. This is a 24-file documentation pass. Each repository block names its exact canonical slug, states its public identity, points to the FELOH public platform and links to this Corpus-maintained canonical dictionary.
+
+The five owner-approved GitHub About descriptions for Black-Afrika, WARENA-Digital, GENJE-Digital-Natives, IKAI-Reflective-Computing and NAKEBUSEN-The-Black-Pearl are preserved verbatim. F3L0H, the FELOH Public Platform and Gallery are described by their distinct ecosystem functions; they are not forced into the five practice descriptions.
+
+Historical research dossiers and dated audit records remain historical evidence. They are not silently rewritten or treated as current identity authority. The canonical identity blocks in the primary orientation documents supersede any conflicting legacy summary wording. This pass does not itself change GitHub repository Settings fields.
