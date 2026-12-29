@@ -268,3 +268,15 @@ The updated ecosystem register and test file were read back successfully. No Git
 - IKAI Pages enablement, public website live browser checks, bilingual parity, accessibility acceptance and specialist security/administration review remain outstanding.
 
 Overall status: PARTIALLY VERIFIED. This addendum records source changes and read-backs only; it is not a completion or release certificate.
+
+
+## CI read-back update · 29 December 2026
+
+A subsequent workflow read-back supersedes the earlier statement that no workflow run was returned for the public-site change:
+
+- Public-site Static site validation run [#1989](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52451346282) completed successfully. Its validate job passed. This run includes the updated site regression-test source present on main.
+- Public-site GitHub Pages run [#1686](https://github.com/donfelohke/donfelohke.github.io/actions/runs/52451346197) remained in progress at the latest read-back. Deployment success is not yet claimed.
+- Corpus Knowledge base documentation validation run [#1303](https://github.com/donfelohke/Black-Afrika/actions/runs/52451390882) completed successfully.
+- Corpus Ecosystem link integrity baseline run [#822](https://github.com/donfelohke/Black-Afrika/actions/runs/52451390785) remained pending at the latest read-back. The preceding run #821 was cancelled; do not treat it as a pass.
+
+These results verify the named workflow jobs only. They do not complete the full semantic review or the external URL advisory scan.
