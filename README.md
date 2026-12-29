@@ -44,6 +44,27 @@ Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, h
 **Founder and author:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/) · [GitHub portfolio](https://github.com/donfelohke?tab=repositories)
 
+
+## Canonical domain categories & statements · owner-supplied verbatim
+
+These are the canonical domain definitions for the four specialist practice repositories. Preserve category labels and statements exactly wherever those domains are described. They are distinct from GitHub About descriptions.
+
+### 02 · WARENA-Digital
+**Category:** Engineering & Technology  
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+**Category:** Creative Expression  
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+**Category:** Research & Experimentation  
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+**Category:** Commercial & Cultural Expression  
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 ## Communication and editorial governance
 
 **SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy—across all eight repositories. Copy Research / Researchcopy is the cross-cutting evidence discipline informing all six; it is not a seventh production channel. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.

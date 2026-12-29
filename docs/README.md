@@ -26,6 +26,27 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 
 - [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
 
+
+## Canonical domain categories & statements · owner-supplied verbatim
+
+These are the canonical domain definitions for the four specialist practice repositories. Preserve category labels and statements exactly wherever those domains are described. They are distinct from GitHub About descriptions.
+
+### 02 · WARENA-Digital
+**Category:** Engineering & Technology  
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+**Category:** Creative Expression  
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+**Category:** Research & Experimentation  
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+**Category:** Commercial & Cultural Expression  
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
 ## Current canonical source set · 29 December 2026
 
 - [FELOH Canonical Dictionary & Metadata Vocabulary](FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) — exact repository identities, verbatim About descriptions, role boundaries, terminology, evidence/maturity vocabulary and copy disciplines.
