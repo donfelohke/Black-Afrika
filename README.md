@@ -1,5 +1,13 @@
 # FELOH Corpus
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/Black-Afrika`  
+**Project identity:** FELOH Corpus  
+**Repository function:** Shared identity, governance, research methods, terminology, evidence and provenance  
+**Identity boundary:** The repository slug is Black-Afrika. FELOH Corpus is its public project title, not an alternate repository name or URL.
+<!-- End canonical repository identity -->
+
 > **Institutional foundation in review · 23 December 2026**  
 > FELOH Corpus is being constituted as an independent intellectual institution originating from and supported by the FELOH ecosystem. The proposed [Charter](CHARTER.md), [institutional architecture](docs/INSTITUTIONAL-ARCHITECTURE.md), [decision register](docs/INSTITUTIONAL-DECISION-REGISTER.md) and [stewardship framework](docs/STEWARDSHIP-AND-CONTINUITY.md) are **PROPOSED, not yet ratified**. Existing accepted policies remain in force pending review. The Corpus does not claim statutory incorporation or an appointed steward body.
 
