@@ -195,22 +195,6 @@ jobs:
           jobSummary: true
           token: ${{ github.token }}
 
-      - name: Audit external URLs (advisory network baseline)
-        if: github.event_name != 'pull_request'
-        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
-        with:
-          args: >-
-            --verbose --no-progress
-            --config repositories/Black-Afrika/lychee.toml
-            './repositories/Black-Afrika/**/*.md' './repositories/Black-Afrika/**/*.html' './repositories/Black-Afrika/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.md' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.html' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.org' './repositories/WARENA-Digital/**/*.md' './repositories/WARENA-Digital/**/*.html' './repositories/WARENA-Digital/**/*.org' './repositories/GENJE-Digital-Natives/**/*.md' './repositories/GENJE-Digital-Natives/**/*.html' './repositories/GENJE-Digital-Natives/**/*.org' './repositories/IKAI-Reflective-Computing/**/*.md' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
-          # Publisher access controls and DOI redirects can reject CI probes.
-          # Retain the report for triage without equating access denial with a dead source.
-          fail: false
-          format: markdown
-          output: lychee/external-out.md
-          jobSummary: true
-          token: ${{ github.token }}
-
       - name: Check rendered IKAI portal local routes
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
@@ -224,6 +208,23 @@ jobs:
           fail: true
           format: markdown
           output: lychee/ikai-out.md
+          jobSummary: true
+          token: ${{ github.token }}
+
+      - name: Audit external URLs (advisory network baseline)
+        continue-on-error: true
+        if: github.event_name != 'pull_request'
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: >-
+            --verbose --no-progress
+            --config repositories/Black-Afrika/lychee.toml
+            './repositories/Black-Afrika/**/*.md' './repositories/Black-Afrika/**/*.html' './repositories/Black-Afrika/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.md' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.html' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.org' './repositories/WARENA-Digital/**/*.md' './repositories/WARENA-Digital/**/*.html' './repositories/WARENA-Digital/**/*.org' './repositories/GENJE-Digital-Natives/**/*.md' './repositories/GENJE-Digital-Natives/**/*.html' './repositories/GENJE-Digital-Natives/**/*.org' './repositories/IKAI-Reflective-Computing/**/*.md' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
+          # Publisher access controls and DOI redirects can reject CI probes.
+          # Retain the report for triage without equating access denial with a dead source.
+          fail: false
+          format: markdown
+          output: lychee/external-out.md
           jobSummary: true
           token: ${{ github.token }}
 
