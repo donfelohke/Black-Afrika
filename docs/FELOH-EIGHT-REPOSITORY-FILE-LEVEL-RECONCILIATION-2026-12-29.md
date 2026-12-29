@@ -24,13 +24,13 @@ Recursive Git tree responses were read from each repository's `main` branch on 2
 |---|---|---:|---:|
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile | 29 | 1 |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website | 160 | 3 |
-| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus | 330 | 2 |
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus | 333 | 2 |
 | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | GRACE / commercial | 62 | 1 |
 | [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | GRIT / engineering | 146 | 1 |
 | [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research | 96 | 1 |
 | [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GLORY / creative | 59 | 1 |
 | [Gallery](https://github.com/donfelohke/Gallery) | Provenance / publication governance | 32 | 1 |
-| **Total** | **8 repositories** | **914** | **11** |
+| **Total** | **8 repositories** | **917** | **11** |
 
 This is a tree inventory, not a claim that all 914 files have already received semantic review. The inventory establishes the complete file universe for the next review passes. Historical and archived documents must be retained with provenance; current public authorities and active specifications must be reconciled without rewriting history.
 
@@ -160,3 +160,19 @@ The website's seven public routes received a shared social-metadata contract in 
 - PR static publication regression tests and static validation passed. The merge's GitHub Pages deployment is being checked separately; browser and accessibility acceptance remain open.
 
 This improves share-preview and search metadata consistency; it does not constitute the complete visual redesign, full Kiswahili translation, human language review or seven-route browser acceptance.
+
+## 8. Audit workflow reconciliation · 29 December 2026
+
+The recursive-tree audit found a material integration defect in the Corpus link-integrity workflow: it checked out shortened legacy repository destinations (`NAKEBUSEN`, `WARENA`, `Ikai`, `Genje`) and used `feloh-corpus` as the local Corpus directory. These were operational references, not harmless historical prose, and they could cause the audit to inspect the wrong targets or fail at checkout. The workflow was corrected to use the exact canonical repository names and directory paths for all eight repositories.
+
+Additional controls now:
+- verify the exact eight checkout identities and canonical local paths before link validation;
+- reject non-canonical repository URLs and checkout identifiers in current README/front-door and workflow files while allowing dated historical documents to preserve provenance;
+- include IKAI source Markdown in the source-document link pass and inspect its generated portal HTML separately;
+- use the current `Black-Afrika` configuration path and updated IKAI exclusion paths.
+
+Commits: `20364822760e2c27e072b32c47a1535584ef37b4`, `122524d0276f20772874b5d497cf7d0751052a09`, `74e528d450b971b551dc9c0ebf2eec2ab8ad3570`, `5b5596668d8f6ced31c92b7f332038d34233b0a7`, `198f9a6b39f4e17e340bffbdb7451e644c648919`.
+
+The recursive Git tree inventory now reports 333 blobs in `Black-Afrika` and 917 tracked blobs across the eight repositories (the previous 330 / 914 counts were stale). All eight tree responses were complete (`truncated=false`). This corrects the inventory count only; it does not mean 917 files have received semantic review.
+
+The latest link-integrity workflow was in progress when this register was updated. The local Markdown/HTML/Org pass from the earlier run had succeeded, but its external URL stage was cancelled. Do not record the current workflow as passed until the new run completes and its job/step conclusions are read back.
