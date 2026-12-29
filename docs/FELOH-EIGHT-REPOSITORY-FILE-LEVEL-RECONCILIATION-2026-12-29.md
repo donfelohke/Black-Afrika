@@ -231,3 +231,14 @@ The eight main-branch recursive Git trees were fetched again for this continuati
 This recheck authenticates file presence and inventory completeness only. It does not establish semantic alignment of every file. No claim is made that all 936 files have been individually read, classified or edited. The next semantic pass must distinguish active authorities and public-facing copies from historical snapshots, archives, source evidence, generated assets, code, tests and workflow configuration. Historical records are not to be silently rewritten merely to make their wording resemble current metadata.
 
 The five owner-confirmed specialist About descriptions remain the canonical verbatim strings. The three other repositories retain their distinct role-specific descriptions; they must not inherit one of the five specialist descriptions. Each document should use the shared base data relevant to its function, while specialist operational/technical records remain authoritative for their own facts. The full canonical dictionary and metadata standard remain the controlling shared references.
+
+
+## Canonical orientation-surface read-back · 29 December 2026
+
+A fresh read-back pass checked the root README and the dated project overview in all eight repositories, plus each repository's documentation index:
+
+- **8/8 root READMEs:** exact canonical repository identity block present; repository-specific About description matches its canonical string verbatim; the commercial boundary states **ONLY NAKEBUSEN TRANSACTS**.
+- **8/8 project overviews:** the Canonical GitHub discovery metadata section is present; each file contains its own exact repository slug, the public platform homepage and its canonical description metadata.
+- **7/8 documentation indexes:** each index links to the current metadata standard, canonical dictionary, identity policy and communication/production system. The Black-Afrika index was the exception: it still showed an older 914-file count and omitted the current metadata and identity-policy pointers. This was corrected in commit `f8baf0ebb47becad470b78bc9c6f7a9700ce4ae3`; read-back confirms the current 936-file count and the full canonical source set are now present.
+
+The eight root README read-backs and eight project-overview read-backs were direct file fetches, not stale code-search excerpts. This verifies the principal orientation surfaces only. It does **not** establish that every specialist document, research dossier, source record, code comment, configuration or historical file uses current shared data. Documents should inherit only the canonical facts relevant to their function; historical records retain dated provenance and specialist sources remain authoritative for specialist facts.
