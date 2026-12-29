@@ -1,5 +1,7 @@
 # Identity Canonical Clarification — 26 November 2026
 
+> **Supersession notice — 29 December 2026:** This dated note is retained as historical provenance. Its multiple-name founder lockup and older identity formulations are superseded by [FELOH Identity Consolidation — 29 December 2026](FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md). Use **F3L0H** as the single current public founder identity; preserve older names only as attributed historical aliases or where legal/payment records require the legal name.
+
 **Status:** Founder-directed current clarification  
 **Scope:** Shared public identity, pillar mapping and cross-repository copy  
 **Authority:** This note clarifies current identity direction; it does not rewrite historical authorship or erase prior editions.
