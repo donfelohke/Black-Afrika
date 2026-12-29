@@ -33,6 +33,10 @@
 
 - [FELOH Repository Metadata Standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — owner-approved descriptions and differentiated topic proposals for all eight public repositories. **SPECIFICATION RECORDED; GitHub repository settings not yet applied because the connected integration does not expose Administration-write operations.**
 
+## Founder identity and research orientation · 29 December 2026
+
+- [FELOH — Public Persona, Practice and Research Statement](FELOH-PUBLIC-PERSONA-AND-RESEARCH-STATEMENT-2026-12-29.md) — founder-authored synthesis of NAKEBUSEN, WARENA, GENJE, IKAI, the Africa research programme, ecosystem boundaries and the six-discipline SHOW, DON'T TELL standard.
+
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
