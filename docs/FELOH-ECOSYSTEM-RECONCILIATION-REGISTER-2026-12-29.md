@@ -221,7 +221,7 @@ The recursive tree inventory is refreshed, not a completed file-by-file content 
 
 ## 29 December 2026 — website implementation tranche #387
 
-The website reconciliation is now tracked in [PR #387](https://github.com/donfelohke/donfelohke.github.io/pull/387), based on website main `65fd3956a499ccf4bb4b088f9342846306c6f495`. It is **open and not merged**.
+The website reconciliation was tracked in [PR #387](https://github.com/donfelohke/donfelohke.github.io/pull/387), based on website main `65fd3956a499ccf4bb4b088f9342846306c6f495`. It was merged into website `main` on 29 December 2026 as squash commit `f83934027b0c32b656659732fc6452296617c361`.
 
 Changes on the PR head `0c67469ef42ebac06946ed6b452ebff600f11f87`:
 - Extracted the Research Atlas inline stylesheet to `assets/css/research-atlas-2026-12-29.css`, preserving the existing rule order.
@@ -233,7 +233,7 @@ Changes on the PR head `0c67469ef42ebac06946ed6b452ebff600f11f87`:
 ### Validation status for #387
 - Static publication regression tests: **PASS**.
 - Two validation jobs: **PASS**.
-- Build and deploy jobs: **SKIPPED**, as expected for this pull-request event; no deployment is claimed.
+- Pull-request build/deploy jobs were skipped as expected for the PR event. Post-merge GitHub Pages, static validation and site checks were queued on merge commit `f83934027b0c32b656659732fc6452296617c361`; final outcomes must be read back before claiming deployment.
 - Real-browser visual/accessibility acceptance: **NOT DONE**; remains tracked in website issue #187.
 - Full seven-route EN/SW translation: **NOT DONE**; homepage bilingual content does not establish whole-site bilingual parity.
 - Full eight-repository file-level audit: **IN PROGRESS**; this PR does not complete issue #229.
