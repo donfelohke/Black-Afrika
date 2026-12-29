@@ -149,3 +149,41 @@ The website workflow run for commit `701f06ecc067b9cf1a82392de708547c0c8ebcaa` p
 Repository metadata proposals remain proposals: the connected GitHub tools expose repository reads but no description/topics/profile settings write operation. Do not claim descriptions, topics, pinned repositories, branch protections, or Pages settings were changed. The exact canonical inventory and README identities were verified; settings review remains a separate owner/admin gate.
 
 **Updated status:** repository identity and current public-route destinations have been reconciled at source level for the website. Local link-integrity checks are passing in the cross-repository audit workflow. External URL audit, rendered IKAI routes, full exhaustive file-level review, repository settings, Pages deployment, and real-browser/device/accessibility checks remain open. Overall portfolio status remains **PARTIALLY VERIFIED**, not complete.
+
+## Post-checkpoint verification update · 29 December 2026
+
+This addendum supersedes earlier point-in-time statements where noted. It does not close the portfolio audit.
+
+### Current source and workflow read-back
+
+- Website main advanced to `3ebd1bc10c8be27d49aecc375b6d63d2c2d5ab32` after merge of [website PR #392](https://github.com/donfelohke/donfelohke.github.io/pull/392), which links the active release gates from the public-platform README. The prior observed website commit `341430f277639784409384d09835a5c2df84eccc` had successful GitHub Pages, Site checks and Static site validation workflows. PR #392 is documentation-only; no new workflow run was returned for its merge commit.
+- The website's six secondary routes remain English-only. Dedicated parity work is now tracked in [website issue #391](https://github.com/donfelohke/donfelohke.github.io/issues/391).
+- Real-browser, deployed-commit and assistive-technology acceptance remains open in [website issue #187](https://github.com/donfelohke/donfelohke.github.io/issues/187). Source inspection and successful CI are not browser acceptance.
+- The current observed Corpus main commit is `b4a2eff5654e5c3d36ad6321658b62ac40787cc7`. [Corpus PR #273](https://github.com/donfelohke/Black-Afrika/pull/273) is open and proposes a 917-file recursive-tree snapshot based on an earlier Corpus commit `3ab5e88f39ef441854e51e33732327c4070ed0df`. Treat 917 as a dated snapshot, not a newly reverified current total; refresh tree and commit SHAs before merging that inventory record.
+- Corpus knowledge-base documentation validation succeeded on the observed main commit. Its ecosystem link-integrity run `52440485406` was cancelled after the local Markdown/HTML/Org link checks and obsolete-owner-URL checks completed successfully. External URL and rendered IKAI-route checks did not finish; do not mark the full link-integrity workflow successful.
+
+### Current workflow summary
+
+| Repository | Latest observed workflow result |
+|---|---|
+| F3L0H profile | Documentation link validation · success |
+| Public website | Pages, Site checks and Static site validation · success on `341430f`; no run returned for docs-only merge `3ebd1bc` |
+| FELOH Corpus | Knowledge-base validation · success; ecosystem link-integrity run · cancelled before external/rendered checks completed |
+| NAKEBUSEN | Repository baseline validation · success |
+| WARENA | Repository baseline validation · success |
+| GENJE | Repository baseline validation · success |
+| IKAI | Validation and portal build · success |
+| Gallery | Governance baseline validation · success |
+
+These are the latest commit/run observations available to this checkpoint, not a guarantee that every workflow or branch is covered.
+
+### Open acceptance gates
+
+1. Complete the semantic file-level audit and reconcile duplicate, stale and superseded active guidance without deleting historical provenance ([Corpus issue #229](https://github.com/donfelohke/Black-Afrika/issues/229)).
+2. Refresh the recursive-tree inventory against current main commits before accepting PR #273.
+3. Complete EN/SW translation and competent human Kiswahili review on all seven routes ([website issue #391](https://github.com/donfelohke/donfelohke.github.io/issues/391)).
+4. Complete clean real-browser, mobile, keyboard, assistive-technology, contrast, reduced-motion/transparency and deployed-commit checks ([website issue #187](https://github.com/donfelohke/donfelohke.github.io/issues/187)).
+5. Review repository About descriptions/topics, branch protections, Actions permissions, security alerts and Pages settings through an authorised GitHub settings interface. The current connected GitHub integration exposes repository reads and source/PR writes, but not the required repository Administration settings writes; no settings change is claimed.
+6. Re-run and complete external URL and rendered IKAI route validation; record any advisory failures separately from local-link correctness.
+
+**Status remains PARTIALLY VERIFIED.** This addendum updates the evidence ledger; it is not a completion certificate or institutional ratification.
