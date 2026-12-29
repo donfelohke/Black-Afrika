@@ -198,15 +198,15 @@ These are research briefs, not implementation or product announcements. WARENA o
 
 | Workstream | Canonical destination |
 |---|---|
-| **NAKEBUSEN · ROOT** | [Service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) · [Operating knowledge](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/locs-operating-knowledge.md) |
-| **WARENA · CAPABILITY** | [Technology Constitution](technology-policy-2026-11-17.md) · [Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) |
-| **IKAI · MIRROR** | [Research protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/RESEARCH-PROTOCOL.md) · [M1 optical/display validation](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) |
-| **GENJE · EXPRESSION** | [Movement notation and interoperability validation](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) · [Creative provenance](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/creative-practice-and-provenance.md) |
+| **GRACE · NAKEBUSEN** (ROOT is a functional descriptor) | [Service catalogue](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) · [Operating knowledge](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/locs-operating-knowledge.md) |
+| **GRIT · WARENA** (CAPABILITY is a functional descriptor) | [Technology Constitution](technology-policy-2026-11-17.md) · [Real-time bidirectional I/O standards update](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) |
+| **IKAI · RESEARCH** (mirror is one research embodiment) | [Research protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/RESEARCH-PROTOCOL.md) · [M1 optical/display validation](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-M1-OPTICAL-AND-DISPLAY-BENCH-ADDENDUM-2026-11-24.md) |
+| **GLORY · GENJE** (EXPRESSION is a functional descriptor) | [Movement notation and interoperability validation](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/GENJE-MOVEMENT-NOTATION-AND-INTEROPERABILITY-VALIDATION-2026-11-24.md) · [Creative provenance](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/creative-practice-and-provenance.md) |
 | **Gallery · Asset governance** | [Asset manifest](https://github.com/donfelohke/Gallery/blob/main/ASSET-MANIFEST.md) · [Approval workflow](https://github.com/donfelohke/Gallery/blob/main/ASSET-APPROVAL-WORKFLOW.md) |
 | **Public website** | [Editorial copy](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBCOPY.md) · [Acceptance checklist](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBSITE-ACCEPTANCE-CHECKLIST.md) |
 | **Profile** | [Profile README](https://github.com/donfelohke/donfelohke/blob/main/README.md) · [Manual account settings](GITHUB-ACCOUNT-REVAMP-MANUAL-SETTINGS-2026-11-24.md) |
 
-The four practice domains are distinct. **FELOH is the human author.** GENJE is not a WARENA subsidiary or product. “GENJE ZA WARENA” expresses creative/technical collaboration. **ONLY NAKEBUSEN TRANSACTS.**
+The three practices and their supporting research/governance functions are distinct. **FELOH is the human author.** GENJE is not a WARENA subsidiary or product. “GENJE ZA WARENA” expresses creative/technical collaboration. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## 6A. Santuri East Africa case study — 30 November 2026
 
