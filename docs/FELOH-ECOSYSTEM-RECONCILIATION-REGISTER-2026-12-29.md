@@ -217,3 +217,28 @@ Workflow `52433157333` on Corpus SHA `903a2acc626211ceeae7b0760e5d0289553a12f6` 
 ### Completion boundary
 
 The recursive tree inventory is refreshed, not a completed file-by-file content audit. The full evidence matrix, historical About/documentation review, source-claim verification, repository settings, branch governance, licence reconciliation, bilingual subpage work and real-browser accessibility checks remain open. Keep issues #187 and #229 open until their acceptance criteria have evidence.
+
+
+## 29 December 2026 — website implementation tranche #387
+
+The website reconciliation was tracked in [PR #387](https://github.com/donfelohke/donfelohke.github.io/pull/387), based on website main `65fd3956a499ccf4bb4b088f9342846306c6f495`. It was merged into website `main` on 29 December 2026 as squash commit `f83934027b0c32b656659732fc6452296617c361`.
+
+Changes on the PR head `0c67469ef42ebac06946ed6b452ebff600f11f87`:
+- Extracted the Research Atlas inline stylesheet to `assets/css/research-atlas-2026-12-29.css`, preserving the existing rule order.
+- Added viewport safe-area metadata and a Twitter summary-card declaration to `research.html`.
+- Removed the unreferenced `assets/img/feloh-mark.svg` after repository code search returned no references; the public website remains text-first and image-free.
+- Updated `docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md` against the current NAKEBUSEN service catalogue and payments record.
+- Added `docs/FELOH-WEBSITE-PAGE-AND-ECOSYSTEM-RECONCILIATION-2026-12-29.md`, a seven-route page matrix and cross-repository authority contract.
+
+### Validation status for #387
+- Static publication regression tests: **PASS**.
+- Two validation jobs: **PASS**.
+- Pull-request build/deploy jobs were skipped as expected for the PR event. Post-merge GitHub Pages, static validation and site checks were queued on merge commit `f83934027b0c32b656659732fc6452296617c361`; final outcomes must be read back before claiming deployment.
+- Real-browser visual/accessibility acceptance: **NOT DONE**; remains tracked in website issue #187.
+- Full seven-route EN/SW translation: **NOT DONE**; homepage bilingual content does not establish whole-site bilingual parity.
+- Full eight-repository file-level audit: **IN PROGRESS**; this PR does not complete issue #229.
+
+### Authority correction
+The current NAKEBUSEN catalogue states braiding is not offered. Its current payment record authorises merchant FELIX LWOVA / Till 3511456 for agreed NAKEBUSEN services only. The 12 December website register's “no verified till identifier is published” statement is retained as historical context but superseded by the current specialist payment record. **ONLY NAKEBUSEN TRANSACTS.**
+
+The seven-route matrix, source changes and acceptance boundaries are documented in the website PR and its new reconciliation document. Do not mark this tranche complete until the PR is reviewed/merged and the post-merge Pages artifact and live browser experience are independently verified.
