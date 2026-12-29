@@ -1,3 +1,7 @@
+# Documentation Index
+
+- [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
+
 - [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) — controlling vocabulary for repository identities, About descriptions, terminology, evidence/maturity labels, copy disciplines and cross-project boundaries.
 - [FELOH Ecosystem Reconciliation Audit — 29 December 2026](FELOH-ECOSYSTEM-RECONCILIATION-AUDIT-2026-12-29.md) — eight-repository identity review, seven-route source scan, current public-page checks, corrections and outstanding release gates.
 - [Eight-Repository File-Level Reconciliation — Baseline and Execution Register](FELOH-EIGHT-REPOSITORY-FILE-LEVEL-RECONCILIATION-2026-12-29.md) — authenticated recursive inventory of all eight repositories (914 tracked files), seven-page experience status, source-of-truth hierarchy, confirmed naming/policy conflicts, per-repository review queue and completion gates. **ACTIVE AUDIT; inventory complete, semantic file-by-file review in progress.**
