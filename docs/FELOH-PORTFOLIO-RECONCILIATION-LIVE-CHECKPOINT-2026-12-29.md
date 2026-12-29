@@ -246,3 +246,25 @@ The Corpus workflow run `52449057309` at head `a53e4b91bc9caab89b482888ce26dd707
 - The IKAI project Pages setting remains disabled. Website bilingual parity, live deployment/browser acceptance, accessibility review and remaining security/administration checks remain separate gates.
 
 Overall status remains **PARTIALLY VERIFIED**. Do not treat this checkpoint as a full semantic or release certificate.
+
+
+## Latest execution addendum · 29 December 2026
+
+Three additional source-level changes were committed after the previous checkpoint:
+
+1. Public ecosystem register now lists all eight exact GitHub repository slugs separately from project identities and points the founder repository row to its canonical repository destination. Commit 8b712586d438e0ba378c150ec94c3c657d9eee6c.
+2. Public-site regression coverage now checks all eight canonical repository destinations and the metadata-standard link. The legacy URL denylist is explicitly identified as intentional negative test data. Commit 8799afdfb43f610cea8e8ecb75c1cb6507c4bdbc.
+3. The dated November brand-architecture record now carries an explicit supersession notice for the former GLORY-to-founder mapping and points to the current GRACE · NAKEBUSEN / GRIT · WARENA / GLORY · GENJE identity policy. The historical implementation narrative remains preserved. Commit 537945baf49240e98d4bdcf055b2a769723dfaf5.
+
+All eight project-overview files were read back and their canonical discovery metadata sections confirmed: exact repository slug, approved About description, public platform homepage and differentiated topics. The five specialist descriptions supplied on 29 December match those source blocks verbatim.
+
+The updated ecosystem register and test file were read back successfully. No GitHub Actions run was returned for the latest test commit; its execution result is therefore unverified, not passed. Targeted indexed searches did not surface live old short-form repository URLs in the reviewed results; the /Ikai string found in the public-site test is an intentional negative fixture.
+
+### Outstanding gates remain
+
+- Full semantic review of the complete 937-file portfolio is not complete.
+- GitHub repository About descriptions, topics and homepage settings have not been applied or freshly read back in this execution. Documentation proposals are not Settings mutations.
+- Founder profile settings and pinned repositories remain separate.
+- IKAI Pages enablement, public website live browser checks, bilingual parity, accessibility acceptance and specialist security/administration review remain outstanding.
+
+Overall status: PARTIALLY VERIFIED. This addendum records source changes and read-backs only; it is not a completion or release certificate.
