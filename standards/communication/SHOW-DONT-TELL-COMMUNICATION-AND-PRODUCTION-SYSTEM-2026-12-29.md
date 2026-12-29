@@ -8,14 +8,13 @@
 
 **SHOW, DON'T TELL.** Make the work legible through its actual interface, behaviour, artefacts, decisions, measurements, service terms, source records and demonstrated outcomes. Copy is part of the product and operating system—not decoration applied after design.
 
-The standard joins:
+The standard joins six copy disciplines:
 - **BRANDCOPY** — identity, positioning, promise, differentiation, values and verbal identity.
 - **DESIGNCOPY** — language embedded in layout, hierarchy, interaction, states, affordances, feedback and accessibility.
 - **TECHCOPY** — accurate explanation of architecture, mechanisms, constraints, reproducibility, security, interoperability and validation.
 - **WEBCOPY** — audience-specific page structure, navigation, information scent, conversion paths, metadata and search presentation.
 - **ADCOPY** — campaign concepts, offers, headlines, creative directions, calls to action and channel adaptations.
 - **CREATIVECOPY** — authored language for sound, movement, performance, cultural context, creative direction and experience.
-- **RESEARCHCOPY** — questions, methods, evidence, uncertainty, interpretation, limitations and research status.
 
 ## 2. Message architecture
 
@@ -29,6 +28,8 @@ Build substantive messages in this order where applicable:
 6. **Next action** — the single appropriate enquiry, action, contribution or research step.
 
 Do not force every line into a slogan. Prioritise clarity, credibility, differentiation, conversion and consistency.
+
+Technical communication, UX microcopy and Researchcopy are cross-cutting modes. Researchcopy governs questions, methods, evidence, uncertainty, interpretation, limitations and research status; it is not a seventh copy discipline.
 
 ## 3. Discipline-specific execution
 
