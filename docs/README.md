@@ -1,3 +1,4 @@
+- [FELOH Ecosystem Reconciliation Audit — 29 December 2026](FELOH-ECOSYSTEM-RECONCILIATION-AUDIT-2026-12-29.md) — eight-repository identity review, seven-route source scan, current public-page checks, corrections and outstanding release gates.
 - [Eight-Repository File-Level Reconciliation — Baseline and Execution Register](FELOH-EIGHT-REPOSITORY-FILE-LEVEL-RECONCILIATION-2026-12-29.md) — authenticated recursive inventory of all eight repositories (914 tracked files), seven-page experience status, source-of-truth hierarchy, confirmed naming/policy conflicts, per-repository review queue and completion gates. **ACTIVE AUDIT; inventory complete, semantic file-by-file review in progress.**
 - [ChatGPT Master Website & Reference Link Register](CHATGPT-MASTER-WEBSITE-LINK-REGISTER-2026-12-26.md) — provenance-aware inventory of links recovered from conversations, Corpus bibliographies and repository records; recovery remains incomplete.
 # FELOH Corpus — Documentation Start
