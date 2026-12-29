@@ -24,15 +24,15 @@ Recursive Git tree responses were read from each repository's `main` branch on 2
 |---|---|---:|
 | [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus | 337 |
 | [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | GRIT / engineering | 148 |
-| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GLORY / creative | 61 |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GLORY / creative | 62 |
 | [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research | 98 |
 | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | GRACE / commercial | 64 |
 | [Gallery](https://github.com/donfelohke/Gallery) | Provenance / publication governance | 34 |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile | 31 |
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website | 163 |
-| **Total** | **8 repositories** | **936** |
+| **Total** | **8 repositories** | **937** |
 
-This is a tree inventory, not a claim that all files have already received semantic review. The latest authenticated inventory is 936 files; older dated addenda retain their historical counts as snapshots. The inventory establishes the complete file universe for the next review passes. Historical and archived documents must be retained with provenance; current public authorities and active specifications must be reconciled without rewriting history.
+This is a tree inventory, not a claim that all files have already received semantic review. The latest authenticated inventory is 937 files; older dated addenda retain their historical counts as snapshots. The inventory establishes the complete file universe for the next review passes. Historical and archived documents must be retained with provenance; current public authorities and active specifications must be reconciled without rewriting history.
 
 ## 3. Seven-page website experience
 
@@ -261,7 +261,7 @@ The same identity migration also affected the Corpus link-integrity workflow: it
 
 ## File-type and active-document reconciliation pass · 29 December 2026
 
-The authenticated 936-entry inventory contains **859 Markdown files, 9 HTML files, 11 CSS files, 30 YAML files, 1 JSON file, 1 TOML file and 25 other files**. This is the file-type inventory, not a claim that every file has received semantic review.
+The latest authenticated 937-entry inventory contains **860 Markdown files, 9 HTML files, 11 CSS files, 30 YAML files, 1 JSON file, 1 TOML file and 25 other files**. This is the file-type inventory, not a claim that every file has received semantic review.
 
 A targeted active-document review in IKAI found that several current orientation documents used `ROOT`, `CAPABILITY`, `INTEGRATION` and `EXPRESSION` as if they were the primary portfolio identity hierarchy. The current shared canon is **GRACE · NAKEBUSEN; GRIT · WARENA; GLORY · GENJE**. IKAI remains reflective-computing research; FELOH Corpus governs shared canon; F3L0H is the connecting authorship identity, not a fourth practice. The active IKAI orientation, foundations and convergence programme now state that mapping directly and retain ROOT/CAPABILITY/INTEGRATION/EXPRESSION only as functional descriptors. Dated November alignment records and the November master dossier now carry authority notices that direct readers to the 29 December canonical dictionary while preserving their historical/research content.
 
@@ -301,3 +301,18 @@ The shared dictionary now explicitly distinguishes the canonical practice identi
 The active IKAI root README and documentation index were also aligned with the canonical mapping. The IKAI README's founder-provided Turkana name context now uses the attributed wording “house or homestead”; the docs index uses the same wording. The spelling relationship and community interpretation remain explicitly unverified. Commits: README `59347eac15dfc388afe2dead7a77db697a0e0eb0` and related-repository map `6f74ce2f9a9d2cd1ece6954b2321101ccef17c24`; docs index mapping `821da3db41a1a893da23fc8232b9d16b0064de05` and name wording `e93cb356c3465e0f72d8f8dc7473f6cbb7364411`.
 
 The Corpus link-integrity workflow now contains exact-string regression checks for all eight README About descriptions, canonical repository identity blocks, the sole transaction boundary and IKAI's active project-site path. The new checks are committed in `b6d1a361e69935276bc197ab8f994c8a51a684d7`. The latest run triggered by the subsequent canonical-dictionary update is still required for final CI confirmation.
+
+
+## Current inventory and local-link verification · 29 December 2026
+
+A fresh recursive-tree read of all eight `main` branches returned `truncated=false` for every repository. The current total is **937 files**: Black-Afrika 337; WARENA-Digital 148; GENJE-Digital-Natives 62; IKAI-Reflective-Computing 98; NAKEBUSEN-The-Black-Pearl 64; Gallery 34; donfelohke 31; donfelohke.github.io 163. The file-type breakdown is 860 Markdown, 9 HTML, 11 CSS, 30 YAML, 1 JSON, 1 TOML and 25 other files. The prior 936-file count remains a dated snapshot before the new GENJE research index was added.
+
+The Corpus workflow log identified **20 broken relative links** in five `docs/PROJECT-OVERVIEW-2026-12-29.md` files. These came from root-relative `docs/...` paths inside files already located in `docs/`; all were corrected to sibling-relative paths (and the one root-level Evidence and Editorial Standards link now correctly uses `../`). The affected repositories were Black-Afrika (5 links), WARENA (4), IKAI (5), GENJE (3) and NAKEBUSEN (3). Manual tree-backed verification now finds zero unresolved relative links in those five project overviews.
+
+Three front-door directory links were also made file-specific: Black-Afrika's communication standards directory now links to its README index; GENJE's research directory now has a new `docs/research/README.md` index and the docs index points to it; IKAI's knowledge-base link now points to `wiki/index.md`. The root README and `docs/README.md` in all eight repositories were manually checked against their current trees; zero unresolved relative links remain on those 16 orientation surfaces.
+
+The Corpus ecosystem-link-integrity run `52449057309` at head `a53e4b91bc9caab89b482888ce26dd70785774fd` has passed the canonical identity/description checks, active destination checks, local Markdown/HTML/Org link checks across all eight repositories, and rendered IKAI portal-route checks. Its external URL advisory scan was still running at the time of this entry; do not claim that advisory scan has completed. The separate Corpus documentation-validation run `52449057273` passed. Repository validation runs also passed for WARENA (`52449062978`), IKAI (`52449067899`), GENJE (`52449074534`), NAKEBUSEN (`52449081058`), Gallery (`52448542048`) and the public website (`52448418995`, Pages; `52448418988`, static-site validation).
+
+**Semantic scope remains explicitly incomplete:** these checks validate orientation surfaces, relative links and repository workflows; they do not constitute individual semantic review of all 937 files. The exhaustive review must continue with specialist source documents, duplicated research records, old policies, configuration, tests and historical snapshots. Do not issue a 937-file completion certificate yet.
+
+**GitHub settings remain a separate administrative gate:** current API read-back still shows five specialist About descriptions exact, the profile About description still using its former text, Gallery and website About descriptions absent, all eight homepage fields blank, and all eight topic lists empty. No settings write is claimed; the connected GitHub toolset still exposes no repository Administration-write operation. `IKAI-Reflective-Computing` reports `has_pages=false`; its corrected project `baseurl` is not evidence of a deployed Pages site.
