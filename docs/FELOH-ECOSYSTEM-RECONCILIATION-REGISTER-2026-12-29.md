@@ -15,7 +15,7 @@ This register distinguishes verified work from remaining work. It must be update
 
 | Repository | Current role and README assessment | Outstanding reconciliation |
 |---|---|---|
-| `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | PR #75 updates the documentation index's old repository links; checks pending. GitHub repository description/topics remain unapplied. Review older identity/portfolio documents for superseded wording and duplicate authority. |
+| `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | PR #75 merged as `8c01d5520796af0ff76ed4a108ba0e72455d4dcc`, updating the documentation index's old repository links. GitHub repository description/topics remain unapplied. Review older identity/portfolio documents for superseded wording and duplicate authority. |
 | `donfelohke/donfelohke.github.io` | Public platform. README describes the customer-first NAKEBUSEN route and wider FELOH discovery experience. | PR #385 merged as `7a24c76c53863e52a973c4cfcd64759def61bd09`; GitHub Pages build and deploy run `52426990082` succeeded. Public verification client still returns the previous homepage and cannot access the six additional route URLs; confirm propagation and all seven routes independently. |
 | `donfelohke/NAKEBUSEN-The-Black-Pearl` | GRACE / ROOT. README states Eldoret as current operating base, Lodwar/Kanamkemer as provenance, published services and direct enquiry, and ONLY NAKEBUSEN TRANSACTS. | Repository description/topics remain stale. Reconcile all historical location, pricing, service and payment copy against the current business source before changing it. |
 | `donfelohke/WARENA-Digital` | GRIT / CAPABILITY. README states WARENA's recursive acronym, engineering remit, executable demonstration boundary and NAKEBUSEN commercial boundary. | Repository description/topics remain stale. Review older service claims and engineering maturity records for deployment language that exceeds evidence. |
@@ -47,7 +47,7 @@ The About page's Open Graph title was inconsistent with its document title; the 
 Merged PR: https://github.com/donfelohke/donfelohke.github.io/pull/385  
 Merge commit: `7a24c76c53863e52a973c4cfcd64759def61bd09`  
 IKAI link reconciliation: https://github.com/donfelohke/IKAI-Reflective-Computing/pull/96 (merged)  
-Profile documentation link reconciliation: https://github.com/donfelohke/donfelohke/pull/75 (pending checks)
+Profile documentation link reconciliation: https://github.com/donfelohke/donfelohke/pull/75 (merged; `8c01d5520796af0ff76ed4a108ba0e72455d4dcc`)
 
 ## 5. Repository metadata status
 
@@ -77,6 +77,10 @@ The connected GitHub integration used for this pass exposes repository reads and
 
 This is a bounded reconciliation snapshot, not a claim that every file has been read. The inspection covered repository metadata, root inventories, README opening sections, all eight portfolio operating guides, all eight documentation indexes, the current metadata proposal, the website multi-page PR, the Research Atlas, IKAI's active knowledge-base/governance links and relevant workflow state. It did not exhaustively read every historical document, every About heading, every issue, every workflow, every branch or every archived source. GitHub code search results were not complete across all eight repositories. Such items remain open until individually inventoried and checked.
 
-## 8. Completion rule
+## 8. Current pull-request state
+
+A live open-PR search across the eight repositories returned **zero open pull requests** after merges of website PR #385, Corpus PR #268, IKAI PR #96 and profile PR #75. This is a point-in-time status, not a guarantee that new PRs will not appear.
+
+## 9. Completion rule
 
 “Up to date” means more than a recent commit. A repository or public page is complete only when its canonical content, metadata, links, evidence, project maturity, publishing state and public presentation have been checked against the current FELOH standards. A passing CI run is necessary evidence, not a substitute for content review or live verification.
