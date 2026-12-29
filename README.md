@@ -28,6 +28,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Start here
 
+- [FELOH Portfolio Documentation Reconciliation · 29 December 2026](docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md) — live eight-repository README review, canonical ownership boundaries, validation limits, outstanding workstreams and completion acceptance criteria. **PARTIALLY VERIFIED; not a completion certificate.**
 - [FELOH 347-Question Architecture Consolidation](docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — dated synthesis of the completed discovery interview and the shared ecosystem, research, technical, governance and transformation baseline. **Working discovery record; not a ratified institutional Charter or implementation claim.**
 - [GitHub Ecosystem Transformation Execution Record · 27 December 2026](docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — read-only inventory conclusion and first authorised implementation tranche.
 - [FELOH Repository Metadata Standard · 27 December 2026]
