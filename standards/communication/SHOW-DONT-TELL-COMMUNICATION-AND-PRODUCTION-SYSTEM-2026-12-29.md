@@ -14,7 +14,7 @@ The standard joins:
 - **TECHCOPY** — accurate explanation of architecture, mechanisms, constraints, reproducibility, security, interoperability and validation.
 - **WEBCOPY** — audience-specific page structure, navigation, information scent, conversion paths, metadata and search presentation.
 - **ADCOPY** — campaign concepts, offers, headlines, creative directions, calls to action and channel adaptations.
-- **CREATIVECOPY** — authored language for sound, movement, performance, cultural context, creative direction and experience.
+- **CREATIVE COPY** — authored language for sound, movement, performance, cultural context, creative direction and experience.
 
 **COPY RESEARCH / RESEARCHCOPY** is the cross-cutting evidence discipline informing all six production disciplines. It defines research questions, methods, source evaluation, evidence status, uncertainty, interpretation, limitations and validation. It is not a seventh production channel. See the [FELOH Copy Research Master Bibliography](../../research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md).
 
@@ -40,7 +40,7 @@ Do not force every line into a slogan. Prioritise clarity, credibility, differen
 | Techcopy | How does it work and what are its limits? | Architecture, source, configuration, tests, measurements and reproducible steps |
 | Webcopy | Can the right audience find and complete the right journey? | Clear information architecture, accurate metadata, working links and honest conversion paths |
 | Adcopy | Why should this audience act now? | Real offer, substantiated claim, channel fit and measurable response objective |
-| Creativecopy | What is being expressed and experienced? | Actual creative artefacts, authorship, context, consent and provenance |
+| Creative Copy | What is being expressed and experienced? | Actual creative artefacts, authorship, context, consent and provenance |
 | Copy research (cross-cutting) | What is known, how, and with what uncertainty? | Sources, method, evidence grade, limitations and open questions across all disciplines |
 
 ## 4. Evidence and claim maturity
@@ -98,7 +98,7 @@ Every campaign must identify audience, objective, offer, channel, creative propo
 
 Document the problem, constraints, architecture, dependencies, upstream reuse, configuration, commands, test environment, expected results, failure modes and known limitations. Prefer existing standards and mature upstream projects; do not recreate wheels. Keep local-first, libre-first, interoperable and reproducible engineering claims tied to inspectable decisions and evidence.
 
-## 11. Creativecopy, authorship and rights
+## 11. Creative Copy, authorship and rights
 
 Describe the actual sound, code, score, movement, rehearsal, performance or creative artefact. Credit creators and source communities. Preserve context, consent, provenance and transformation history. A creative concept, notation protocol or research plan is not a completed work or public performance.
 
