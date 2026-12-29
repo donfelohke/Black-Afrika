@@ -11,24 +11,24 @@ This is the governing communication and design standard for the FELOH ecosystem.
 
 ## Full authoritative text
 
-The complete operational standard now includes Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy, with audience → outcome → mechanism → evidence → boundary → next action, maturity controls, accessibility and quality gates. The consolidated owner-approved source is:
+The complete operational standard defines six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy—with Copy Research / Researchcopy as the cross-cutting evidence discipline. It sets audience → outcome → mechanism → evidence → boundary → next action, maturity controls, accessibility and quality gates. The consolidated owner-approved source is:
 
 **[FELOH SHOW, DON'T TELL Communication & Production System — 29 December 2026](SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)**
 
 That document is the single source of truth. Supporting discipline files and repository-local applications must reference it rather than restate its philosophy.
 
-## Seven copy disciplines
+## Six production disciplines
 
-1. **Designcopy** — Language as design  
-2. **Techcopy** — Technology as human and operational value  
-3. **Webcopy** — Audience-led pages, navigation and journeys  
-4. **Adcopy** — Truthful value communication and persuasion  
-5. **Brandcopy** — Identity expressed through specific conduct and evidence  
-6. **Creativecopy** — Authored sound, code, movement and performance  
-7. **Researchcopy** — Questions, methods, evidence, uncertainty and findings
+1. **Brandcopy** — Identity, positioning, promise, differentiation and verbal identity.
+2. **Designcopy** — Language embedded in layout, hierarchy, interaction, states and accessibility.
+3. **Techcopy** — Accurate explanation of architecture, mechanisms, constraints, reproducibility and validation.
+4. **Webcopy** — Audience-led pages, navigation, information architecture, metadata and journeys.
+5. **Adcopy** — Truthful campaign concepts, offers, headlines, calls to action and channel adaptations.
+6. **Creative Copy** — Authored language for sound, movement, performance, cultural context and experience.
 
-**Cross-cutting modes:** Technical Communication, UX Microcopy and Research Communication. These remain essential and support the six copy disciplines.
+**Copy Research / Researchcopy is the cross-cutting evidence discipline** informing all six production disciplines. It establishes questions, methods, source quality, evidence status, uncertainty, interpretation, limitations and validation. It is not a seventh production channel.
 
+**Cross-cutting modes:** Technical Communication, UX Microcopy and Research Communication. These support the six production disciplines and retain their distinct specialist methods.
 ## Core requirements
 
 - Clarity before cleverness  
@@ -43,7 +43,7 @@ That document is the single source of truth. Supporting discipline files and rep
 ## Commercial boundary
 
 **ONLY NAKEBUSEN TRANSACTS.**  
-WARENA enables. GENJE embodies. IKAI reflects. FELOH generates. Gallery governs assets. The Corpus governs shared records.
+WARENA enables. GENJE expresses. IKAI researches. FELOH authors and connects. Gallery governs assets. The Corpus governs shared records.
 
 ## Maintenance
 
