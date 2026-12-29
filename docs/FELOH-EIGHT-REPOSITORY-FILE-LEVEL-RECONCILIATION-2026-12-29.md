@@ -328,3 +328,17 @@ A post-edit direct read-back confirms:
 - The relative Markdown links in all **16 root README / docs README orientation surfaces** resolve against the current recursive trees. The five corrected project overviews also have zero unresolved relative links.
 
 These are direct current-file reads and tree-backed path checks, not code-search-only assertions. The full eight-repository local link and rendered IKAI route checks passed in Corpus run `52449057309` at head `a53e4b91bc9caab89b482888ce26dd70785774fd`; the external URL advisory was still in progress. Subsequent changes to the audit register and live checkpoint are documentation-only and require their own latest workflow run before claiming the entire newest HEAD is CI-green.
+
+
+## Semantic drift review — historical IKAI architecture and legacy references · 29 December 2026
+
+A targeted cross-repository search was run for superseded identity phrases and repository references, including the November “F3L0H Sovereign Master Corpus”, “GENJE WORKS”, “Warna”, and the former ROOT / CAPABILITY / INTEGRATION / EXPRESSION mapping. Search results were then checked against direct current-file reads rather than treated as authoritative on their own.
+
+- The canonical dictionary's occurrences of “GENJE WORKS”, “Warna”, and the fictitious `FELOH-Corpus` / `feloh-corpus` slugs are correctly in negative/prohibited-use contexts; no replacement was needed there.
+- The current IKAI root README direct read-back already uses **GRACE · NAKEBUSEN**, **GRIT · WARENA**, and **GLORY · GENJE** in its main identity and related-repository sections. Earlier code-search excerpts showing old shorthand were stale index results, not the current file contents.
+- The dated `docs/PORTFOLIO-BOUNDARY-2026-10-31.md` retained a supersession banner pointing to the November corpus and incorrectly dated the active boundary to 20 November. Its banner has now been corrected to identify the 29 December current dictionary as authority, state the three-practice mapping, and classify ROOT / CAPABILITY / INTEGRATION / EXPRESSION as functional descriptors only. The dated body remains preserved as historical provenance.
+- The 20 November IKAI alignment record retains its old four-domain language under an explicit 29 December historical-snapshot banner. The November 24 ecosystem-alignment record and November 21 IKAI master dossier already carry current supersession / identity-authority notices. The older November corpus file still exists and remains reachable from the dated alignment snapshot; it is not the current authority.
+
+The portfolio-boundary correction is committed as `61f598c85259b6cb820e0a0d84c9d9d229a6e5c4` in IKAI. Its validation workflow `52450426127` was queued at last read-back; a successful result is not yet claimed. The latest Corpus ecosystem-link-integrity run `52449403644` was also still pending at last read-back.
+
+**Scope limit:** this is a targeted terminology / legacy-reference review, not a complete semantic review of all 860 Markdown files. Research claims, technical implementation state, policy details, duplicate records and specialist evidence still require file-by-file domain review. Overall status remains **PARTIALLY VERIFIED**.
