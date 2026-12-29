@@ -28,31 +28,31 @@
 
 **Topics:** `github-pages`, `static-site`, `html`, `css`, `accessibility`, `portfolio`, `editorial-design`, `kenya`
 
-### 3. `donfelohke/NAKEBUSEN` — GRACE / ROOT
+### 3. `donfelohke/NAKEBUSEN-The-Black-Pearl` — GRACE / ROOT
 
 **Description:** Loc care and dreadlock services in Eldoret, Kenya. GRACE / ROOT; the FELOH ecosystem's sole commercial transaction interface.
 
 **Topics:** `loc-care`, `dreadlocks`, `sisterlocks`, `haircare`, `eldoret`, `kenya`, `beauty`, `small-business`
 
-### 4. `donfelohke/WARENA` — GRIT / CAPABILITY
+### 4. `donfelohke/WARENA-Digital` — GRIT / CAPABILITY
 
 **Description:** Libre-first systems engineering and infrastructure research: GNU/Linux, Guix, reproducibility, local-first and sovereign computing.
 
 **Topics:** `systems-engineering`, `gnu-linux`, `guix`, `free-software`, `reproducible-builds`, `local-first`, `offline-first`, `digital-sovereignty`, `infrastructure`
 
-### 5. `donfelohke/Ikai` — Reflective-computing research
+### 5. `donfelohke/IKAI-Reflective-Computing` — Reflective-computing research
 
 **Description:** Reflective-computing research on human-centred, privacy-preserving interfaces integrating NAKEBUSEN practice and WARENA capability.
 
 **Topics:** `reflective-computing`, `human-computer-interaction`, `privacy`, `local-first`, `optical-computing`, `research`, `human-centered-design`
 
-### 6. `donfelohke/Genje` — GLORY / EXPRESSION
+### 6. `donfelohke/GENJE-Digital-Natives` — GLORY / EXPRESSION
 
 **Description:** Genge-rooted creative practice across sound, livecoding, music, movement, choreography and embodied performance.
 
 **Topics:** `genge`, `livecoding`, `algorave`, `creative-coding`, `music`, `movement`, `choreography`, `performance`, `creative-practice`
 
-### 7. `donfelohke/feloh-corpus` — Shared governance and research
+### 7. `donfelohke/Black-Afrika` — Shared governance and research
 
 **Description:** Shared FELOH governance, research, terminology, evidence, provenance and cross-project documentation; specialist repositories retain authority.
 
