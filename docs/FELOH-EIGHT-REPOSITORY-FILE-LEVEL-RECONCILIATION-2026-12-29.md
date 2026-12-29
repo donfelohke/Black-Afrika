@@ -316,3 +316,15 @@ The Corpus ecosystem-link-integrity run `52449057309` at head `a53e4b91bc9caab89
 **Semantic scope remains explicitly incomplete:** these checks validate orientation surfaces, relative links and repository workflows; they do not constitute individual semantic review of all 937 files. The exhaustive review must continue with specialist source documents, duplicated research records, old policies, configuration, tests and historical snapshots. Do not issue a 937-file completion certificate yet.
 
 **GitHub settings remain a separate administrative gate:** current API read-back still shows five specialist About descriptions exact, the profile About description still using its former text, Gallery and website About descriptions absent, all eight homepage fields blank, and all eight topic lists empty. No settings write is claimed; the connected GitHub toolset still exposes no repository Administration-write operation. `IKAI-Reflective-Computing` reports `has_pages=false`; its corrected project `baseurl` is not evidence of a deployed Pages site.
+
+
+## Final orientation-surface read-back for this tranche · 29 December 2026
+
+A post-edit direct read-back confirms:
+
+- **8/8 root READMEs** retain their exact canonical repository slug, exact repository-specific About description and `ONLY NAKEBUSEN TRANSACTS` boundary.
+- **8/8 project overviews** contain the canonical GitHub discovery metadata section, exact repository slug, About-description field and homepage policy.
+- **8/8 documentation indexes** link to the current metadata standard, canonical dictionary, repository-identity policy and SHOW, DON'T TELL production system.
+- The relative Markdown links in all **16 root README / docs README orientation surfaces** resolve against the current recursive trees. The five corrected project overviews also have zero unresolved relative links.
+
+These are direct current-file reads and tree-backed path checks, not code-search-only assertions. The full eight-repository local link and rendered IKAI route checks passed in Corpus run `52449057309` at head `a53e4b91bc9caab89b482888ce26dd70785774fd`; the external URL advisory was still in progress. Subsequent changes to the audit register and live checkpoint are documentation-only and require their own latest workflow run before claiming the entire newest HEAD is CI-green.
