@@ -221,3 +221,28 @@ Direct GitHub API read-back confirms five descriptions match the approved metada
 - Five secondary routes still require individual public/browser verification; responsive, keyboard, screen-reader, contrast, zoom and reduced-motion QA remain open.
 - Repository description/topic/homepage settings, profile biography/website and pinned-repository order require authorized GitHub settings writes and read-back.
 - External URL advisory and rendered IKAI portal-route checks must complete before the cross-repository audit can be called fully green.
+
+## Continuation checkpoint · 937-file inventory and local-link closure · 29 December 2026
+
+This addendum supersedes earlier inventory totals and link-check status where they differ. A fresh read of all eight recursive `main` trees returned no truncated responses. The current inventory is **937 files**: Black-Afrika 337; WARENA-Digital 148; GENJE-Digital-Natives 62; IKAI-Reflective-Computing 98; NAKEBUSEN-The-Black-Pearl 64; Gallery 34; donfelohke 31; and donfelohke.github.io 163. The file-type breakdown is 860 Markdown, 9 HTML, 11 CSS, 30 YAML, 1 JSON, 1 TOML and 25 other files. The earlier 936/917 totals remain dated snapshots, not current counts.
+
+### Corrections made in this continuation
+
+- The IKAI project-site configuration now uses the canonical `/IKAI-Reflective-Computing` base path and its canonical About description; its navigation template points to the exact canonical repository URL. The Corpus link-integrity workflow's local Jekyll render path was updated to match. GitHub repository metadata still reports `has_pages=false` for IKAI, so no deployed IKAI Pages site is claimed.
+- Current IKAI orientation, foundations and convergence research programme now use **GRACE · NAKEBUSEN; GRIT · WARENA; GLORY · GENJE**. ROOT, CAPABILITY, INTEGRATION and EXPRESSION are explicitly functional descriptors, not replacement practice identities. Dated November alignment documents are labelled historical/superseded for current identity metadata while their research provenance is retained.
+- GENJE's README title, governance and docs index now identify GENJE as the GLORY practice; the preferred GENJE ZA WARENA expression remains distinct from the repository slug. WARENA, NAKEBUSEN, Gallery and Black-Afrika front-door ecosystem maps were clarified against the canonical triad. The Corpus tagline now says “One corpus · three practices · shared authority.”
+- The canonical dictionary and its controlled IKAI mirror now distinguish the canonical practice identities from functional descriptors.
+- The IKAI founder-provided Turkana name note on public orientation surfaces uses “house or homestead”; spelling variants and community interpretation remain explicitly unverified.
+- Five project-overview files had 20 broken relative links caused by using `docs/...` from within `docs/`. All 20 were corrected. Three directory links were replaced with concrete index-file links, including a new GENJE research index.
+
+### Verification
+
+The Corpus workflow run `52449057309` at head `a53e4b91bc9caab89b482888ce26dd70785774fd` passed canonical README identity/description checks, active repository destination checks, local Markdown/HTML/Org links across all eight repositories, and rendered IKAI portal local routes. The external URL advisory scan was still running at the time of this update; it is non-blocking and is not reported as complete. Corpus documentation validation passed in run `52449057273`. Latest repository validation runs passed for WARENA `52449062978`, IKAI `52449067899`, GENJE `52449074534`, NAKEBUSEN `52449081058`, Gallery `52448542048`, and the website Pages/static checks `52448418995` / `52448418988`.
+
+### Remaining gates
+
+- Full semantic review of all 937 files is not complete. Link integrity and CI success do not prove that every research claim, historical copy, technical specification or policy is current.
+- GitHub About read-back remains: five specialist descriptions exact; founder-profile description still old; Gallery and website descriptions absent; all eight homepage fields blank; all eight topic lists empty. No repository settings writes were possible through the connected GitHub interface.
+- The IKAI project Pages setting remains disabled. Website bilingual parity, live deployment/browser acceptance, accessibility review and remaining security/administration checks remain separate gates.
+
+Overall status remains **PARTIALLY VERIFIED**. Do not treat this checkpoint as a full semantic or release certificate.
