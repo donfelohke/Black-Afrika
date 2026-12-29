@@ -28,7 +28,8 @@ jobs:
           grep -q "SRC-0010" docs/seed-source-catalogue.md
           grep -q "ODPC" docs/research-briefs/kenya-data-protection-entry-point.md
           grep -q "LIMS" docs/research-briefs/laban-bartenieff-resource-map.md
-          grep -qi "ONE CORPUS" README.md
+          grep -q "Q347 canonical identity baseline" README.md || { echo "README missing the Q347 identity baseline"; exit 1; }
+          grep -Fq "WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects." README.md || { echo "README missing the Q347 operating relationship"; exit 1; }
           grep -Fq 'Retouch & Styling — **KES 700** (fixed price for the listed scope)' README.md || { echo "Corpus README missing the approved Retouch & Styling fixed price."; exit 1; }
           grep -Fq 'Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope)' README.md || { echo "Corpus README missing the approved Sisterlocs Retie fixed price."; exit 1; }
           grep -Fq 'Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope)' README.md || { echo "Corpus README missing the approved Artificial Locs Installation fixed price."; exit 1; }
