@@ -3,7 +3,7 @@
 
 **Programme:** FELOH Corpus · Historical Evidence Atlas  
 **Status:** RESEARCH FRAMEWORK · INCREMENTAL · NOT A COMPLETED HISTORY  
-**Canonical repository:** [donfelohke/feloh-corpus](https://github.com/donfelohke/Black-Afrika)  
+**Canonical repository:** [donfelohke/Black-Afrika](https://github.com/donfelohke/Black-Afrika)  
 **Working branch:** `research/land-before-kenya-volume-iii`
 
 ## Purpose
