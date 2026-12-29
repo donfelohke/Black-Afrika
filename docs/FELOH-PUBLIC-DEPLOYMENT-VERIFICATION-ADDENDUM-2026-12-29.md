@@ -38,10 +38,18 @@ Direct public retrieval of `about.html`, `nakebusen.html`, `practices.html`, `wo
 
 - Verify each of the five remaining routes through a normal browser and complete mobile, desktop, keyboard, focus, contrast and zoom checks.
 - Full Swahili parity across all seven routes remains outstanding; the homepage currently exposes the SW control.
-- Corpus external-link audit run `52428906560` remains in progress. Local cross-repository Markdown, HTML and Org link checks passed, as did the obsolete-owner-URL rejection step. External URL audit and rendered IKAI route checks have not completed.
+- The current cross-repository audit is run `52442299718` (head commit `992b745890fdf613ce2ce4328350397daaea2697`). Canonical README identity checks, the active front-door/workflow destination scan and local Markdown/HTML/Org link checks have passed. The external URL advisory scan remains in progress; rendered IKAI portal-route validation is pending.
 - Repository descriptions and topics remain unapplied. The connected GitHub integration exposes repository reads and content writes, but not repository-settings administration writes. The approved settings specification remains the application source.
-- The `Black-Afrika` repository slug remains unchanged pending a separate redirect and reference-impact review.
+- `Black-Afrika` is the owner-approved canonical repository slug for the FELOH Corpus project. No rename or replacement repository is proposed. Historical proposals to rename it are withdrawn and retained only as provenance.
 
 ## 5. Acceptance rule
 
 A successful deployment proves that GitHub Pages accepted and published the artifact. It does not by itself prove every public route is retrievable, accessible, bilingual or visually correct. Keep deployment, artifact inspection, public route verification and human QA as separate statuses.
+
+## 6. Latest website regression and deployment · 29 December 2026
+
+After the seven-route canonical-link and image-free regression checks were added, the website commit `583036ccb7a99b58e2a7a486226c4f994b8466f4` passed all three workflow groups in run `52441688090`: Static site validation, Site checks and GitHub Pages build/deploy. The Pages artifact is `github-pages`, ID `18111296718`, size 37,564 bytes. The source workflow stages all root HTML routes and approved local CSS assets.
+
+The new regression test checks each of the seven routes for canonical repository destinations, absence of image/SVG/iframe elements and absence of remote-font, CDN and tracking dependencies. The test suite and Pages deployment passed on the same commit. The homepage and Research Atlas were publicly retrieved after deployment; the verification client could not independently fetch `about.html`, `nakebusen.html`, `practices.html`, `work.html` or `visit.html`. Those routes are present in the successful artifact and sitemap, but individual browser rendering remains to be checked.
+
+**Current website status:** source regression passed; Pages deployment passed; homepage and Research Atlas publicly verified; five route-level public checks and human browser/accessibility review remain open. The six secondary pages are still English-only; complete EN/SW parity is not claimed.
