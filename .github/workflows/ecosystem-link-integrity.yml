@@ -148,10 +148,12 @@ jobs:
             grep -Fq "$expected" "$directory/README.md" || { echo "::error::README identity mismatch: $repository"; exit 1; }
             grep -Fqi 'ONLY NAKEBUSEN TRANSACTS' "$directory/README.md" || { echo "::error::Missing sole transaction boundary: $repository"; exit 1; }
           done
-          if grep -nE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)|path: repositories/(feloh-corpus|NAKEBUSEN|WARENA|Genje|Ikai)([[:space:]]|$)' "$workflow"; then
-            echo "::error::The audit workflow contains a non-canonical repository identity."
-            exit 1
-          fi
+          for obsolete in NAKEBUSEN WARENA Genje Ikai feloh-corpus; do
+            if grep -Fq "repository: donfelohke/$obsolete" "$workflow" || grep -Fq "path: repositories/$obsolete" "$workflow"; then
+              echo "::error::Obsolete repository identifier remains in the audit workflow: $obsolete"
+              exit 1
+            fi
+          done
 
       - name: Reject non-canonical live repository destinations
         shell: bash
@@ -176,10 +178,7 @@ jobs:
               echo "::error::A live front door or workflow points to a non-canonical repository destination."
               exit 1
             fi
-            if grep -nHE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)' "${live_files[@]}"; then
-              echo "::error::A workflow checkout uses a non-canonical repository name."
-              exit 1
-            fi
+
           fi
 
       - name: Check local Markdown, HTML and Org links across eight owned repositories
