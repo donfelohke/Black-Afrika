@@ -355,3 +355,8 @@ The next targeted pass reconciled the remaining high-visibility role-label drift
 - Black-Afrika's documentation index no longer describes the earlier four-domain architecture as current; the imported-chat reconciliation entry now points to the current three-practice architecture plus supporting research and governance functions.
 
 Direct post-write reads confirmed the changed content. The changes are committed in the relevant repository histories; their new CI runs must be checked before reporting all repositories green. This pass still does not semantically review every technical/research record in the 860-Markdown corpus, and GitHub About/homepage/topic settings remain a separate administration gate.
+
+
+## Validation repair — canonical practice identity regression assertion · 29 December 2026
+
+The first Corpus documentation-validation run after the README practice-table correction failed because the workflow still asserted the superseded literal **GENJE / GENJENESS · EXPRESSION**. The README was intentionally corrected to show **GLORY · GENJE / GENJENESS**, with EXPRESSION explained as a functional descriptor. The regression assertion was updated to test the canonical **GLORY · GENJE** table row rather than the obsolete combined label. Workflow file: `.github/workflows/knowledge-base-validation.yml`; correction commit: `19c0a3ee6b553ddc29d041eddadf228f78e173b7`. A new validation run is required; the earlier failure is recorded, not hidden.
