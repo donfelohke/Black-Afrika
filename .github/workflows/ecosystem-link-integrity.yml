@@ -139,7 +139,7 @@ jobs:
             exit 1
           fi
 
-      - name: Reject obsolete repository-owner URLs
+      - name: Reject non-canonical live repository destinations
         shell: bash
         run: |
           # On pull requests, validate the proposed Corpus tree without failing
@@ -150,8 +150,19 @@ jobs:
             audit_roots="repositories"
           fi
 
-          if grep -RInE 'https://github\.com/donfelohke/(dwl-guile|home-service-dwl-guile)([/?#[:space:]\"\)>]|$)' $audit_roots --exclude-dir=.git; then
-            echo "::error::Use the verified engstrand-config external repository URLs."
+          # Historical dated documents may retain former identifiers as provenance.
+          # Current front doors and executable workflow configuration may not.
+          mapfile -d '' live_files < <(find $audit_roots -type f \
+            \( -name README.md -o -name AGENTS.md -o -name GOVERNANCE.md \
+               -o -name CONTRIBUTING.md -o -name SECURITY.md \
+               -o -path '*/.github/workflows/*.yml' -o -path '*/.github/workflows/*.yaml' \) \
+            -not -path '*/.git/*' -print0)
+          if ("${#live_files[@]}" > 0) && grep -nHE 'https://github\\.com/donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([/?#[:space:]\\"\\)>]|$)' "${live_files[@]}"; then
+            echo "::error::A live front door or workflow points to a non-canonical repository destination."
+            exit 1
+          fi
+          if grep -nE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)' $audit_roots/.github/workflows/*.yml 2>/dev/null; then
+            echo "::error::A workflow checkout uses a non-canonical repository name."
             exit 1
           fi
 
