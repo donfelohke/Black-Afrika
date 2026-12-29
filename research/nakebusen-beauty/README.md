@@ -6,7 +6,7 @@
 **Business focus:** Natural loc care, retouching and styling, Sisterlocks retie, and artificial loc installation  
 **Purpose:** Support evidence-led brand positioning, client trust, service design, web copy, and sustainable beauty work.
 
-> **Commercial source boundary:** This is a research dossier, not the live service catalogue. Current service names and prices are governed by the [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN) and [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md). NAKEBUSEN remains the only commercial and transaction interface.
+> **Commercial source boundary:** This is a research dossier, not the live service catalogue. Current service names and prices are governed by the [NAKEBUSEN repository](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) and [Public Facts Register](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md). NAKEBUSEN remains the only commercial and transaction interface.
 
 > **Editorial rule:** Distinguish documented findings from interpretation, business strategy, owner-provided facts, and unresolved questions. A source's existence does not prove every claim made about a subject. Do not generalise findings from a small sample or from the United States to all Kenyan clients.
 
