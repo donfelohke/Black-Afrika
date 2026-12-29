@@ -11,7 +11,15 @@ This dictionary is the shared lexical and metadata contract for the FELOH ecosys
 
 **FELOH** is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
 
-The five connected identity domains are:
+The five specialist repository identities and their canonical domain categories are:
+
+| Repository | Project identity | Canonical category | Responsibility |
+|---|---|---|---|
+| `Black-Afrika` | Black-Afrika | Research & Knowledge Preservation | Researching, recovering and documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity. |
+| `WARENA-Digital` | WARENA | Engineering & Technology | Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty. |
+| `GENJE-Digital-Natives` | GENJE | Creative Expression | Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression. |
+| `IKAI-Reflective-Computing` | IKAI | Research & Experimentation | Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities. |
+| `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | Commercial & Cultural Expression | Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work. |
 
 ### Canonical repository domain categories & statements
 
@@ -50,7 +58,7 @@ The following four domain categories and statements are owner-supplied canonical
 
 The supporting repository and public-platform roles are distinct:
 
-- **Black-Afrika / FELOH Corpus** — Afrika-focused research, recovery and documentation, alongside shared identity, terminology, governance, research methods, evidence, provenance and cross-project navigation.
+- **Black-Afrika** — the Afrika-focused research, recovery, preservation and documentation practice. **FELOH Corpus** is the shared governance and knowledge-coordination framework, with its canonical documentation maintained in this repository; it serves all specialist repositories without replacing their authority.
 - **Gallery** — asset provenance, rights, consent, attribution, integrity and publication approval.
 - **F3L0H / donfelohke** — founder authorship identity and portfolio discovery.
 - **FELOH Public Platform / donfelohke.github.io** — primary public front door and audience routing.
@@ -77,7 +85,7 @@ Repository slugs are exact identifiers. Project identities are display names. Ne
 | `WARENA-Digital` | WARENA | GRIT; systems engineering and infrastructure | Technical architecture, implementation, tests, operations and capability evidence |
 | `GENJE-Digital-Natives` | GENJE | GLORY; creative expression | Creative research, authored work, process, collaborators and release records |
 | `IKAI-Reflective-Computing` | IKAI | Reflective-computing research | Research questions, methods, prototypes, limitations and integration evidence |
-| `Black-Afrika` | Black-Afrika / FELOH Corpus | Shared research and governance | Shared terminology, evidence standards, research programmes and cross-project governance |
+| `Black-Afrika` | Black-Afrika | Research & Knowledge Preservation | Afrika-focused research, recovery, preservation and documentation; the repository also hosts canonical FELOH Corpus governance documentation, which serves the wider ecosystem without replacing specialist authority |
 | `Gallery` | Gallery | Creative-asset governance | Asset identity, provenance, rights, consent, attribution and publication decisions |
 
 Canonical repository links:
