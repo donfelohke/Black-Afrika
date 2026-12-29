@@ -2,9 +2,18 @@
 
 - [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
 
+## Current canonical source set · 29 December 2026
+
+- [FELOH Canonical Dictionary & Metadata Vocabulary](FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) — exact repository identities, verbatim About descriptions, role boundaries, terminology, evidence/maturity vocabulary and copy disciplines.
+- [FELOH Repository Metadata Standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — canonical description strings, repository-specific topic proposals, homepage policy and the distinction between documentation and live GitHub Settings.
+- [Repository Identity, Canonical Reference and Reconciliation Policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) — exact current slugs, link policy, authority precedence and historical-name handling.
+- [FELOH Ecosystem Copy, Design & Technical Alignment](FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) — shared identity, six production disciplines, website architecture and cross-project technical boundaries.
+- [SHOW, DON'T TELL Communication & Production System](../standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — current owner-approved working standard for Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy; Copy Research / Researchcopy is cross-cutting.
+
+
 - [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) — controlling vocabulary for repository identities, About descriptions, terminology, evidence/maturity labels, copy disciplines and cross-project boundaries.
 - [FELOH Ecosystem Reconciliation Audit — 29 December 2026](FELOH-ECOSYSTEM-RECONCILIATION-AUDIT-2026-12-29.md) — eight-repository identity review, seven-route source scan, current public-page checks, corrections and outstanding release gates.
-- [Eight-Repository File-Level Reconciliation — Baseline and Execution Register](FELOH-EIGHT-REPOSITORY-FILE-LEVEL-RECONCILIATION-2026-12-29.md) — authenticated recursive inventory of all eight repositories (914 tracked files), seven-page experience status, source-of-truth hierarchy, confirmed naming/policy conflicts, per-repository review queue and completion gates. **ACTIVE AUDIT; inventory complete, semantic file-by-file review in progress.**
+- [Eight-Repository File-Level Reconciliation — Baseline and Execution Register](FELOH-EIGHT-REPOSITORY-FILE-LEVEL-RECONCILIATION-2026-12-29.md) — authenticated recursive inventory of all eight repositories (936 tracked files), seven-page experience status, source-of-truth hierarchy, confirmed naming/policy conflicts, per-repository review queue and completion gates. **ACTIVE AUDIT; inventory complete, semantic file-by-file review in progress.**
 - [ChatGPT Master Website & Reference Link Register](CHATGPT-MASTER-WEBSITE-LINK-REGISTER-2026-12-26.md) — provenance-aware inventory of links recovered from conversations, Corpus bibliographies and repository records; recovery remains incomplete.
 # FELOH Corpus — Documentation Start
 
@@ -38,7 +47,7 @@
 
 ## Repository discovery metadata · 27 December 2026
 
-- [FELOH Repository Metadata Standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — owner-approved descriptions and differentiated topic proposals for all eight public repositories. **SPECIFICATION RECORDED; GitHub repository settings not yet applied because the connected integration does not expose Administration-write operations.**
+- [FELOH Repository Metadata Standard · 29 December 2026](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — current canonical descriptions and differentiated topic proposals for all eight public repositories. **SPECIFICATION RECORDED; GitHub repository settings remain unapplied pending an authorized Administration-write path.** The 27 December version is retained as a dated predecessor.
 
 ## Founder identity and research orientation · 29 December 2026
 
