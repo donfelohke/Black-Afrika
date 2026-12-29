@@ -1,5 +1,7 @@
 # FELOH Repository Metadata Standard — 27 December 2026
 
+> **SUPERSEDED 29 DECEMBER 2026:** This 27 December proposal is retained for decision history only. Its suggested rename of `Black-Afrika` to `FELOH-Corpus` is withdrawn. The canonical repository remains `Black-Afrika`; FELOH Corpus is the project identity. Use [the current 29 December metadata standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) and [canonical identity policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) for all current names, links and metadata. Do not apply this superseded proposal.
+
 **Status:** OWNER-APPROVED METADATA PROPOSALS · NOT YET APPLIED TO GITHUB SETTINGS  
 **Scope:** Eight public repositories owned by `donfelohke`  
 **Authority:** Repository-specific README and specialist records remain authoritative. This file is an application specification, not a replacement for them.
