@@ -257,3 +257,22 @@ Commits: config `ce562be0dd261f4472eb246ff84b27f73c56f362`; layout `7295b3c082bd
 
 
 The same identity migration also affected the Corpus link-integrity workflow: its Jekyll render destination and two path assertions still used `repositories/site-root/Ikai`. All three occurrences were updated to `repositories/site-root/IKAI-Reflective-Computing` in commit `965415de57d650cccc000a18fbfd75347d8bf1c`. This keeps the local rendered-site validation path consistent with the IKAI `_config.yml` baseurl. The workflow change is committed but must still pass a fresh Actions run before it is treated as CI-verified.
+
+
+## File-type and active-document reconciliation pass · 29 December 2026
+
+The authenticated 936-entry inventory contains **859 Markdown files, 9 HTML files, 11 CSS files, 30 YAML files, 1 JSON file, 1 TOML file and 25 other files**. This is the file-type inventory, not a claim that every file has received semantic review.
+
+A targeted active-document review in IKAI found that several current orientation documents used `ROOT`, `CAPABILITY`, `INTEGRATION` and `EXPRESSION` as if they were the primary portfolio identity hierarchy. The current shared canon is **GRACE · NAKEBUSEN; GRIT · WARENA; GLORY · GENJE**. IKAI remains reflective-computing research; FELOH Corpus governs shared canon; F3L0H is the connecting authorship identity, not a fourth practice. The active IKAI orientation, foundations and convergence programme now state that mapping directly and retain ROOT/CAPABILITY/INTEGRATION/EXPRESSION only as functional descriptors. Dated November alignment records and the November master dossier now carry authority notices that direct readers to the 29 December canonical dictionary while preserving their historical/research content.
+
+Updated IKAI documents:
+- `docs/ORIENTATION.md` — canonical triad and role boundaries.
+- `docs/FOUNDATIONS.md` — canonical triad and functional-descriptor distinction.
+- `docs/IKAI-NAKEBUSEN-WARENA-CONVERGENCE-RESEARCH-PROGRAMME-2026-12-24.md` — current shared mapping.
+- `docs/ECOSYSTEM-ALIGNMENT-2026-11-24.md` — historical identity snapshot notice.
+- `docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md` — current authority pointer.
+- `docs/IKAI-REFLECTIVE-COMPUTING-MASTER-DOSSIER-2026-11-21.md` — specialist-source and shared-canon authority clarification.
+
+The IKAI repository validation workflow reported **success** for the layout/baseurl correction commit `7295b3c082bd524bcee6659481fe0d900b27d2c2`. Runs triggered by the later document commits were queued at the time of this audit update; they are not yet counted as passing. The Corpus documentation-validation workflow passed on the current audit-register commit; the ecosystem-link-integrity run was still pending. See Actions before treating the latest changes as fully CI-verified.
+
+**Semantic coverage remains partial:** the full set of 859 Markdown files and the remaining code/configuration files has not yet been individually read and classified. This register must not be interpreted as a 936-file semantic sign-off.
