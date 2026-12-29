@@ -73,3 +73,7 @@ The GitHub Administration settings remain unchanged: the profile description sti
 ## Final website proposal linkage · 29 December 2026
 
 The public-site repository now contains [Final FELOH Public Website Proposal · 29 December 2026](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md), committed as `933e5363028c7b7f0f09ee490dd036a7720b0c34`. It uses the eight canonical repository identities and sets the seven-page content, design, navigation, ownership and release proposal. The website README and founder profile README link to this proposal. This content update does not change repository About descriptions, topics, homepage settings or profile settings.
+
+## Canonical dictionary
+
+The [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) is the controlling cross-repository source for exact identities, metadata text, shared definitions, evidence/maturity labels and naming rules. Specialist sources remain authoritative for their own facts and release status.
