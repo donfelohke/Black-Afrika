@@ -52,9 +52,11 @@
 
 **Topics:** `genge`, `livecoding`, `algorave`, `creative-coding`, `music`, `movement`, `choreography`, `performance`, `creative-practice`
 
-### 7. `donfelohke/Black-Afrika` — Shared governance and research
+### 7. `donfelohke/Black-Afrika` — FELOH Corpus (repository name requires reconciliation)
 
-**Description:** Shared FELOH governance, research, terminology, evidence, provenance and cross-project documentation; specialist repositories retain authority.
+**Description:** FELOH Corpus — shared identity, governance, research, terminology, evidence, provenance and cross-project navigation; specialist repositories retain authority.
+
+**Identity note:** The README's primary identity is FELOH Corpus while the GitHub repository slug remains `Black-Afrika`. The recommended canonical repository name is `FELOH-Corpus` (subject to owner approval in GitHub repository settings and link/redirect verification). Until an actual rename is confirmed, use the existing `Black-Afrika` URL in links and state the mismatch openly.
 
 **Topics:** `research-governance`, `african-research`, `evidence`, `provenance`, `documentation`, `knowledge-commons`, `governance`, `research-methodology`
 

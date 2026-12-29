@@ -115,3 +115,8 @@ No new repository is required. Resolve cross-project conflicts through dated, tr
 ## SHOW, DON'T TELL — evidence in practice
 
 Show the source chain: citations, provenance, evidence class, method, confidence, dissent and unresolved questions. Distinguish source, interpretation, hypothesis, proposal, decision and adopted policy. Institutional ratification must never be implied before it occurs.
+
+
+## SHOW, DON'T TELL
+
+- [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — practice-specific Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy rules.
