@@ -180,3 +180,40 @@ WARENA, GENJE, NAKEBUSEN, Gallery and the F3L0H profile latest baseline/document
 8. Reconcile the 1,012-entry current tree count with the earlier 874-entry baseline and identify additions, moves, removals and duplicates.
 
 Keep website issue #187 and Corpus issue #229 open until their acceptance criteria have actual evidence. This addendum records implementation, not full completion.
+
+
+## 7. Fresh verification addendum · 29 December 2026
+
+### Recursive repository inventory correction
+
+A fresh recursive Git-tree read of all eight default branches completed without truncation. The current snapshot contains **913 file blobs and 98 directory nodes (1,011 tree entries)**:
+
+| Repository | Main SHA | File blobs | Directory nodes | Tree entries |
+|---|---|---:|---:|---:|
+| `donfelohke/donfelohke.github.io` | `65fd3956a499ccf4bb4b088f9342846306c6f495` | 159 | 10 | 169 |
+| `donfelohke/Black-Afrika` | `903a2acc626211ceeae7b0760e5d0289553a12f6` | 330 | 47 | 377 |
+| `donfelohke/WARENA-Digital` | `be36cea5d2820efc78c8fd870821b2e4ce1ff45a` | 146 | 11 | 157 |
+| `donfelohke/GENJE-Digital-Natives` | `84d5ff446b3bc1543f2e2b7525dbe4467dd09b4b` | 59 | 4 | 63 |
+| `donfelohke/IKAI-Reflective-Computing` | `e2ac6d39258eafaa7f020d6fe9839518f4d34592` | 96 | 17 | 113 |
+| `donfelohke/NAKEBUSEN-The-Black-Pearl` | `b0eadeff1eb7c32286e5cf600b475d6b0901c095` | 62 | 3 | 65 |
+| `donfelohke/Gallery` | `d63c1edfb7897cd7a188f044c70e58f36be651e8` | 32 | 3 | 35 |
+| `donfelohke/donfelohke` | `87222641166b684c88d7dc6af4b7e0825358a212` | 29 | 3 | 32 |
+| **Total** | | **913** | **98** | **1,011** |
+
+The prior 1,012 tree-entry figure is superseded. The website tree was re-read at both current `main` and its immediate parent commit; both contain 169 entries with no path additions/removals between those two refs. The one-entry discrepancy therefore predates the current deployment commit and is not evidence of a recent deletion. The earlier 874-entry and 580-file figures are not comparable baselines unless their exact repository refs and counting rules are recovered. Do not describe directory nodes as tracked files.
+
+### Current website release evidence
+
+- Latest Pages run `52433243331` completed successfully on `65fd3956a499ccf4bb4b088f9342846306c6f495`; validation, build, artifact upload and deployment jobs all passed.
+- The Pages artifact was created for that same SHA. The staging workflow copies all root HTML routes and the three local CSS files, plus `robots.txt`, `sitemap.xml`, `CNAME` and `.nojekyll` when present.
+- Homepage public extraction matches the latest customer proposition and published service prices.
+- The public Research Atlas extraction returned an older identity header, while the current `main/research.html` source has the shared NAKEBUSEN / WARENA / F3L0H header, route navigation and five-action dock. This is a **public extraction/source parity discrepancy** requiring independent browser inspection; the available browser integration can read existing tabs but cannot launch or control a clean browser session. Do not infer a confirmed origin defect or declare all seven live routes verified from source alone.
+- Website issue #187 remains open for clean browser acceptance and deployed-route parity.
+
+### Current Corpus link-integrity workflow
+
+Workflow `52433157333` on Corpus SHA `903a2acc626211ceeae7b0760e5d0289553a12f6` is still in progress. The obsolete-owner URL check and local Markdown/HTML/Org link check across seven owned repositories completed successfully. The external URL advisory scan is running; rendered IKAI route inspection and baseline recording have not yet run. Do not mark the workflow passed.
+
+### Completion boundary
+
+The recursive tree inventory is refreshed, not a completed file-by-file content audit. The full evidence matrix, historical About/documentation review, source-claim verification, repository settings, branch governance, licence reconciliation, bilingual subpage work and real-browser accessibility checks remain open. Keep issues #187 and #229 open until their acceptance criteria have evidence.
