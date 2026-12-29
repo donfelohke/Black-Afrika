@@ -91,3 +91,35 @@ A refreshed live open-PR search across all eight repositories returned **zero op
 ## 9. Completion rule
 
 “Up to date” means more than a recent commit. A repository or public page is complete only when its canonical content, metadata, links, evidence, project maturity, publishing state and public presentation have been checked against the current FELOH standards. A passing CI run is necessary evidence, not a substitute for content review or live verification.
+
+
+## 5. Follow-up reconciliation · 29 December 2026
+
+This addendum supersedes any earlier statement in this register that describes the multi-page website as an unmerged proposal. Seven HTML routes are present on the website repository's `main` branch. The implementation record was corrected in website commit `d5391284b87ac69dbe8e25b6860b12b30e58da2c`.
+
+### Changes verified in source
+
+| Area | Change | Commit |
+|---|---|---|
+| Website README | Current production-standard link corrected; historical copy system demoted to source lineage; repository directory label aligned to FELOH Corpus. | `11c85b232516bf608fd31176c8802e1d87f195f3`, `c4b1a62f92dc50322896067e88fc0c06b86980b3` |
+| Website documentation index | Rebuilt around current verified paths and specialist authority boundaries. | `54e3046b1bc11cf010a1a487ecff6774bc01e63f` |
+| Specialist READMEs | WARENA, GENJE, IKAI, NAKEBUSEN, Gallery and F3L0H profile now link to the canonical shared production standard rather than the obsolete Corpus path. | `260fe48fef7ea159d5d6ff6419ec818acb0d0756`; `be36cea5d2820efc78c8fd870821b2e4ce1ff45a`; `3f029567139d394a3d4549f97c852fc948176559`; `84d5ff446b3bc1543f2e2b7525dbe4467dd09b4b`; `36a48d60e5705ca9bf9fbe62d654899889c5d563`; `3827068176bb3bcaf759cdcdc028bdc5144d5846`; `586d36a99cecc9e08bf8fac48fbba08187b80055`; `b0eadeff1eb7c32286e5cf600b475d6b0901c095`; `2a7cea8f30184fedc0a2e41f6eedf548cd770d0f`; `d63c1edfb7897cd7a188f044c70e58f36be651e8`; `5c88868915bd0f2039e8cac5283df3f51583a9e0`; `87222641166b684c88d7dc6af4b7e0825358a212` |
+| Website text-only policy | Removed two inline SVGs from homepage source and deleted unused graphic asset. | `4b32fd362f6272d51362a4fef7d5d3304fc5e694`; `c41bd656a104d365e326c7264b976e2ea35c0143` |
+| Website release records | Multi-page implementation record and browser checklist now describe seven routes and outstanding acceptance gaps accurately. | `d5391284b87ac69dbe8e25b6860b12b30e58da2c`; `026c5e67f1484c05240bd6ceb0673fcac6f07e0b` |
+
+### Remaining cross-portfolio conflicts and blockers
+
+1. The website homepage has the EN/SW translation system; the six subpages remain English-only.
+2. The homepage has the customer-first identity/action header; the subpages retain a different generic header.
+3. The five-action floating dock is not consistent across all seven routes.
+4. The CSS tree contains multiple historical layers; active imports and cascade dependencies must be mapped before safe consolidation.
+5. The repository inventory contains 1,012 tracked tree entries at this review point. Reconcile this with the earlier 874-entry count; do not treat either as a quality metric.
+6. Metadata reconciliation remains outstanding: the prior audit found missing descriptions for the website and Gallery, and empty homepage/topic metadata across the eight repositories.
+7. Branch governance remains incomplete: the existing website and Corpus rulesets do not establish required PR reviews or required status checks; six repositories have no repository-level rulesets in the prior inspection.
+8. The current Pages deployment was still running when this addendum was prepared. The latest static validation passed, but this is not deployment or browser acceptance evidence.
+9. The Corpus ecosystem link-integrity workflow remained in progress at last observation. Do not record it as passed.
+10. This work has not yet completed a line-by-line review of all 1,012 entries, every research claim, every About section, every workflow, every asset record or all external link destinations.
+
+### Release disposition
+
+Keep website issue [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and Corpus issue [#229](https://github.com/donfelohke/Black-Afrika/issues/229) open. The documentation corrections are meaningful but do not constitute a portfolio-wide completion certificate.
