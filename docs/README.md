@@ -305,7 +305,7 @@ This is a bounded historical terminology study, not a universal identity taxonom
 ## Imported technical and commercial report reconciliation · 6 December 2026
 
 - [FELOH Technical & Commercial Chat Import](FELOH-TECHNICAL-AND-COMMERCIAL-CHAT-IMPORT-2026-12-06.md) — provenance-aware archive of the two partial-history assistant reports; tool inventory, proposed services, workflows, historical price ideas and unresolved claims. Not an implementation or commercial approval record.
-- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported wording against the existing four-domain architecture, specialist ownership, technology policy and **ONLY NAKEBUSEN TRANSACTS** boundary.
+- [FELOH Chat Import Reconciliation](FELOH-CHAT-IMPORT-RECONCILIATION-2026-12-06.md) — resolves imported wording against the current three-practice architecture, supporting IKAI research and Corpus/Gallery governance functions, specialist ownership, technology policy and **ONLY NAKEBUSEN TRANSACTS** boundary.
 - [WARENA Capability & Service Claims Register](WARENA-CAPABILITY-AND-SERVICE-CLAIMS-REGISTER-2026-12-06.md) — evidence gates for deployment, rollback, savings, offline operation, testimonials and historical service-price proposals. No service offer or price is approved by this register.
 
 The imported report is a partial, assistant-generated account of prior conversations. It is preserved as historical source material; repeated statements are not independent corroboration. The Technology Atlas and Technology & Tooling Execution Register remain the existing cross-pursuit technical references. WARENA and other specialist repositories retain detailed domain authority.
