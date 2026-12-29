@@ -10,5 +10,7 @@ method = "get"
 
 exclude_path = [
   "(^|/)repositories/IKAI-Reflective-Computing/_layouts/",
+  "(^|/)repositories/IKAI-Reflective-Computing/wiki/",
+  "(^|/)repositories/IKAI-Reflective-Computing/docs/knowledge-base-index\\.md$",
   "(^|/)repositories/site-root/Ikai/.*\\.md$",
 ]
