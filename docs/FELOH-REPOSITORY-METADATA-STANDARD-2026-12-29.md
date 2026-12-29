@@ -6,6 +6,35 @@
 
 ## Q347 identity architecture · canonical cross-repository baseline
 
+## Canonical domain categories & statements · owner-supplied verbatim
+
+The following four repository domain labels and statements are canonical metadata values. Preserve spelling, punctuation and wording verbatim in repository documentation and public identity surfaces. They are distinct from GitHub About descriptions and do not replace specialist README content.
+
+### 02 · WARENA-Digital
+
+**Category:** Engineering & Technology
+
+**Canonical domain statement:** Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+### 03 · GENJE-Digital-Natives
+
+**Category:** Creative Expression
+
+**Canonical domain statement:** Digital-native creativity, artistic exploration, cultural production, multimedia, performance and new forms of expression.
+
+### 04 · IKAI-Reflective-Computing
+
+**Category:** Research & Experimentation
+
+**Canonical domain statement:** Reflective computing, exploratory research, experimental architectures, interdisciplinary inquiry and emerging computational possibilities.
+
+### 05 · NAKEBUSEN-The-Black-Pearl
+
+**Category:** Commercial & Cultural Expression
+
+**Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
+
+
 The 26 December 2026 discovery consolidation is the governing working architecture for all eight repositories. It defines FELOH as an independently authored, African-centred body of work, intellectual identity and evolving framework—not merely a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
 
 | Identity | Domain | Canonical responsibility |
