@@ -41,7 +41,7 @@ jobs:
       - name: Check out FELOH Corpus
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          path: repositories/feloh-corpus
+          path: repositories/Black-Afrika
           persist-credentials: false
 
       - name: Check out public website
@@ -55,39 +55,39 @@ jobs:
       - name: Check out NAKEBUSEN
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: donfelohke/NAKEBUSEN
+          repository: donfelohke/NAKEBUSEN-The-Black-Pearl
           ref: main
-          path: repositories/NAKEBUSEN
+          path: repositories/NAKEBUSEN-The-Black-Pearl
           persist-credentials: false
 
       - name: Check out WARENA
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: donfelohke/WARENA
+          repository: donfelohke/WARENA-Digital
           ref: main
-          path: repositories/WARENA
+          path: repositories/WARENA-Digital
           persist-credentials: false
 
       - name: Check out IKAI
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: donfelohke/Ikai
+          repository: donfelohke/IKAI-Reflective-Computing
           ref: main
-          path: repositories/Ikai
+          path: repositories/IKAI-Reflective-Computing
           persist-credentials: false
 
       - name: Build IKAI portal for link inspection
         uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1.0.13
         with:
-          source: repositories/Ikai
+          source: repositories/IKAI-Reflective-Computing
           destination: repositories/site-root/Ikai
 
       - name: Check out GENJE
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: donfelohke/Genje
+          repository: donfelohke/GENJE-Digital-Natives
           ref: main
-          path: repositories/Genje
+          path: repositories/GENJE-Digital-Natives
           persist-credentials: false
 
       - name: Check out Gallery
@@ -112,8 +112,32 @@ jobs:
 
       - name: Verify audit configuration path
         run: |
-          test -f repositories/feloh-corpus/lychee.toml
+          test -f repositories/Black-Afrika/lychee.toml
           test -d repositories/site-root/Ikai
+
+      - name: Verify canonical portfolio checkout identities
+        shell: bash
+        run: |
+          workflow=".github/workflows/ecosystem-link-integrity.yml"
+          for repository in \
+            donfelohke/donfelohke \
+            donfelohke/donfelohke.github.io \
+            donfelohke/Black-Afrika \
+            donfelohke/NAKEBUSEN-The-Black-Pearl \
+            donfelohke/WARENA-Digital \
+            donfelohke/GENJE-Digital-Natives \
+            donfelohke/IKAI-Reflective-Computing \
+            donfelohke/Gallery; do
+            if [[ "$repository" == "donfelohke/Black-Afrika" ]]; then
+              grep -q 'path: repositories/Black-Afrika' "$workflow"
+            else
+              grep -q "repository: $repository" "$workflow"
+            fi
+          done
+          if grep -nE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)|path: repositories/(feloh-corpus|NAKEBUSEN|WARENA|Genje|Ikai)([[:space:]]|$)' "$workflow"; then
+            echo "::error::The audit workflow contains a non-canonical repository identity."
+            exit 1
+          fi
 
       - name: Reject obsolete repository-owner URLs
         shell: bash
@@ -121,7 +145,7 @@ jobs:
           # On pull requests, validate the proposed Corpus tree without failing
           # on still-unmerged fixes in other repositories' default branches.
           if [[ "${{ github.event_name }}" == "pull_request" ]]; then
-            audit_roots="repositories/feloh-corpus"
+            audit_roots="repositories/Black-Afrika"
           else
             audit_roots="repositories"
           fi
@@ -131,14 +155,14 @@ jobs:
             exit 1
           fi
 
-      - name: Check local Markdown, HTML and Org links across seven owned repositories
+      - name: Check local Markdown, HTML and Org links across eight owned repositories
         id: local-links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: >-
             --offline --verbose --no-progress
-            --config repositories/feloh-corpus/lychee.toml
-            './repositories/feloh-corpus/**/*.md' './repositories/feloh-corpus/**/*.html' './repositories/feloh-corpus/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN/**/*.md' './repositories/NAKEBUSEN/**/*.html' './repositories/NAKEBUSEN/**/*.org' './repositories/WARENA/**/*.md' './repositories/WARENA/**/*.html' './repositories/WARENA/**/*.org' './repositories/Genje/**/*.md' './repositories/Genje/**/*.html' './repositories/Genje/**/*.org' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
+            --config repositories/Black-Afrika/lychee.toml
+            './repositories/Black-Afrika/**/*.md' './repositories/Black-Afrika/**/*.html' './repositories/Black-Afrika/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.md' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.html' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.org' './repositories/WARENA-Digital/**/*.md' './repositories/WARENA-Digital/**/*.html' './repositories/WARENA-Digital/**/*.org' './repositories/GENJE-Digital-Natives/**/*.md' './repositories/GENJE-Digital-Natives/**/*.html' './repositories/GENJE-Digital-Natives/**/*.org' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
           fail: true
           format: markdown
           output: lychee/local-out.md
@@ -151,8 +175,8 @@ jobs:
         with:
           args: >-
             --verbose --no-progress
-            --config repositories/feloh-corpus/lychee.toml
-            './repositories/feloh-corpus/**/*.md' './repositories/feloh-corpus/**/*.html' './repositories/feloh-corpus/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN/**/*.md' './repositories/NAKEBUSEN/**/*.html' './repositories/NAKEBUSEN/**/*.org' './repositories/WARENA/**/*.md' './repositories/WARENA/**/*.html' './repositories/WARENA/**/*.org' './repositories/Genje/**/*.md' './repositories/Genje/**/*.html' './repositories/Genje/**/*.org' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
+            --config repositories/Black-Afrika/lychee.toml
+            './repositories/Black-Afrika/**/*.md' './repositories/Black-Afrika/**/*.html' './repositories/Black-Afrika/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.md' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.html' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.org' './repositories/WARENA-Digital/**/*.md' './repositories/WARENA-Digital/**/*.html' './repositories/WARENA-Digital/**/*.org' './repositories/GENJE-Digital-Natives/**/*.md' './repositories/GENJE-Digital-Natives/**/*.html' './repositories/GENJE-Digital-Natives/**/*.org' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
           # Publisher access controls and DOI redirects can reject CI probes.
           # Retain the report for triage without equating access denial with a dead source.
           fail: false
@@ -169,7 +193,7 @@ jobs:
             --root-dir repositories/site-root
             --index-files index.html
             --fallback-extensions html
-            --config repositories/feloh-corpus/lychee.toml
+            --config repositories/Black-Afrika/lychee.toml
             './repositories/site-root/Ikai/**/*.html'
           fail: true
           format: markdown
@@ -181,6 +205,6 @@ jobs:
         if: always()
         shell: bash
         run: |
-          echo "Local Markdown, HTML and Org links across seven owned repositories and rendered IKAI portal routes are blocking checks on every event."
+          echo "Local Markdown, HTML and Org links across eight owned repositories and rendered IKAI portal routes are blocking checks on every event."
           echo "External URL availability is a separate advisory network report on push, schedule and manual runs; HTTP access denial is not classified as a dead source."
           echo "The two engstrand-config repositories are external references and are not checked out as portfolio-owned repositories."
