@@ -64,7 +64,7 @@ At the latest checked commits:
 - IKAI validation and portal build: **passed**.
 - Gallery governance baseline validation: **passed**.
 - Website static-site validation, site checks and the GitHub Pages PR workflow: **passed** on the latest recorded website head. The PR workflow builds a review artifact; it does not deploy the production site.
-- The latest Black-Afrika audit-report/index commit has triggered fresh documentation-validation and ecosystem-link-integrity workflows; both were queued/pending at the time of this update. The immediately preceding Black-Afrika PR head had both checks passing. Recheck this latest report-only commit before merge.
+- The latest Black-Afrika audit-report/index commit completed both documentation-validation and ecosystem-link-integrity workflows successfully. Recheck this latest report-only commit before merge.
 
 These workflow results validate the repository-specific automated checks. They do not constitute a human editorial approval, full documentation proofread, real-device accessibility sign-off or production deployment.
 
