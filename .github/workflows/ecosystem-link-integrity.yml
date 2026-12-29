@@ -149,7 +149,7 @@ jobs:
             grep -Fqi 'ONLY NAKEBUSEN TRANSACTS' "$directory/README.md" || { echo "::error::Missing sole transaction boundary: $repository"; exit 1; }
           done
           for obsolete in NAKEBUSEN WARENA Genje Ikai feloh-corpus; do
-            if grep -Fq "repository: donfelohke/$obsolete" "$workflow" || grep -Fq "path: repositories/$obsolete" "$workflow"; then
+            if grep -Eq "repository: donfelohke/$obsolete([[:space:]]|$)" "$workflow" || grep -Eq "path: repositories/$obsolete([[:space:]]|$)" "$workflow"; then
               echo "::error::Obsolete repository identifier remains in the audit workflow: $obsolete"
               exit 1
             fi
