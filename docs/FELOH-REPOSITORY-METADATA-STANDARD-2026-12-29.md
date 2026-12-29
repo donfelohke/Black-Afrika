@@ -77,3 +77,20 @@ The public-site repository now contains [Final FELOH Public Website Proposal · 
 ## Canonical dictionary
 
 The [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) is the controlling cross-repository source for exact identities, metadata text, shared definitions, evidence/maturity labels and naming rules. Specialist sources remain authoritative for their own facts and release status.
+
+
+## Owner-approved About text confirmation · 29 December 2026
+
+The owner explicitly reconfirmed the five descriptions below with the instruction to use them verbatim. They are already present byte-for-byte in the canonical dictionary and in the corresponding README `GitHub About (canonical)` identity blocks; no rewriting, shortening, punctuation normalisation or stylistic editing was applied:
+
+- `Black-Afrika`
+- `WARENA-Digital`
+- `GENJE-Digital-Natives`
+- `IKAI-Reflective-Computing`
+- `NAKEBUSEN-The-Black-Pearl`
+
+The remaining three repository descriptions retain their existing canonical baselines: `donfelohke`, `donfelohke.github.io` and `Gallery`. They were not replaced with one of the five specialist descriptions.
+
+The canonical dictionary was synchronised from the Black-Afrika master into all seven local mirrors. The local copies retain only a repository-specific mirror-authority line; the substantive dictionary body is identical to the master. README local-copy and master links remain in place.
+
+**Important distinction:** repository file updates do not mutate GitHub's Settings → General → Description, homepage or Topics fields. The previous settings read-back recorded five About descriptions matching and three outstanding; no repository-settings write capability is exposed in the connected GitHub toolset. Therefore this execution confirms exact repository-file copy and mirror synchronisation, not a fresh mutation of the GitHub About fields.
