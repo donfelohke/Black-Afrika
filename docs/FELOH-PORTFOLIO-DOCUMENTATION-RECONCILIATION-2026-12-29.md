@@ -105,3 +105,10 @@ This record does not claim that all documents have been read, all research is co
 **Audit conclusion:** documentation coverage is substantial and the portfolio's authority boundaries are increasingly explicit. Overall currency and completeness remain **PARTIALLY VERIFIED** pending the workstreams above.
 
 **AI suggests. The human decides.**
+
+
+## 29 December 2026 — Owner-approved About copy alignment
+
+The owner supplied canonical About descriptions for five specialist repositories: `Black-Afrika`, `WARENA-Digital`, `GENJE-Digital-Natives`, `IKAI-Reflective-Computing` and `NAKEBUSEN-The-Black-Pearl`. The exact descriptions were added to the corresponding README identity blocks and the central [repository metadata standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The founder profile and public ecosystem presentation were also updated to reflect Black-Afrika's Afrika research remit alongside the FELOH Corpus shared-governance layer.
+
+**Verified file changes:** README commits exist in each of the five specialist repositories; the public Practices page, public ecosystem map and founder profile README were also updated. These are source-file changes only. GitHub repository descriptions and topic settings remain unapplied because the connected GitHub interface does not expose repository Administration writes. Recheck settings through an authorized GitHub settings interface and record read-back evidence before declaring metadata application complete.
