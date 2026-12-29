@@ -1,0 +1,47 @@
+# FELOH Public Deployment Verification Addendum — 29 December 2026
+
+**Status:** DEPLOYED · PARTIALLY LIVE-VERIFIED · REMAINING PUBLIC ROUTE QA OPEN  
+**Scope:** `donfelohke.github.io` deployment after About correction PR #386  
+**Canonical site:** https://donfelohke.github.io/
+
+## 1. Deployment recovery
+
+The GitHub Pages workflow run `52428254773` for commit `f683002f9133dcdb63e7ccda6f672253f71fd827` initially failed in `actions/checkout`. The failed validation job was rerun as attempt 2.
+
+Attempt 2 completed successfully:
+- Validation: success (checkout, Python setup and static-site validation).
+- Build: success (Pages configuration, approved-file staging and artifact upload).
+- Deploy: success (GitHub Pages deployment).
+
+Workflow: https://github.com/donfelohke/donfelohke.github.io/actions/runs/52428254773
+
+## 2. Artifact inspection
+
+The deployed Pages artifact is `github-pages`, artifact ID `18105224028`, created 29 December 2026. Its SHA-256 digest is `b34a3642f5e8623fecfcaa6a2d5301008c602fff6eb166714b7612ea690ef83f`.
+
+The downloaded artifact was inspected. It contains:
+- Seven HTML routes: `index.html`, `about.html`, `nakebusen.html`, `practices.html`, `work.html`, `research.html`, `visit.html`.
+- Three CSS assets under `assets/css/`.
+- `robots.txt` and `sitemap.xml`.
+
+The sitemap lists all seven routes. The deployed `about.html` contains the corrected role line: **F3L0H · Founder · CTO · Loctician · Creative Technologist**.
+
+## 3. Public verification
+
+The homepage was retrieved publicly and its current NAKEBUSEN service journey, prices, Eldoret location, payment safeguards, WARENA/GENJE practice descriptions and sole-transaction boundary were visible.
+
+The Research Atlas was independently returned by web search with its current research programmes, records, lifecycle and evidence discipline. These two routes are publicly verified.
+
+Direct public retrieval of `about.html`, `nakebusen.html`, `practices.html`, `work.html` and `visit.html` was not supported by the current web verification client. Their presence in the successful deployment artifact and sitemap is confirmed; their individual public rendering is **not** marked live-verified. Browser/mobile/keyboard QA remains open.
+
+## 4. Remaining gates
+
+- Verify each of the five remaining routes through a normal browser and complete mobile, desktop, keyboard, focus, contrast and zoom checks.
+- Full Swahili parity across all seven routes remains outstanding; the homepage currently exposes the SW control.
+- Corpus external-link audit run `52428906560` remains in progress. Local cross-repository Markdown, HTML and Org link checks passed, as did the obsolete-owner-URL rejection step. External URL audit and rendered IKAI route checks have not completed.
+- Repository descriptions and topics remain unapplied. The connected GitHub integration exposes repository reads and content writes, but not repository-settings administration writes. The approved settings specification remains the application source.
+- The `Black-Afrika` repository slug remains unchanged pending a separate redirect and reference-impact review.
+
+## 5. Acceptance rule
+
+A successful deployment proves that GitHub Pages accepted and published the artifact. It does not by itself prove every public route is retrievable, accessible, bilingual or visually correct. Keep deployment, artifact inspection, public route verification and human QA as separate statuses.
