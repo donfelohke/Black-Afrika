@@ -68,3 +68,8 @@ A subsequent live read-back confirmed the five supplied About descriptions remai
 - IKAI-Reflective-Computing README: [commit `18a5012`](https://github.com/donfelohke/IKAI-Reflective-Computing/commit/18a501202f1ce0ea8ce3d8ff42bf4831b2478242).
 
 The GitHub Administration settings remain unchanged: the profile description still differs from the proposed canonical value; the public-site and Gallery descriptions remain absent; all eight topic sets and homepage fields remain empty. The connected GitHub integration supports repository and content reads/writes but exposes no repository-settings or profile-settings mutation. No settings change is claimed.
+
+
+## Final website proposal linkage · 29 December 2026
+
+The public-site repository now contains [Final FELOH Public Website Proposal · 29 December 2026](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FINAL-FELOH-WEBPAGE-PROPOSAL-2026-12-29.md), committed as `933e5363028c7b7f0f09ee490dd036a7720b0c34`. It uses the eight canonical repository identities and sets the seven-page content, design, navigation, ownership and release proposal. The website README and founder profile README link to this proposal. This content update does not change repository About descriptions, topics, homepage settings or profile settings.
