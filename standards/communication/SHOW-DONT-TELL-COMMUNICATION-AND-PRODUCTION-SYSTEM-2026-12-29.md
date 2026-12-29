@@ -15,7 +15,8 @@ The standard joins:
 - **WEBCOPY** — audience-specific page structure, navigation, information scent, conversion paths, metadata and search presentation.
 - **ADCOPY** — campaign concepts, offers, headlines, creative directions, calls to action and channel adaptations.
 - **CREATIVECOPY** — authored language for sound, movement, performance, cultural context, creative direction and experience.
-- **RESEARCHCOPY** — questions, methods, evidence, uncertainty, interpretation, limitations and research status.
+
+**COPY RESEARCH / RESEARCHCOPY** is the cross-cutting evidence discipline informing all six production disciplines. It defines research questions, methods, source evaluation, evidence status, uncertainty, interpretation, limitations and validation. It is not a seventh production channel. See the [FELOH Copy Research Master Bibliography](../../research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md).
 
 ## 2. Message architecture
 
