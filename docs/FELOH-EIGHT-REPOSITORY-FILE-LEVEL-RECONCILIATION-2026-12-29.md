@@ -20,19 +20,19 @@
 
 Recursive Git tree responses were read from each repository's `main` branch on 29 December 2026. All eight responses reported `truncated=false`.
 
-| Repository | Role | Files on main | Workflow files |
-|---|---|---:|---:|
-| [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile | 29 | 1 |
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website | 160 | 3 |
-| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus | 333 | 2 |
-| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | GRACE / commercial | 62 | 1 |
-| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | GRIT / engineering | 146 | 1 |
-| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research | 96 | 1 |
-| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GLORY / creative | 59 | 1 |
-| [Gallery](https://github.com/donfelohke/Gallery) | Provenance / publication governance | 32 | 1 |
-| **Total** | **8 repositories** | **917** | **11** |
+| Repository | Role | Files on main |
+|---|---|---:|
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus | 337 |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | GRIT / engineering | 148 |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | GLORY / creative | 61 |
+| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research | 98 |
+| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | GRACE / commercial | 64 |
+| [Gallery](https://github.com/donfelohke/Gallery) | Provenance / publication governance | 34 |
+| [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile | 31 |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Public website | 163 |
+| **Total** | **8 repositories** | **936** |
 
-This is a tree inventory, not a claim that all 917 files have already received semantic review. The inventory establishes the complete file universe for the next review passes. Historical and archived documents must be retained with provenance; current public authorities and active specifications must be reconciled without rewriting history.
+This is a tree inventory, not a claim that all files have already received semantic review. The latest authenticated inventory is 936 files; older dated addenda retain their historical counts as snapshots. The inventory establishes the complete file universe for the next review passes. Historical and archived documents must be retained with provenance; current public authorities and active specifications must be reconciled without rewriting history.
 
 ## 3. Seven-page website experience
 
@@ -137,7 +137,7 @@ Every change is to be made through focused branches and pull requests with passi
 ## 8. Completion criteria
 
 This audit is complete only when:
-- all 917 tracked files have an explicit disposition or a documented reason they cannot yet be classified;
+- all files in the latest authenticated 936-file inventory have an explicit disposition or a documented reason they cannot yet be classified;
 - every active authority conflict is resolved or explicitly escalated;
 - all local and cross-repository links and references are checked;
 - each repository's tests/workflows and specialist validation gates are recorded;
@@ -147,7 +147,7 @@ This audit is complete only when:
 - repository metadata and profile settings are either read-back verified or clearly marked as unapplied;
 - the resulting registers identify evidence, commit SHAs, open risks and accountable next actions.
 
-**Current completion:** inventory baseline established; selected controlling documents reviewed; two confirmed authority conflicts resolved through merged specialist PRs; semantic review of all 917 files, complete website redesign/QA and bilingual parity remain in progress.
+**Current completion:** inventory baseline established; selected controlling documents reviewed; two confirmed authority conflicts resolved through merged specialist PRs; semantic review of all 936 files, complete website redesign/QA and bilingual parity remain in progress.
 
 
 ## Implementation addendum · seven-page metadata tranche · 29 December 2026
@@ -222,3 +222,12 @@ The following direct-to-main content changes were made after inspecting the cano
 This execution is a targeted identity/metadata and known-link correction pass, **not certification that every Markdown file in all eight repositories has been semantically reviewed**. The authenticated inventory remains 917 tracked files across eight repositories; this pass did not rewrite historical snapshots, archived records or specialist technical/research documents merely to repeat shared identity language. Historical wording remains subject to provenance rules. A complete recursive Markdown inventory and semantic review, followed by per-file link validation and relevant CI checks, remains open. GitHub's code-search index returned stale excerpts after writes, so direct file read-back—not search snippets—was used to confirm sampled changes.
 
 Repository Description, topics, homepage and profile settings are separate GitHub Administration data. This execution changed repository content only; it did not change those settings.
+
+
+## Live recursive-tree recheck · 29 December 2026
+
+The eight main-branch recursive Git trees were fetched again for this continuation. Every response reported truncated=false. The current counts are: Black-Afrika 337; WARENA-Digital 148; GENJE-Digital-Natives 61; IKAI-Reflective-Computing 98; NAKEBUSEN-The-Black-Pearl 64; Gallery 34; donfelohke 31; and donfelohke.github.io 163. **Current total: 936 tracked tree entries across eight repositories.** This supersedes the 917-file inventory as the current baseline. Earlier dated addenda that report 917, 914 or 917/333 remain historical records of their earlier reads and are not rewritten as if those counts had never existed.
+
+This recheck authenticates file presence and inventory completeness only. It does not establish semantic alignment of every file. No claim is made that all 936 files have been individually read, classified or edited. The next semantic pass must distinguish active authorities and public-facing copies from historical snapshots, archives, source evidence, generated assets, code, tests and workflow configuration. Historical records are not to be silently rewritten merely to make their wording resemble current metadata.
+
+The five owner-confirmed specialist About descriptions remain the canonical verbatim strings. The three other repositories retain their distinct role-specific descriptions; they must not inherit one of the five specialist descriptions. Each document should use the shared base data relevant to its function, while specialist operational/technical records remain authoritative for their own facts. The full canonical dictionary and metadata standard remain the controlling shared references.
