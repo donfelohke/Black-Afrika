@@ -254,3 +254,6 @@ A targeted cross-repository search found a live configuration mismatch in `donfe
 Commits: config `ce562be0dd261f4472eb246ff84b27f73c56f362`; layout `7295b3c082bd524bcee6659481fe0d900b27d2c2`.
 
 **Deployment qualification:** GitHub repository metadata still reports `has_pages: false`. The corrected base path is therefore the canonical intended project-site path, not evidence that a Pages site is currently deployed. Do not describe the IKAI site as live until Pages is enabled, a successful deployment is recorded, and the published URL is checked.
+
+
+The same identity migration also affected the Corpus link-integrity workflow: its Jekyll render destination and two path assertions still used `repositories/site-root/Ikai`. All three occurrences were updated to `repositories/site-root/IKAI-Reflective-Computing` in commit `965415de57d650cccc000a18fbfd75347d8bf1c`. This keeps the local rendered-site validation path consistent with the IKAI `_config.yml` baseurl. The workflow change is committed but must still pass a fresh Actions run before it is treated as CI-verified.
