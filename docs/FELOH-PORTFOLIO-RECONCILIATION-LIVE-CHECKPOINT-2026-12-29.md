@@ -1,0 +1,99 @@
+# FELOH Portfolio Reconciliation — Live Checkpoint
+
+**Checkpoint:** 29 December 2026  
+**Scope:** All eight public repositories owned by `donfelohke`  
+**Status:** LIVE INVENTORY AND SOURCE-LEVEL CHECKPOINT · PARTIALLY VERIFIED · NOT A COMPLETION CERTIFICATE
+
+## Purpose
+
+This checkpoint supplements, and does not silently replace, the [initial portfolio documentation reconciliation](FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md). It records what was directly rechecked during the 29 December continuation and separates verified source observations from work still required.
+
+## Repository inventory and access
+
+The authenticated GitHub repository listing returned these eight public repositories, all on `main`, all unarchived, with administrative/push permissions available to the connected account:
+
+| Repository | Canonical role |
+|---|---|
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | Seven-page public website |
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | FELOH Corpus; shared governance and evidence |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering and infrastructure |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative practice and expression |
+| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Reflective-computing research |
+| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Loc-care enterprise and sole commercial transaction authority |
+| [Gallery](https://github.com/donfelohke/Gallery) | Asset rights, consent, provenance and publication governance |
+| [donfelohke](https://github.com/donfelohke/donfelohke) | Founder profile and portfolio orientation |
+
+No repository was created, renamed, archived or deleted during this checkpoint.
+
+## Live pull-request inventory
+
+The connected GitHub account returned **zero open pull requests in each of the eight repositories** at the time of this check. This is a point-in-time inventory, not evidence that all historical changes are merged, all issues are resolved, or all release gates have passed.
+
+## Website source inspection
+
+The website repository README, homepage source, six named subpage sources and the site architecture/documentation index were fetched from the default branch.
+
+| Route | Source inspection | EN/SW parity |
+|---|---|---|
+| `index.html` | Homepage and primary customer journey present | Language toggle and translation markers present |
+| `about.html` | Shared route navigation, canonical URL and description present | English only |
+| `nakebusen.html` | Shared route navigation, canonical URL and description present | English only |
+| `practices.html` | Shared route navigation, canonical URL and description present | English only |
+| `work.html` | Shared route navigation, canonical URL and description present | English only |
+| `research.html` | Shared route navigation, canonical URL and description present | English only |
+| `visit.html` | Shared route navigation, canonical URL and description present | English only |
+
+**Confirmed release gap:** the site is a seven-page experience, but bilingual parity is not complete. The homepage contains the EN/SW control and translation markers; the six subpages do not yet contain equivalent language controls or translated content. Do not describe the complete website as bilingual until all seven routes are translated, reviewed and tested.
+
+Source inspection is not rendered-browser acceptance. This checkpoint does not certify responsive behaviour, keyboard/screen-reader operation, reduced-motion behaviour, external-link availability, structured-data validity, SEO indexing, or the live Pages deployment.
+
+## Canonical system boundaries reaffirmed
+
+- **F3L0H / FELOH:** human founder, author and decision-maker; connecting identity, not a fourth practice.
+- **GRACE · NAKEBUSEN:** loc-care enterprise; sole owner of customer relationships, service agreements and commercial transactions.
+- **GRIT · WARENA:** systems engineering and infrastructure; capability and enablement, not a payment channel.
+- **GLORY · GENJE:** creative authorship and expression.
+- **IKAI:** research and work in progress unless a distinct release is evidenced.
+- **FELOH Corpus:** shared identity, terminology, governance, evidence and cross-project navigation.
+- **Gallery:** asset rights, consent, provenance and channel-specific publication approval.
+- **Public website and founder profile:** orientation and audience routing; neither supersedes specialist source records.
+
+**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
+
+The shared owner-approved working communication system remains six production disciplines—BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY—with COPY RESEARCH / RESEARCHCOPY as the cross-cutting evidence discipline, not a seventh production channel. Apply **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Formal institutional ratification remains distinct from owner approval of the working standard.
+
+## Customer-facing facts to preserve
+
+The website and portfolio must remain aligned to the NAKEBUSEN specialist catalogue:
+
+- Retouch & Styling — KES 700 fixed for the listed scope.
+- Sisterlocs Retie — KES 1,500 fixed for the listed scope.
+- Artificial Locs Installation — KES 3,500 fixed for the listed scope; mid-back length, required materials included.
+- Current operating base: Eldoret, Kenya. Lodwar/Kanamkemer is heritage/origin context, not a second branch.
+- Enquiry is not a booking. Scope, suitability, availability, timing and final total require direct human confirmation.
+- No braiding offer, invented opening hours, fabricated testimonials, unapproved extras, automated checkout or payment-success claims.
+- No independent-work payment route. WARENA, GENJE and research are not commercial transaction interfaces.
+
+## Remaining work — not yet verified
+
+| ID | Required work | Evidence required before closure |
+|---|---|---|
+| R-01 | README and About metadata across all eight repositories | Compare each live description, homepage, topics and README; apply approved metadata where supported and verify the result |
+| R-02 | Documentation indexes and internal links | Enumerate repository files; run local-link and anchor validation; review every broken/stale target |
+| R-03 | Full file-level reconciliation | Inspect authoritative documents, duplicates, stale copies, terminology and supersession relationships—not just READMEs |
+| R-04 | Website acceptance | Test all seven routes in real browsers, mobile layouts, keyboard navigation, assistive technology and reduced-motion settings |
+| R-05 | Bilingual completion | Translate and review all six English-only subpages; test language switching and semantic language metadata on every route |
+| R-06 | Pages deployment | Inspect latest workflow run and fetch the deployed public routes; record commit-to-deployment parity |
+| R-07 | Repository governance and security | Verify branch rules/protection, workflow permissions, secrets boundaries, dependency/security alerts and settings; mark unavailable evidence explicitly |
+| R-08 | Specialist evidence | Validate current engineering tests/runbooks, research citations and maturity labels, NAKEBUSEN catalogue parity, and Gallery asset-level approvals |
+| R-09 | Final integration | Resolve or explicitly disposition every finding; publish a completion certificate only with linked evidence and commit references |
+
+## Method and limits
+
+This checkpoint verifies repository presence, default-branch metadata, README retrieval, open-PR counts and website source-file retrieval. It does not claim exhaustive reading of every file, successful execution of every workflow, complete link integrity, deployment success, browser acceptance, security certification or institutional ratification.
+
+Continue using feature branches and pull requests for substantive changes. Preserve specialist source authority, repository history, licensing, attribution, existing customer safeguards and the static HTML/CSS, image-free website constraint. Do not merge or deploy merely because source changes exist.
+
+**Conclusion:** the eight-repository inventory and the seven website source routes have been rechecked. The system boundaries are explicit. The website's incomplete subpage translation and the broader file-level, metadata, deployment, accessibility and security checks remain open. Overall status remains **PARTIALLY VERIFIED**.
+
+**AI suggests. The human decides.**
