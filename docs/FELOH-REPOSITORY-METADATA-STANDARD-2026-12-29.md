@@ -10,11 +10,11 @@
 |---|---|---|
 | `donfelohke` | F3L0H | Founder profile and source-linked portfolio for FELOH, connecting loc-care enterprise, systems engineering, reflective-computing research and creative practice. |
 | `donfelohke.github.io` | FELOH Public Platform | Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey. |
-| `Black-Afrika` | FELOH Corpus | Shared identity, governance, research methods, terminology, evidence, provenance and cross-project navigation; specialist repositories retain authority. |
-| `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | Loc care and dreadlock services in Eldoret, Kenya; the FELOH ecosystem's sole commercial transaction interface. |
-| `WARENA-Digital` | WARENA | Libre-first systems engineering and infrastructure research: GNU/Linux, Guix, reproducibility, local-first and sovereign computing. |
-| `GENJE-Digital-Natives` | GENJE | Genge-rooted creative practice across sound, livecoding, music, movement, choreography and embodied performance. |
-| `IKAI-Reflective-Computing` | IKAI | Reflective-computing research on human-centred, privacy-preserving interfaces, optical systems and integration studies. |
+| `Black-Afrika` | Black-Afrika / FELOH Corpus | Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. |
+| `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | NAKEBUSEN — The Black Pearl. Beautiful Roots. Considered loc care inspired by Turkana heritage and Black beauty. Eldoret, Kenya. |
+| `WARENA-Digital` | WARENA | Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity. |
+| `GENJE-Digital-Natives` | GENJE | GENJE Digital Natives · GENJE ZA WARENA | NAKEBUSEN. Genge-rooted digital arts and research across CODE · SOUND · MOVEMENT · EXPERIENCE. Creative Expression. Disruptive Experiences. Exploring livecoding, algorithmic music, choreography, movement notation and generative audiovisual art. #HisGenjeness · @donfelohke |
+| `IKAI-Reflective-Computing` | IKAI | Researching mirror-computers, optical systems, embedded computing, computer vision and human-centred environments. Powered by WARENA · NAKEBUSEN. |
 | `Gallery` | Gallery | Creative-asset governance for provenance, rights, consent, attribution, integrity and human-approved publication. |
 
 ## Topic sets
