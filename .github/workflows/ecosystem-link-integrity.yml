@@ -157,13 +157,15 @@ jobs:
                -o -name CONTRIBUTING.md -o -name SECURITY.md \
                -o -path '*/.github/workflows/*.yml' -o -path '*/.github/workflows/*.yaml' \) \
             -not -path '*/.git/*' -print0)
-          if ("${#live_files[@]}" > 0) && grep -nHE 'https://github\\.com/donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([/?#[:space:]\\"\\)>]|$)' "${live_files[@]}"; then
-            echo "::error::A live front door or workflow points to a non-canonical repository destination."
-            exit 1
-          fi
-          if grep -nE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)' $audit_roots/.github/workflows/*.yml 2>/dev/null; then
-            echo "::error::A workflow checkout uses a non-canonical repository name."
-            exit 1
+          if ((${#live_files[@]} > 0)); then
+            if grep -nHE 'https://github[.]com/donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([/?#[:space:]" )>]|$)' "${live_files[@]}"; then
+              echo "::error::A live front door or workflow points to a non-canonical repository destination."
+              exit 1
+            fi
+            if grep -nHE 'repository: donfelohke/(NAKEBUSEN|WARENA|Genje|Ikai|feloh-corpus)([[:space:]]|$)' "${live_files[@]}"; then
+              echo "::error::A workflow checkout uses a non-canonical repository name."
+              exit 1
+            fi
           fi
 
       - name: Check local Markdown, HTML and Org links across eight owned repositories
