@@ -19,9 +19,9 @@
 ## Communication and design doctrine · 27 December 2026
 
 - [FELOH Communication & Design Doctrine](FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — consolidated framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy; Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes; defines shared content/audience/voice foundations, outcome → mechanism → evidence messaging, claim maturity, accessibility, production workflow, specialist authority boundaries and quality acceptance. **OWNER-DIRECTED WORKING STANDARD; formal institutional ratification pending.**
-- [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline pending formal adoption of the consolidated doctrine.
+- [FELOH Public Copy & Editorial Standard](FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — historical public editorial baseline; superseded as the shared framework by the owner-directed 29 December [FELOH SHOW, DON'T TELL Communication & Production System](FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). Retained for provenance.
 - [Technical Documentation & Evidence-Led Case Study Standard](FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed technical-writing and case-study companion; proposal status retained.
-- [Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — dated practical companion and source lineage; use the consolidated doctrine as the shared framework.
+- [Designcopy, Techcopy, Webcopy & Adcopy Playbook](FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — historical practical companion and source lineage; superseded by the 29 December consolidated production system.
 - [Public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — website-specific hierarchy and acceptance criteria. The website repository remains authoritative for rendered copy, browser behaviour, accessibility testing and deployment evidence.
 
 
@@ -32,6 +32,10 @@
 ## Repository discovery metadata · 27 December 2026
 
 - [FELOH Repository Metadata Standard](FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — owner-approved descriptions and differentiated topic proposals for all eight public repositories. **SPECIFICATION RECORDED; GitHub repository settings not yet applied because the connected integration does not expose Administration-write operations.**
+
+## Founder identity and research orientation · 29 December 2026
+
+- [FELOH — Public Persona, Practice and Research Statement](FELOH-PUBLIC-PERSONA-AND-RESEARCH-STATEMENT-2026-12-29.md) — founder-authored synthesis of NAKEBUSEN, WARENA, GENJE, IKAI, the Africa research programme, ecosystem boundaries and the six-discipline SHOW, DON'T TELL standard.
 
 ## Portfolio ownership and authority · 21 December 2026
 
@@ -423,10 +427,3 @@ The files above port the unique substantive additions from the earlier Before Af
 - [Epistemic Sovereignty: Colonial Knowledge Hierarchies, African Intellectual Traditions and Scientific Authority](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDGE-HIERARCHIES-AFRICAN-INTELLECTUAL-TRADITIONS-2026-12-25.md) — initial D-60 synthesis on colonial knowledge hierarchies, epistemicide, African knowledge systems, scientific authority, Kenya's statutory framework, community-led research and knowledge governance. **RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS; full-text, archival, community and implementation research remain outstanding.**
 - Source records: SRC-EPI-20261225-001–009 in [source register](source-register.md); bounded claims CLM-EPI-20261225-001–010 in [claim register](claim-register.md).
 - Existing topic authority retained: **D-60**, routed through T-01, T-02, T-03, T-04, T-07, T-15, T-18, T-19, T-20 and T-21. No new topic or dossier ID is created.
-
-- [GitHub ecosystem reconciliation · 29 December 2026](FELOH-GITHUB-ECOSYSTEM-RECONCILIATION-2026-12-29.md) — eight-repository inventory, README and local-application commits, six-discipline correction, and explicit settings/deployment boundaries.
-
-
-## SHOW, DON'T TELL application
-
-- [SHOW, DON'T TELL application](SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — FELOH Corpus-specific application across Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy.

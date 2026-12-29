@@ -12,7 +12,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 
 ## Communication and editorial governance
 
-**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs the six copy disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—across all eight repositories. Researchcopy, technical communication and UX microcopy remain cross-cutting modes. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
+**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—across all eight repositories. Copy Research / Researchcopy is the cross-cutting evidence discipline informing all six; it is not a seventh production channel. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
 
 **Canonical standards location:** [`standards/communication/`](standards/communication/)
 
@@ -20,7 +20,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
   Full dated source: [docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md](docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md)
 - [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — existing active public editorial baseline; remains in force pending formal adoption of the consolidated doctrine.
 - [Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed Diátaxis-informed technical writing, reproducible examples and case-study guidance; proposal status retained.
-- [Designcopy, Techcopy, Webcopy & Adcopy Playbook](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) — dated practical companion and source lineage for the consolidated doctrine; consult the doctrine for the unified framework.
+- [Designcopy, Techcopy, Webcopy & Adcopy Playbook](docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — dated practical companion and source lineage for the consolidated doctrine; consult the doctrine for the unified framework.
 
 ## Public platform
 
@@ -32,7 +32,7 @@ The FELOH Corpus is the shared source of record for identity, terminology, gover
 - [GitHub Ecosystem Transformation Execution Record · 27 December 2026](docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — read-only inventory conclusion and first authorised implementation tranche.
 - [FELOH Repository Metadata Standard · 27 December 2026]
 - [SHOW, DON'T TELL implementation record · 29 December 2026](docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — commits, changed surfaces, acceptance criteria and explicit release boundaries.
-- [Repository metadata standard](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — proposed repository descriptions and topic sets; GitHub settings application remains pending an available Administration-write capability.
+- [FELOH Repository Metadata Standard · 27 December 2026](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-27.md) — approved descriptions and topic proposals for all eight repositories; settings application remains pending the required GitHub Administration-write capability.
 
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
 
@@ -117,6 +117,8 @@ No new repository is required. Resolve cross-project conflicts through dated, tr
 Show the source chain: citations, provenance, evidence class, method, confidence, dissent and unresolved questions. Distinguish source, interpretation, hypothesis, proposal, decision and adopted policy. Institutional ratification must never be implied before it occurs.
 
 
-## SHOW, DON'T TELL
+## SHOW, DON'T TELL — communication and design system
 
-- [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — practice-specific Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy rules.
+The current FELOH production standard is [FELOH — SHOW, DON'T TELL](docs/FELOH-SHOW-DONT-TELL-COMMUNICATION-SYSTEM-2026-12-29.md). It coordinates **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCOPY · CREATIVE COPY**, with technical communication, UX microcopy and research communication as cross-cutting practices. Use **OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → ACTION**. Specialist repositories remain authoritative for their own facts and maturity.
+
+See the [portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md) and [repository metadata proposal](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). Repository settings remain pending; this documentation does not imply profile or repository administration changes.
