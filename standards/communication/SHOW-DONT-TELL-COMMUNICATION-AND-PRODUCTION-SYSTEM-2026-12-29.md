@@ -40,7 +40,7 @@ Do not force every line into a slogan. Prioritise clarity, credibility, differen
 | Webcopy | Can the right audience find and complete the right journey? | Clear information architecture, accurate metadata, working links and honest conversion paths |
 | Adcopy | Why should this audience act now? | Real offer, substantiated claim, channel fit and measurable response objective |
 | Creativecopy | What is being expressed and experienced? | Actual creative artefacts, authorship, context, consent and provenance |
-| Researchcopy | What is known, how, and with what uncertainty? | Sources, method, evidence grade, limitations and open questions |
+| Copy research (cross-cutting) | What is known, how, and with what uncertainty? | Sources, method, evidence grade, limitations and open questions across all disciplines |
 
 ## 4. Evidence and claim maturity
 
@@ -101,7 +101,7 @@ Document the problem, constraints, architecture, dependencies, upstream reuse, c
 
 Describe the actual sound, code, score, movement, rehearsal, performance or creative artefact. Credit creators and source communities. Preserve context, consent, provenance and transformation history. A creative concept, notation protocol or research plan is not a completed work or public performance.
 
-## 12. Researchcopy and knowledge integrity
+## 12. Copy research and knowledge integrity
 
 Separate primary sources, secondary literature, observation, interpretation, hypotheses and proposals. Cite sources close to claims. Record dates, scope, methods, uncertainty and contradictory evidence. Mark unverified community or linguistic explanations as founder-provided pending validation. Do not present a programme architecture as completed research.
 
