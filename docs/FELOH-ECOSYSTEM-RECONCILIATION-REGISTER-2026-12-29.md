@@ -15,7 +15,7 @@ This register distinguishes verified work from remaining work. It must be update
 
 | Repository | Current role and README assessment | Outstanding reconciliation |
 |---|---|---|
-| `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | PR #75 merged as `8c01d5520796af0ff76ed4a108ba0e72455d4dcc` (documentation links); PR #76 merged as `35cdd79708826ad32b71960051265a8e6c15a178` (canonical identity and portfolio system). GitHub repository description/topics remain unapplied. Historical portfolio records still need a bounded audit. |
+| `donfelohke/donfelohke` | Founder profile. README identifies F3L0H, @donfelohke, #HisGenjeness, Grace · Grit · Glory, and routes to the public site and Research Atlas. | PR #75 merged as `8c01d5520796af0ff76ed4a108ba0e72455d4dcc` (documentation links); PR #76 merged as `35cdd79708826ad32b71960051265a8e6c15a178` (canonical identity and portfolio system); PR #77 merged as `6edd6d2381a35d668e65ffd755a210e4953fa6e6` (canonical repository labels and current website implementation references). GitHub repository description/topics remain unapplied. Historical portfolio records still need a bounded audit. |
 | `donfelohke/donfelohke.github.io` | Public platform. README describes the customer-first NAKEBUSEN route and wider FELOH discovery experience. | PR #385 merged as `7a24c76c53863e52a973c4cfcd64759def61bd09`; PR #386 merged as `f683002f9133dcdb63e7ccda6f672253f71fd827` to correct About roles. Initial Pages deploy succeeded; the post-#386 Pages workflow is pending. Public verification client still returns a previous homepage snapshot and cannot access the new route URLs; confirm propagation and all seven routes independently. |
 | `donfelohke/NAKEBUSEN-The-Black-Pearl` | GRACE / ROOT. README states Eldoret as current operating base, Lodwar/Kanamkemer as provenance, published services and direct enquiry, and ONLY NAKEBUSEN TRANSACTS. | PR #93 merged as `5ad095d13a362dd302b763ba1f7cef2050aeb622`, aligning two heritage notes with the current proposition; PR #94 merged as `699f18fab82e55ce8e84d4c74d14c28b60261d50`, removing their remaining old Corpus URLs. Repository description/topics remain stale; historical service/location/payment copy still needs a bounded audit. |
 | `donfelohke/WARENA-Digital` | GRIT / CAPABILITY. README states WARENA's recursive acronym, engineering remit, executable demonstration boundary and NAKEBUSEN commercial boundary. | PR #130 merged as `2442226ab4899ceaf00a814bddc103b371c7d82a`, correcting the Technology Constitution's WARENA expansion and IKAI naming context. Repository description/topics remain stale; continue auditing dated engineering maturity claims. |
@@ -49,6 +49,7 @@ Merge commit: `7a24c76c53863e52a973c4cfcd64759def61bd09`
 IKAI link reconciliation: https://github.com/donfelohke/IKAI-Reflective-Computing/pull/96 (merged)  
 Profile documentation link reconciliation: https://github.com/donfelohke/donfelohke/pull/75 (merged; `8c01d5520796af0ff76ed4a108ba0e72455d4dcc`)  
 Profile identity/portfolio reconciliation: https://github.com/donfelohke/donfelohke/pull/76 (merged; `35cdd79708826ad32b71960051265a8e6c15a178`)  
+Profile implementation-authority refresh: https://github.com/donfelohke/donfelohke/pull/77 (merged; `6edd6d2381a35d668e65ffd755a210e4953fa6e6`)  
 WARENA constitution reconciliation: https://github.com/donfelohke/WARENA-Digital/pull/130 (merged; `2442226ab4899ceaf00a814bddc103b371c7d82a`)  
 GENJE identity reconciliation: https://github.com/donfelohke/GENJE-Digital-Natives/pull/93 (merged; `bafc7da06a6b53f9993356f92e2357ef586e57c8`)  
 NAKEBUSEN heritage identity reconciliation: https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/93 (merged; `5ad095d13a362dd302b763ba1f7cef2050aeb622`)  
@@ -85,7 +86,7 @@ This is a bounded reconciliation snapshot, not a claim that every file has been 
 
 ## 8. Current pull-request state
 
-A refreshed live open-PR search across all eight repositories returned **zero open pull requests** after the focused reconciliation merges, including NAKEBUSEN PR #94. The website's post-#386 Pages workflow remains an asynchronous deployment check, not an open PR. This is a point-in-time status, not a guarantee that new PRs will not appear.
+A refreshed live open-PR search across all eight repositories returned **zero open pull requests** after the focused reconciliation merges, including profile PR #77 and NAKEBUSEN PR #94. The website's post-#386 Pages workflow remains an asynchronous deployment check, not an open PR. This is a point-in-time status, not a guarantee that new PRs will not appear.
 
 ## 9. Completion rule
 
