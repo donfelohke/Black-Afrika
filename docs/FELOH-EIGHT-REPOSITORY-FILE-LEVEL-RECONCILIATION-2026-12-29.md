@@ -148,3 +148,15 @@ This audit is complete only when:
 - the resulting registers identify evidence, commit SHAs, open risks and accountable next actions.
 
 **Current completion:** inventory baseline established; selected controlling documents reviewed; two confirmed authority conflicts resolved through merged specialist PRs; semantic review of all 914 files, complete website redesign/QA and bilingual parity remain in progress.
+
+
+## Implementation addendum · seven-page metadata tranche · 29 December 2026
+
+The website's seven public routes received a shared social-metadata contract in [website PR #389](https://github.com/donfelohke/donfelohke.github.io/pull/389), merged at `a0cdda8b14945abb1e7075e4fb4712b291b83d55`.
+
+- All seven routes now carry route-aligned canonical URLs, Open Graph site name/URL/locale/title/description and Twitter summary-card title/description metadata.
+- The Practices description now distinguishes the three practices (NAKEBUSEN, WARENA, GENJE) from IKAI research and shared governance/provenance.
+- The website's static regression suite now checks this contract across all seven pages and ensures English-only secondary pages do not advertise a Swahili alternate.
+- PR static publication regression tests and static validation passed. The merge's GitHub Pages deployment is being checked separately; browser and accessibility acceptance remain open.
+
+This improves share-preview and search metadata consistency; it does not constitute the complete visual redesign, full Kiswahili translation, human language review or seven-route browser acceptance.
