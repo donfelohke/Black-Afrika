@@ -43,3 +43,12 @@ Maintain source-linked programme indexes, regional evidence records, bibliograph
 - [Portfolio integration architecture](docs/FELOH-PORTFOLIO-INTEGRATION-ARCHITECTURE-2026-12-29.md)
 - [Repository identity policy](docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md)
 - [Evidence and editorial standards](EVIDENCE-AND-EDITORIAL-STANDARDS.md)
+
+## Canonical GitHub discovery metadata
+
+**Canonical repository slug:** `Black-Afrika` (retain this exact slug; project identity is a display identity, not a replacement repository name).  
+**GitHub About description (canonical):** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru.  
+**Recommended homepage:** https://donfelohke.github.io/  
+**Recommended GitHub topics:** `research-governance` · `african-research` · `evidence` · `provenance` · `documentation` · `knowledge-commons` · `governance` · `research-methodology`
+
+These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
