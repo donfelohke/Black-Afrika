@@ -2,7 +2,7 @@
 
 Version: 0.1.0  
 Status: PROPOSED — review before adoption  
-Canonical source: https://github.com/donfelohke/feloh-corpus
+Canonical source: https://github.com/donfelohke/Black-Afrika
 
 This pack turns repeated instructions, decisions and working practices from FELOH conversations into portable agent-skill definitions. Each skill is an independent directory with a SKILL.md entry point.
 
