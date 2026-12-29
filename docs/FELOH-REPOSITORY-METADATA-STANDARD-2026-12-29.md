@@ -1,8 +1,34 @@
 # FELOH Repository Metadata Standard — 29 December 2026
 
-**Status:** Owner-approved canonical description proposals with direct GitHub API read-back · 29 December 2026. Five descriptions match the approved values (Black-Afrika, NAKEBUSEN, WARENA, GENJE and IKAI); three do not (profile description differs, website and Gallery descriptions are absent). All eight topic sets are empty. No settings write has been applied.  
+**Status:** Owner-approved canonical description proposals; Q347 identity architecture incorporated as the governing cross-repository baseline · 29 December 2026. Five descriptions match the approved values (Black-Afrika, NAKEBUSEN, WARENA, GENJE and IKAI); three do not (profile description differs, website and Gallery descriptions are absent). All eight topic sets are empty. No settings write has been applied.  
 **Scope:** The eight canonical public repositories owned by `donfelohke`.  
 **Authority:** Exact repository names below are canonical. Project identities are display names, not alternative repository slugs. The [Canonical Repository Identity, Reference and Reconciliation Policy](REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md) governs all copies and links.
+
+## Q347 identity architecture · canonical cross-repository baseline
+
+The 26 December 2026 discovery consolidation is the governing working architecture for all eight repositories. It defines FELOH as an independently authored, African-centred body of work, intellectual identity and evolving framework—not merely a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
+
+| Identity | Domain | Canonical responsibility |
+|---|---|---|
+| **FELOH** | Authorship, research and governance | Human authorship, research direction, intellectual synthesis and cross-project governance |
+| **WARENA / WARENA-Digital** | Engineering & Technology | Systems engineering, computing, infrastructure, technical research, qualification and reproducible artefacts |
+| **NAKEBUSEN / NAKEBUSEN-The-Black-Pearl** | Commercial & Cultural Expression | Beauty and loc-care enterprise, customer relationships, service transactions and productive craft |
+| **IKAI / IKAI-Reflective-Computing** | Research & Experimentation | Reflective computing, computational mirror, perception, spatial-interface research and experimental architectures |
+| **GENJE ZA WARENA / GENJE-Digital-Natives** | Creative Expression | Creative, computational and embodied practice; independent authorship across code, sound, movement and experience |
+| **FELOH Corpus / Black-Afrika** | Shared knowledge and governance | Shared identity, terminology, governance records, research methods, evidence, provenance and cross-project navigation; also Afrika-focused research, recovery and documentation |
+| **Gallery** | Asset governance | Asset provenance, rights, consent, attribution, integrity and channel-specific publication approval |
+| **F3L0H / donfelohke** | Founder identity | Human author profile, portfolio orientation and source-linked discovery |
+| **FELOH Public Platform / donfelohke.github.io** | Public presentation | Primary public front door and audience routing |
+
+**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
+
+**Triadic expression:** GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE. This remains a useful expression of the three core practices; it does not reduce the full FELOH architecture to three domains or absorb IKAI, Corpus, Gallery, profile or website into those practices.
+
+**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially. Voluntary support for independent works, where explicitly owner-approved, is distinct from a service sale, booking or NAKEBUSEN transaction.
+
+**Human authority:** AI suggests. The human decides. Consent, privacy, dignity, community authority, attribution, evidence and reversibility remain governing requirements.
+
+**Status:** Working architecture / consolidated discovery baseline. It does not ratify the proposed FELOH Corpus Charter, create a legal institution, certify technical implementation or authorise deployment.
 
 ## Repository descriptions
 
