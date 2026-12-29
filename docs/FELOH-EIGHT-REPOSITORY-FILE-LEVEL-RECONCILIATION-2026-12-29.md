@@ -375,3 +375,14 @@ A further source-level pass used the current canonical metadata standard and rep
 Direct post-write read-back confirmed the updated ecosystem register and test source. The GitHub connector returned no workflow run associated with the test commit, so test execution is not yet verified. No CI pass is claimed for this tranche.
 
 Scope limit: canonical discovery metadata presence is verified in all eight project overviews; this does not establish that every Markdown, HTML, CSS, YAML, JSON, TOML or other tracked file has passed semantic review. Repository settings, profile settings, deployment, browser behaviour and accessibility remain separate verification gates.
+ 
+
+## IKAI research-surface propagation and live metadata read-back · 29 December 2026
+
+A further targeted pass applied the current shared identity boundary to **15 IKAI specialist records** covering Compute Mirror master research, optical architecture, ADR reconciliation, experimental protocol, MK1 preliminary specification, camera/projection dossier, M1 optical bench, OpenXR participant authority, real-time bidirectional I/O, M1 validation, reflective surfaces / portal metaphors, spatial research, reflective spatial interface architecture, reflective-computing research alignment and the IKAI name note. These records now state that IKAI is reflective-computing research, the triad remains GRACE · NAKEBUSEN / GRIT · WARENA / GLORY · GENJE, MIRROR is a research theme or embodiment, and ONLY NAKEBUSEN TRANSACTS. The name note separately states that linguistic naming context does not define ecosystem role.
+
+Direct read-back verified the current ecosystem notice in all 15 targeted records. The IKAI research portal validation workflow for the latest name-note commit `f70c86e2a23e3c9fcc4f8d6b6c536ef75aef0171` was queued at last check; no pass is claimed for that latest head yet.
+
+Live GitHub API read-back on 29 December again confirms: five repository About descriptions are exact (Black-Afrika, WARENA, GENJE, IKAI, NAKEBUSEN); the founder profile About text remains the previous value; Gallery and the website About descriptions remain null; all eight topic arrays are empty; all eight homepage fields are empty. These settings cannot be changed through the available GitHub connector because it exposes no repository/profile administration write operation. README copies of all eight canonical About descriptions remain exact.
+
+The current source inventory remains 937 files (860 Markdown). This tranche improves targeted high-impact semantic consistency but does not complete a file-by-file semantic review of all 860 Markdown records. Overall status remains **PARTIALLY VERIFIED**.
