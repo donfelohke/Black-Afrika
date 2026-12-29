@@ -33,7 +33,7 @@ jobs:
           grep -Fq 'Sisterlocs Retie — **KES 1,500** (fixed price for the listed scope)' README.md || { echo "Corpus README missing the approved Sisterlocs Retie fixed price."; exit 1; }
           grep -Fq 'Artificial Locs Installation — **KES 3,500** (fixed price for the listed scope)' README.md || { echo "Corpus README missing the approved Artificial Locs Installation fixed price."; exit 1; }
           grep -Fq "All three published prices are fixed for their listed service scopes." README.md || { echo "Corpus README missing the fixed-price scope rule."; exit 1; }
-          grep -Fq "**GENJE / GENJENESS · EXPRESSION**" README.md || { echo "README missing the current GLORY practice mapping"; exit 1; }
+          grep -Fq "**GLORY** | **GENJE / GENJENESS**" README.md || { echo "README missing the canonical GLORY · GENJE practice mapping"; exit 1; }
           grep -qi "ONLY NAKEBUSEN TRANSACTS" README.md || { echo "README missing the canonical NAKEBUSEN transaction boundary"; exit 1; }
           echo "Canonical transaction boundary is present."
           echo "Knowledge-base documentation baseline is present."
