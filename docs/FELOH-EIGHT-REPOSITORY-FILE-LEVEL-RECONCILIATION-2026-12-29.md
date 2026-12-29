@@ -342,3 +342,16 @@ A targeted cross-repository search was run for superseded identity phrases and r
 The portfolio-boundary correction is committed as `61f598c85259b6cb820e0a0d84c9d9d229a6e5c4` in IKAI. Its validation workflow `52450426127` was queued at last read-back; a successful result is not yet claimed. The latest Corpus ecosystem-link-integrity run `52449403644` was also still pending at last read-back.
 
 **Scope limit:** this is a targeted terminology / legacy-reference review, not a complete semantic review of all 860 Markdown files. Research claims, technical implementation state, policy details, duplicate records and specialist evidence still require file-by-file domain review. Overall status remains **PARTIALLY VERIFIED**.
+
+
+## Further ecosystem reconciliation — practice labels and specialist authority · 29 December 2026
+
+The next targeted pass reconciled the remaining high-visibility role-label drift found in current root READMEs and documentation indexes. The three practice identities are now displayed as identities, without appending ROOT / CAPABILITY / EXPRESSION as if those were parallel practice names:
+
+- Black-Afrika root README practice table now uses **GRACE · NAKEBUSEN**, **GRIT · WARENA**, **GLORY · GENJE / GENJENESS**; functional descriptors are explained separately.
+- WARENA root README headings now use **GRIT · WARENA**. Its docs index now distinguishes capability as a function from practice identity.
+- IKAI root README now labels the project **IKAI · REFLECTIVE COMPUTING · RESEARCH**, and explicitly treats INTEGRATION as a research function. Its master dossier's current relationship section now uses the three-practice identities and separately identifies IKAI research and FELOH Corpus governance.
+- IKAI's 24 November ecosystem snapshot, 19 December alignment note, 18 November mirror research record and 23 November cooperative-infrastructure research record now carry explicit current identity distinctions. Historical MIRROR shorthand remains available as research provenance, not as a replacement practice identity.
+- Black-Afrika's documentation index no longer describes the earlier four-domain architecture as current; the imported-chat reconciliation entry now points to the current three-practice architecture plus supporting research and governance functions.
+
+Direct post-write reads confirmed the changed content. The changes are committed in the relevant repository histories; their new CI runs must be checked before reporting all repositories green. This pass still does not semantically review every technical/research record in the 860-Markdown corpus, and GitHub About/homepage/topic settings remain a separate administration gate.
