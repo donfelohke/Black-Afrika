@@ -276,3 +276,10 @@ Updated IKAI documents:
 The IKAI repository validation workflow reported **success** for the layout/baseurl correction commit `7295b3c082bd524bcee6659481fe0d900b27d2c2`. Runs triggered by the later document commits were queued at the time of this audit update; they are not yet counted as passing. The Corpus documentation-validation workflow passed on the current audit-register commit; the ecosystem-link-integrity run was still pending. See Actions before treating the latest changes as fully CI-verified.
 
 **Semantic coverage remains partial:** the full set of 859 Markdown files and the remaining code/configuration files has not yet been individually read and classified. This register must not be interpreted as a 936-file semantic sign-off.
+
+
+## Canonical-description regression guard · 29 December 2026
+
+The ecosystem link-integrity workflow now checks all eight checked-out repository READMEs for their exact canonical About description strings, in addition to the canonical repository identity and sole transaction boundary. It also checks the IKAI Jekyll `baseurl`, the canonical repository link in the active layout, and rejects the former `/Ikai` path in active configuration. Change committed as `b6d1a361e69935276bc197ab8f994c8a51a684d7`.
+
+The workflow is a regression guard for the eight README metadata strings and active IKAI path configuration. It is not a semantic parser for all documentation and does not replace the remaining file-by-file audit. The latest run triggered by this commit must pass before this new guard is counted as CI-verified.
