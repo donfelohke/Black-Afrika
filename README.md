@@ -37,11 +37,11 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 > **Institutional foundation in review · 23 December 2026**  
 > FELOH Corpus is being constituted as an independent intellectual institution originating from and supported by the FELOH ecosystem. The proposed [Charter](CHARTER.md), [institutional architecture](docs/INSTITUTIONAL-ARCHITECTURE.md), [decision register](docs/INSTITUTIONAL-DECISION-REGISTER.md) and [stewardship framework](docs/STEWARDSHIP-AND-CONTINUITY.md) are **PROPOSED, not yet ratified**. Existing accepted policies remain in force pending review. The Corpus does not claim statutory incorporation or an appointed steward body.
 
-**One FELOH ecosystem · distinct practices · shared authority.**
+**One FELOH ecosystem · one founder identity · distinct practices · shared authority.**
 
 Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. The FELOH Corpus is the shared source of record for identity, terminology, governance, research methods, evidence, provenance and cross-project navigation, housed in this repository alongside the Afrika research programme. Specialist repositories remain authoritative for their own engineering, creative work, business operations and assets. This repository connects those records; it does not duplicate or replace specialist ownership.
 
-**Founder and author:** Don Feloh · [@donfelohke](https://github.com/donfelohke)  
+**Founder and author:** F3L0H · [@donfelohke](https://github.com/donfelohke)  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/) · [GitHub portfolio](https://github.com/donfelohke?tab=repositories)
 
 
