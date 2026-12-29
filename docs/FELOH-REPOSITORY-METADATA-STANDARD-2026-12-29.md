@@ -153,7 +153,7 @@ The owner explicitly reconfirmed the five descriptions below with the instructio
 
 The remaining three repository descriptions retain their existing canonical baselines: `donfelohke`, `donfelohke.github.io` and `Gallery`. They were not replaced with one of the five specialist descriptions.
 
-The canonical dictionary was synchronised from the Black-Afrika master into all seven local mirrors. The local copies retain only a repository-specific mirror-authority line; the substantive dictionary body is identical to the master. README local-copy and master links remain in place.
+The audit found two existing local copies of the canonical dictionary: IKAI and the FELOH public website. Both were synchronised from the Black-Afrika master; the substantive dictionary bodies now match after excluding the repository-specific mirror-authority line. The other five repositories do not contain this dictionary at the same path, so they are not counted as local mirrors. README local-copy and master links remain in place.
 
 **Important distinction:** repository file updates do not mutate GitHub's Settings → General → Description, homepage or Topics fields. The previous settings read-back recorded five About descriptions matching and three outstanding; no repository-settings write capability is exposed in the connected GitHub toolset. Therefore this execution confirms exact repository-file copy and mirror synchronisation, not a fresh mutation of the GitHub About fields.
 
