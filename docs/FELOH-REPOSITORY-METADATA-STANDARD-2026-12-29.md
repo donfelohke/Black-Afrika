@@ -44,7 +44,8 @@ The 26 December 2026 discovery consolidation is the governing working architectu
 | **NAKEBUSEN / NAKEBUSEN-The-Black-Pearl** | Commercial & Cultural Expression | Beauty and loc-care enterprise, customer relationships, service transactions and productive craft |
 | **IKAI / IKAI-Reflective-Computing** | Research & Experimentation | Reflective computing, computational mirror, perception, spatial-interface research and experimental architectures |
 | **GENJE ZA WARENA / GENJE-Digital-Natives** | Creative Expression | Creative, computational and embodied practice; independent authorship across code, sound, movement and experience |
-| **FELOH Corpus / Black-Afrika** | Shared knowledge and governance | Shared identity, terminology, governance records, research methods, evidence, provenance and cross-project navigation; also Afrika-focused research, recovery and documentation |
+| **Black-Afrika** | Research & Knowledge Preservation | Researching, recovering, preserving and documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity; this repository also hosts canonical FELOH Corpus governance documentation. |
+| **FELOH Corpus** | Shared knowledge and governance | Cross-ecosystem identity, terminology, governance records, research methods, evidence, provenance and project navigation; a shared framework, not a separate repository or specialist practice |
 | **Gallery** | Asset governance | Asset provenance, rights, consent, attribution, integrity and channel-specific publication approval |
 | **F3L0H / donfelohke** | Founder identity | Human author profile, portfolio orientation and source-linked discovery |
 | **FELOH Public Platform / donfelohke.github.io** | Public presentation | Primary public front door and audience routing |
@@ -65,7 +66,7 @@ The 26 December 2026 discovery consolidation is the governing working architectu
 |---|---|---|
 | `donfelohke` | F3L0H | Founder profile and source-linked portfolio for FELOH, connecting loc-care enterprise, systems engineering, reflective-computing research and creative practice. |
 | `donfelohke.github.io` | FELOH Public Platform | Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey. |
-| `Black-Afrika` | Black-Afrika / FELOH Corpus | Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. |
+| `Black-Afrika` | Black-Afrika | Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. |
 | `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | NAKEBUSEN — The Black Pearl. Beautiful Roots. Considered loc care inspired by Turkana heritage and Black beauty. Eldoret, Kenya. |
 | `WARENA-Digital` | WARENA | Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity. |
 | `GENJE-Digital-Natives` | GENJE | GENJE Digital Natives · GENJE ZA WARENA | NAKEBUSEN. Genge-rooted digital arts and research across CODE · SOUND · MOVEMENT · EXPERIENCE. Creative Expression. Disruptive Experiences. Exploring livecoding, algorithmic music, choreography, movement notation and generative audiovisual art. #HisGenjeness · @donfelohke |
@@ -108,7 +109,7 @@ Do not rename repositories as part of this reconciliation. In particular, `Black
 3. `WARENA-Digital` — GRIT / systems engineering.
 4. `GENJE-Digital-Natives` — GLORY / creative practice.
 5. `IKAI-Reflective-Computing` — reflective-computing research.
-6. `Black-Afrika` — FELOH Corpus / shared research and governance.
+6. `Black-Afrika` — Afrika research and knowledge preservation; hosts FELOH Corpus governance documentation.
 
 `Gallery` remains a supporting governance repository. The profile README is rendered automatically and need not consume a pin.
 
