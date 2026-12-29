@@ -10,7 +10,7 @@
 >
 > **SHOW, DON'T TELL. PROVE, DON'T PROMISE. MAKE THE NEXT STEP CLEAR.**
 
-This system operationalises the existing FELOH Communication & Design Doctrine. It expands the production vocabulary into six named disciplines: DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY, BRANDCOPY and CREATIVE COPY. Technical communication, UX microcopy and research communication remain cross-cutting practices. This document does not ratify the Corpus Charter, create a new service, certify a capability or imply that a proposal has been implemented.
+This system operationalises the existing FELOH Communication & Design Doctrine. It expands the production vocabulary into six named disciplines: DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY, BRANDCOPY and CREATIVE COPY. Copy Research / Researchcopy, technical communication, UX microcopy, research communication, information architecture and accessibility writing remain cross-cutting practices. Copy Research / Researchcopy is the evidence discipline informing all six production disciplines, not a seventh production channel. This document does not ratify the Corpus Charter, create a new service, certify a capability or imply that a proposal has been implemented.
 
 ## 1. The governing idea
 
@@ -47,6 +47,7 @@ For non-technical audiences, lead with the outcome. For specialist audiences, le
 
 - **Technical communication** makes knowledge usable, reproducible and maintainable through tutorials, how-to guides, reference and explanation.
 - **UX microcopy** reduces uncertainty at the point of interaction and describes actual states and consequences.
+- **Copy Research / Researchcopy** establishes the questions, methods, source quality, evidence status, uncertainty, interpretation, limitations and validation that inform all six disciplines; it is not a seventh production channel.
 - **Research communication** makes questions, methods, sources, findings, disagreement and uncertainty legible.
 - **Information architecture** determines how all of the above are organised, named, connected and discovered.
 
