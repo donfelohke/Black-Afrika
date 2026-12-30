@@ -431,3 +431,21 @@ These five workstreams operationalise the Collective Sovereignty programme witho
 | Delivery | [Operations and pilot playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md) | Proposed federated operating model; no pilot delivered |
 
 This package supplements the 24-unit curriculum. Delivery, funding, facilities, staffing, formal recognition and outcomes remain unverified.
+
+
+---
+
+## Kenya, Africa and the World — programme addition · 30 December 2026
+
+**Programme ID:** KNO-PROG-002 · **Status:** PROGRAMME DESIGN / RESEARCH UNDERWAY IN RELATED RECORDS
+
+- [Programme authority](programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md)
+- [CoK 2010 verbatim and implementation standard](research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
+- [Kenya bilateral and G2G diplomacy standard](research/KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md)
+- [Africa with itself and Africa with the world](research/AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md)
+- [Registers and metadata standard](research/KENYA-AFRICA-GLOBAL-RELATIONS-REGISTERS-AND-METADATA.md)
+- [Implementation roadmap](research/KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
+
+**Existing canonical material retained:** [Kenya geopolitical atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md); [World & Africa Today research expansion](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md); [integrated World/Africa atlas](world-africa-today/README.md); [Kenya and East Africa historical baseline](research/KENYA-EAST-AFRICA-HISTORICAL-AND-CONTEMPORARY-RESEARCH-BASELINE-2026-12-06.md).
+
+The new programme is an integrating architecture, not a claim that the existing country, treaty, county or claim registers are complete. Existing master registers remain authoritative and should be extended rather than duplicated.

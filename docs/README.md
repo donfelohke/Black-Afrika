@@ -156,3 +156,15 @@ These programme records are proposals and research work packages. They do not as
 - [Repository licensing guidance](../LICENSING.md) — local contributor and artefact-level summary.
 - [FELOH Licensing & Rights Matrix](LICENSING-AND-RIGHTS-MATRIX.md) — artefact-level rights, provenance and publication boundaries.
 - [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — GPL/GFDL application, contributor authority and migration safeguards.
+
+
+## Kenya · Africa · World research programme — 30 December 2026
+
+- [Programme authority](programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md)
+- [CoK 2010 verbatim and implementation standard](research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
+- [Kenya bilateral and G2G diplomacy standard](research/KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md)
+- [Africa with itself and Africa with the world](research/AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md)
+- [Registers and metadata](research/KENYA-AFRICA-GLOBAL-RELATIONS-REGISTERS-AND-METADATA.md)
+- [Implementation roadmap](research/KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
+
+This programme extends the existing Kenya geopolitical atlas and World & Africa Today research. It does not create a competing master atlas or duplicate the existing source, claim, country and programme registers.
