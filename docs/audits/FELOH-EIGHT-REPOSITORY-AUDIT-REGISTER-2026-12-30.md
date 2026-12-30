@@ -290,6 +290,7 @@ The companion [eight-repository file inventory](FELOH-EIGHT-REPOSITORY-FILE-INVE
 - **62 paths marked TARGETED_REVIEW**: selected authority, claim, route-language, commercial-boundary and asset-governance sections were inspected. This is not a full-file approval.
 - **1,070 paths marked INVENTORIED_NOT_REVIEWED**: path and artefact class recorded; individual content review remains pending.
 - Classification is an initial triage aid based on repository path and file type. It does not prove the file's content, security, rights, correctness, operational status or release suitability.
+- Artefact classification was corrected to distinguish CSS, executable source and actual media. The snapshot contains 15 stylesheets, 2 executable-source files and 1 media asset (IKAI's SVG mark); Gallery contains no media binaries. The Website preview JavaScript remains isolated from the current root site and is tracked separately under AUD-016.
 - The inventory records the exact observed main SHA for each repository. Refresh it whenever any repository main changes.
 
 ### AUD-022 — Refresh Gallery curation provenance and canonical repository links
