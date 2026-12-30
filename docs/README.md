@@ -108,3 +108,10 @@ These are the canonical domain definitions for the four specialist practice repo
 ---
 
 **FELOH · Beautiful Roots. Sovereign Systems.**
+
+
+## Licensing and copyleft
+
+- [Repository licensing guidance](../LICENSING.md) — local contributor and artefact-level summary.
+- [FELOH Licensing & Rights Matrix](LICENSING-AND-RIGHTS-MATRIX.md) — artefact-level rights, provenance and publication boundaries.
+- [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — GPL/GFDL application, contributor authority and migration safeguards.
