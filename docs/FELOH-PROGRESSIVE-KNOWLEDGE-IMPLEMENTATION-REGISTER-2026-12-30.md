@@ -105,3 +105,35 @@ Non-negotiable principles (five-repository architecture, specialist authority, n
 
 **FELOH · Beautiful Roots. Sovereign Systems.**  
 **AI suggests. The human decides.**
+
+
+## 8. Public progression tranche — PR prepared 30 December 2026
+
+**Implementation candidate:** [donfelohke.github.io PR #417 — Add progressive knowledge entry points and MAVERIK pathway](https://github.com/donfelohke/donfelohke.github.io/pull/417). The PR is open and unmerged; its work is therefore recorded as proposed for review, not as deployed or accepted completion.
+
+| Surface | Proposed change | Evidence / review state |
+|---|---|---|
+| Homepage | Add a direct entry from FELOH orientation to guided subject pathways | PR #417; NAKEBUSEN commercial content unchanged |
+| Practices | Add a progression section linking to the pathway index and canonical architecture | PR #417; human review pending |
+| Research Atlas | Expose the canonical Progressive Knowledge Architecture alongside guided pathways | PR #417; human review pending |
+| Work | Add a WARENA GNU/MAVERIK archive metadata auditor pathway | PR #417; grounded in existing tool, case study and synthetic-fixture tests |
+
+### MAVERIK pathway acceptance boundary
+
+The proposed pathway explicitly distinguishes metadata inventory from extraction, malware scanning, source authentication and build validation. Its first practice task runs the existing synthetic regression suite; it does not require acquiring or processing an original historical archive. The original GNU/MAVERIK source remains unauthenticated, unextracted and unbuilt.
+
+### Validation recorded
+
+- Four edited HTML files were fetched from the PR branch and checked for balanced `section` and `article` elements.
+- Homepage, practices and Research Atlas entry links to `work.html#pathways` were confirmed in the branch content.
+- The MAVERIK pathway and its source links were confirmed in `work.html`.
+- No new public route was added, so the sitemap was not changed.
+- Full CI, browser rendering, mobile review, accessibility review and merge/deployment verification remain open.
+
+### Register status
+
+- [ ] Public-site structural revision accepted and deployed.
+- [ ] MAVERIK priority pathway accepted and deployed.
+- [ ] Full validation and accessibility gates passed.
+
+Do not close these criteria on the basis of an open pull request. Update this register after review, merge and deployment evidence are available.
