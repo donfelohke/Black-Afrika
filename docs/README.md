@@ -150,3 +150,9 @@ These programme records are proposals and research work packages. They do not as
 ## Sales, copywriting & industrial design · 30 December 2026
 
 [FELOH Sales, Copywriting & Industrial Design Programme](FELOH-SALES-COPYWRITING-INDUSTRIAL-DESIGN-PROGRAMME-2026-12-30.md) — integrated programme architecture for sales and prospecting, copywriting and creative communication, Japanese and global industrial design, entrepreneurship and independent enterprise. Specialist implementation remains in NAKEBUSEN, GENJE, WARENA and IKAI respectively. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Licensing and copyleft
+
+- [Repository licensing guidance](../LICENSING.md) — local contributor and artefact-level summary.
+- [FELOH Licensing & Rights Matrix](LICENSING-AND-RIGHTS-MATRIX.md) — artefact-level rights, provenance and publication boundaries.
+- [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — GPL/GFDL application, contributor authority and migration safeguards.
