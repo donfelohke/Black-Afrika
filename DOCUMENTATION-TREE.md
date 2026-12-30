@@ -1,3 +1,5 @@
+> **SUPERSEDED MAP — 2026-12-30:** This dated map is retained as a historical snapshot. Its repository slugs, practice-domain mapping and source-of-truth statements are not current. Use the [FELOH Canonical Authority & Supersession Register](docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) for current repository identities, pillar mapping, commercial boundaries and source ownership. Do not use the legacy links below as active canonical destinations without verification.
+
 # FELOH Corpus — Documentation and Repository Map
 
 **Status:** Current documentation and repository map · reviewed 2026-12-12  
