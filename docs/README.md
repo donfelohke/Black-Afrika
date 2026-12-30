@@ -160,7 +160,7 @@ These programme records are proposals and research work packages. They do not as
 - [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — GPL/GFDL application, contributor authority and migration safeguards.
 
 
-## Kenya · Africa · World research programme — 30 December 2026
+## Kenya · Africa · World research programme — 30 December 2026\n\n- [**Delivery baseline and tranche register**](research/KENYA-AFRICA-WORLD-DELIVERY-BASELINE-2026-12-30.md) — evidence-bounded implementation status, repository/federation boundary, tranche acceptance gates and immediate work queue. Initial baseline; not a completion certificate.\n
 
 - [Programme authority](programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md)
 - [CoK 2010 verbatim and implementation standard](research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
