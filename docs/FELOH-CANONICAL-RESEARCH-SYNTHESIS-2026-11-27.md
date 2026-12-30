@@ -1,3 +1,5 @@
+> **HISTORICAL RESEARCH SYNTHESIS — 2026-12-30:** Retained as a dated research record, not the current identity authority. For current identity and repository relationships, use the [Canonical Authority Register](FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md). The founder-provided IKAI/AKAI naming context is now handled cautiously: **Akai** is the clearest supplied word-level gloss (“house” / “homestead”); reported Ikai/Ekai variants are not assumed interchangeable, and gendered naming claims are not established here. Do not treat older wording in this historical synthesis as a verified linguistic conclusion.
+
 # FELOH Canonical Research Synthesis — 27 November 2026
 
 **Status:** CURRENT CROSS-PROJECT SYNTHESIS / GOVERNANCE REFERENCE  
