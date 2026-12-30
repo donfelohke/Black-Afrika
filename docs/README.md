@@ -108,3 +108,27 @@ These are the canonical domain definitions for the four specialist practice repo
 ---
 
 **FELOH · Beautiful Roots. Sovereign Systems.**
+
+## Collective Sovereignty & SUDO SCIENCE — execution package · 30 December 2026
+
+### Collective Sovereignty
+
+- [Collective Sovereignty Programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) — integrated programme charter and workstream architecture.
+- [AU 55-State Mobility, Citizenship & Diaspora Register](research/AU-55-STATE-MOBILITY-AND-DIASPORA-REGISTER-2026-12-30.md) — complete member-state coverage schema; 0/55 completed legal assessments.
+- [Kenya–EAC Mobility & Independent Creators Baseline](research/KENYA-EAC-DIASPORA-MOBILITY-INDEPENDENT-CREATORS-BASELINE-2026-12-30.md) — initial regional and national source screen; further legal verification required.
+- [Independent Works & Creator Sovereignty Framework](research/INDEPENDENT-WORKS-CREATOR-SOVEREIGNTY-FRAMEWORK-2026-12-30.md) — creator rights, licensing, production, touring and remuneration.
+- [Reparations & Reparatory Justice Framework](research/REPARATIONS-REPARATORY-JUSTICE-FRAMEWORK-2026-12-30.md) — responsibility, remedies, institutional reform and Africa–Caribbean cooperation.
+- [Collective Economy, Ownership & Commons Framework](research/COLLECTIVE-ECONOMY-OWNERSHIP-COMMONS-FRAMEWORK-2026-12-30.md) — comparative political economy, commons, cooperatives and productive ownership.
+- [Strategic Sovereignty Framework](research/STRATEGIC-SOVEREIGNTY-PEACE-ENERGY-AND-SECURITY-FRAMEWORK-2026-12-30.md) — territorial integrity, collective security, peaceful nuclear science and infrastructure resilience.
+
+### SUDO SCIENCE
+
+- [SUDO SCIENCE Federated Programme](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) — federated science and engineering capability architecture.
+- [Core Units, Topics, Materials & Learning Workflows](SUDO-SCIENCE-CORE-UNITS-TOPICS-MATERIALS-AND-LEARNING-WORKFLOWS-2026-12-30.md) — proposed core curriculum, source materials and learning progression.
+- [Foundation Teaching Pack](SUDO-SCIENCE-FOUNDATION-TEACHING-PACK-2026-12-30.md) — draft lesson sequences and facilitator guidance.
+- [Resource & Licence Verification Register](SUDO-SCIENCE-RESOURCE-AND-LICENCE-REGISTER-2026-12-30.md) — source discovery and asset-specific rights review.
+- [Assessment, Portfolio & Competency Framework](SUDO-SCIENCE-ASSESSMENT-PORTFOLIO-AND-COMPETENCY-FRAMEWORK-2026-12-30.md) — proposed assessment and competency model; not a qualification.
+- [Laboratory, Workshop Safety & Equipment Baseline](SUDO-SCIENCE-LABORATORY-WORKSHOP-SAFETY-AND-EQUIPMENT-BASELINE-2026-12-30.md) — minimum planning controls; site-specific approval required.
+- [Delivery Operations, Federation & Pilot Playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md) — proposed federated operating model and staged pilot gates.
+
+These programme records are proposals and research work packages. They do not assert institutional ratification, accreditation, legal entitlements, funding, facilities, delivery or outcomes.

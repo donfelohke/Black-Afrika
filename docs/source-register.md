@@ -1003,3 +1003,102 @@ These records support the initial D-60 synthesis [Epistemic Sovereignty: Colonia
 - **Use:** General Assembly recommendation-making power and caution that the legal effect of a resolution depends on its nature.
 - **Limitations:** Article 10 and general guidance do not resolve every question about the legal effects of a particular resolution or customary international law.
 - **Review status:** Official Charter provision and UN Secretariat guidance screened.
+
+
+## Collective Sovereignty source intake · 30 December 2026
+
+The following institutional pages were screened as initial source anchors. “Screened” means the source page or displayed treaty text was inspected at source-page level; it does not imply full legal analysis, complete document extraction or independent corroboration. Re-check treaty status and national implementation before policy use.
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-CSOV-20261230-001 | African Union, Treaty of Pelindaba, https://au.int/en/treaties/african-nuclear-weapon-free-zone-treaty-pelindaba-treaty | Official treaty/depositary page; adoption, entry into force and treaty text access | Refresh state-party and protocol status; inspect full treaty and protocols |
+| SRC-CSOV-20261230-002 | ULII, African Nuclear-Weapon-Free Zone Treaty (Pelindaba), https://ulii.org/en/akn/aa-au/act/treaty/1996/nuclear-weapon-free-zone/eng%401996-04-11 | Accessible treaty text; Articles 3 and 8–10 relevant to prohibitions, peaceful uses, safeguards and physical protection | Cross-check against AU depositary text; legal interpretation requires counsel |
+| SRC-CSOV-20261230-003 | AU AUCER/AULER, Fourth Joint Meeting, 10 December 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Official institutional update on reparations machinery and Common African Position process | Meeting page does not establish a final adopted position, legal award or remedy delivery |
+| SRC-CSOV-20261230-004 | ACHPR Resolution 653 (2025), https://achpr.au.int/index.php/sw/node/4504 | Official human-rights commission resolution on reparatory justice | Its 2026–2036 Decade wording differs from AU AUCER/AULER page's 2026–2035 wording; obtain controlling decision |
+| SRC-CSOV-20261230-005 | AU, African Union Member States Urged to Turn Migration Pledges into Reality, 21 December 2026, https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality | Official update reporting status of continental Free Movement Protocol ratification | Confirm current depositary status and national implementation; news report is not treaty register |
+| SRC-CSOV-20261230-006 | AU Treaty Register, Treaties on Migration & Employment, https://www.au.int/en/treaties/1162 | Official treaty index for Free Movement Protocol and related instruments | Re-check live status list and country ratifications at publication date |
+| SRC-CSOV-20261230-007 | East African Community, Common Market, https://www.eac.int/common-market | Regional institutional explanation of movement, residence, establishment, work, services and capital | Compare treaty text, national laws, restrictions and actual administrative practice |
+| SRC-CSOV-20261230-008 | African Union, Diaspora Division, https://au.int/en/diaspora-division | Official diaspora definition and institutional engagement mandate | AU engagement definition does not itself create immigration, residence or citizenship rights |
+| SRC-CSOV-20261230-009 | WIPO, Collective Management of Copyright and Related Rights, https://www.wipo.int/en/web/copyright/collective-management | Institutional guidance on collective rights administration and remuneration | Compare national law, specific CMO mandates, transparency, deductions and creator experience |
+
+Review status: SOURCE-PAGE SCREENED / FULL INSTRUMENT AND CLAIM REVIEW PENDING, except where an existing dossier records deeper review. Do not upgrade source maturity by copying this table into another document.
+
+
+### Political economy, Free Software and commons source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-CSOV-20261230-010 | Eric S. Raymond, *The Cathedral and the Bazaar*, version 3.0 (2002), https://www.catb.org/~esr/writings/cathedral-bazaar/ | First-person software-development essay; cathedral/bazaar development models | Author's software-project analysis, not a general theory of economic ownership or proof that bazaar methods always outperform |
+| SRC-CSOV-20261230-011 | GNU Project / Richard Stallman, “Why Open Source Misses the Point of Free Software,” https://www.gnu.org/philosophy/open-source-misses-the-point.html | Primary statement of the Free Software movement's freedom-centred distinction | Attributed movement argument; compare OSI's own definition and practical licence overlap; do not caricature either movement |
+| SRC-CSOV-20261230-012 | Yochai Benkler, *The Wealth of Networks: How Social Production Transforms Markets and Freedom*, Yale University Press, https://yalebooks.yale.edu/book/9780300127232/the-wealth-of-networks/ | Scholarly framework for social production and networked information economy | Publisher synopsis is not the full argument; consult the book and critical literature |
+| SRC-CSOV-20261230-013 | Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009), https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Primary lecture on commons governance and institutional design principles | Principles are analytical tools, not a universal template; examine scope conditions and critical reassessments |
+
+Review status: SOURCE-PAGE SCREENED / FULL TEXT AND CRITICAL LITERATURE REVIEW PENDING.
+
+
+## Kenya / EAC mobility source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-MOB-20261230-001 | Constitution of Kenya, 2010, https://www.klrc.go.ke/index.php/constitution-of-kenya/ | Constitutional citizenship and dual-nationality provisions | Read consolidated current text and implementing legislation |
+| SRC-MOB-20261230-002 | Kenya Directorate of Immigration Services — Dual Citizenship, https://immigration.go.ke/dual-citizenship/ | Official disclosure instruction and legal references | Verify current statutory provisions and portal process |
+| SRC-MOB-20261230-003 | Kenya Directorate of Immigration Services — Work Permits and Passes, https://immigration.go.ke/work-permits-and-passes/ | Permit/pass categories and statutory basis | Summary only; check current regulations and individual eligibility |
+| SRC-MOB-20261230-004 | Kenya eFNS — Permit Information Pack, https://fns.immigration.go.ke/infopack/permits/ | Class descriptions, application process and appeal route | Confirm current requirements, fees and changes |
+| SRC-MOB-20261230-005 | EAC — Common Market, https://www.eac.int/common-market | Common Market rights and freedoms; Protocol Articles 7, 10 and 24 | Framework is not proof of complete implementation |
+| SRC-MOB-20261230-006 | EAC — Working in East Africa, https://www.eac.int/working-in-east-africa | Operational worker entry, permit and pass guidance; stated Kenya/Rwanda fee exemption | Verify current national notices and practice |
+| SRC-MOB-20261230-007 | AU — Free Movement Protocol and status list, https://www.au.int/en/treaties/protocol-treaty-establishing-african-economic-community-relating-free-movement-persons | Treaty text and depositary status list | Retrieve and inspect status list at each update |
+| SRC-MOB-20261230-008 | AU — 21 December 2026 migration update, https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality | AU statement on 15-ratification threshold and then-current status | Date-bound; refresh depositary status |
+| SRC-MOB-20261230-009 | AU — AUCER/AULER Fourth Joint Meeting, 10 December 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Reparations machinery and 2026–2035 Decade wording | Does not resolve separate ACHPR 2026–2036 discrepancy |
+
+Review status: OFFICIAL SOURCE-PAGE SCREENED / FULL STATUTE, TREATY ANNEX AND COUNTRY IMPLEMENTATION REVIEW PENDING.
+
+
+## EAC country-level mobility source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-MOB-20261230-010 | Burundi, Law No. 1/25 of 5 November 2021 on regulation of migration, https://rimap.unhcr.org/node/40328 | Legal text record; scope and migration authority | Obtain official Gazette copy and implementing regulations |
+| SRC-MOB-20261230-011 | DRC Journal Officiel, Ministerial Order No. 030/CAB/MINETAT/FMM/JTN/10/2025 of 15 October 2025, https://annuairetravail.gouv.cd/admin/pdf_storage/arr-t-ministerminist-riel-n-030-cab-minetat-fmm-jtn-10-2025-du-15-octobre-2025-fixant-les-pourcentages-maxima-autoris-s-des-travailleurs-etrangers-au-sein-des-entreprises-1_695833b67a79a.pdf | Official Gazette provisions on foreign-worker cards, national priority and quotas | Confirm full Gazette issue, authority, commencement and amendments |
+| SRC-MOB-20261230-012 | Rwanda Directorate General of Immigration and Emigration — Employment Permits, https://www.migration.gov.rw/our-services/permit/employment | Official permit classes including C2 artist/player and H4 regional artisan | Confirm current fees, short-term activity and self-employment scope |
+| SRC-MOB-20261230-013 | Federal Government of Somalia — Work Permit, https://www.somalia.gov.so/services/work-permit | Official service description and responsible Ministry | Obtain current regulations and verify federal/member-state territorial application |
+| SRC-MOB-20261230-014 | ILO NATLEX — Somali Immigration Law 2023, https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=118290 | National immigration law record, date and scope | Retrieve original Somali-language law and authoritative translation |
+| SRC-MOB-20261230-015 | South Sudan Ministry of Labour — Work Permit Applications, https://mol.gov.ss/page/work-permit-applications | Official work-permit procedure and documentary requirements | Confirm current procedure, fees and consolidated law |
+| SRC-MOB-20261230-016 | South Sudan Ministry of Foreign Affairs — Passports and Immigration Act 2011, https://mofaic.gov.ss/wp-content/uploads/2023/03/Passport-and-Immigration-Act-2011.pdf | Officially hosted immigration statute, including residence provisions | Check amendments, regulations and EAC implementation |
+| SRC-MOB-20261230-017 | Tanzania e-permit — Work Permit Guidelines, https://epermit.kazi.go.tz/main/guidelines | Official work-permit classes, fees and duration | Check current date, legal basis and fee updates |
+| SRC-MOB-20261230-018 | Tanzania Immigration Department — Residence Permits, https://www.immigration.go.tz/websiteportal/uploads/information_links/info_link_20260730_195800_61c7c7338a.pdf | Official residence class and process summary | Confirm current portal content and 2024 statutory amendments |
+| SRC-MOB-20261230-019 | Uganda Directorate of Citizenship and Immigration Control — Entry Permit, https://www.immigration.go.ug/index.php/permit/entry-permit | Official permit categories and published EAC fee treatment | Verify current fee schedule and legal basis |
+| SRC-MOB-20261230-020 | Uganda Citizenship and Immigration Control Act, consolidated to 31 December 2023, ULII, https://ulii.org/en/akn/ug/act/1999/3/eng%402023-12-31 | Accessible consolidated statute | Cross-check against Uganda Gazette and later amendments |
+
+Review status: INITIAL SOURCE-PAGE SCREENED / COUNTRY LAW AND IMPLEMENTATION REVIEW PENDING.
+
+
+## Collective Sovereignty execution frameworks — additional sources · 30 December 2026
+
+| Source ID | Source | Use | Verification boundary |
+|---|---|---|---|
+| SRC-CSOV-20261230-010 | African Union — Member States, https://www.au.int/en/AU_Member_States | Official 55-member-state coverage basis for the continental register | Membership list does not establish immigration rights or REC membership |
+| SRC-CSOV-20261230-011 | AU — African Union Member States Urged to Turn Migration Pledges into Reality, 21 Dec 2026, https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality | Date-bounded status of continental Free Movement Protocol ratifications | Recheck depositary register; statement is not a national implementation audit |
+| SRC-CSOV-20261230-012 | International Cooperative Alliance — Cooperative Identity, Values & Principles, https://ica.coop/en/cooperatives/cooperative-identity | Definition, values and seven cooperative principles | Normative identity statement; not a national cooperative statute |
+| SRC-CSOV-20261230-013 | ILO — Recommendation 193, Promotion of Cooperatives, https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:R193 | International labour guidance for cooperative promotion | Recommendation, not a binding treaty; check national law |
+| SRC-CSOV-20261230-014 | Elinor Ostrom — Nobel Prize Lecture, https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Commons governance design principles | Analytical framework; contextual adaptation required |
+| SRC-CSOV-20261230-015 | Eric S. Raymond — The Cathedral and the Bazaar, https://nakamotoinstitute.org/library/the-cathedral-and-the-bazaar/ | Software development coordination metaphor | Not a universal theory of political economy |
+| SRC-CSOV-20261230-016 | GNU Project — The Free Software Definition, https://www.gnu.org/philosophy/free-sw.html | Four freedoms and ethical framing of Free Software | Licence and philosophy distinctions must be preserved |
+| SRC-CSOV-20261230-017 | Open Source Initiative — The Open Source Definition, https://opensource.org/osd | Open Source licence criteria | Does not by itself establish ownership or democratic control |
+| SRC-CSOV-20261230-018 | UN General Assembly — A/RES/80/250, https://digitallibrary.un.org/record/4107547 | 2026 resolution on trafficking of enslaved Africans and racialized chattel enslavement | Political/normative resolution; not an individual award or automatic compensation judgment |
+| SRC-CSOV-20261230-019 | AU — Fourth Joint Meeting of AUCER and AULER, 10 Dec 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | AU reparations agenda, decade wording and Common African Position process | Resolve discrepancy with ACHPR source before treating decade end-year as definitive |
+| SRC-CSOV-20261230-020 | AU — Treaty of Pelindaba, https://au.int/en/treaties/african-nuclear-weapon-free-zone-treaty-pelindaba-treaty | African Nuclear-Weapon-Free Zone treaty status and text | Country party status, protocols and compliance require separate review |
+| SRC-CSOV-20261230-021 | IAEA — Safeguards, https://www.iaea.org/topics/safeguards | Safeguards context for peaceful nuclear activities | Country-specific safeguards agreements and implementation require review |
+| SRC-CSOV-20261230-022 | Open Source Initiative — Open Source Definition (OSD), https://opensource.org/osd | Licence criteria and distinction from source-available claims | Version and licence compatibility must be checked at use time |
+
+
+## SUDO SCIENCE — education, open resources and research governance · 30 December 2026
+
+| Source ID | Source | Use | Verification boundary |
+|---|---|---|---|
+| SRC-SUDO-20261230-001 | UNESCO — Open Educational Resources, https://www.unesco.org/en/open-educational-resources | Definition and permissions associated with OER | The general definition does not grant rights over third-party items; check each resource licence |
+| SRC-SUDO-20261230-002 | UNESCO — Recommendation on Open Science, https://www.unesco.org/en/legal-affairs/recommendation-open-science | Open science principles, infrastructure, knowledge access and justified restrictions | Normative framework; implementation and national policy require separate assessment |
+| SRC-SUDO-20261230-003 | TVETA — TVET Standards, https://tveta.go.ke/tvet-standards/ | Kenyan CBETA and Recognition of Prior Learning standards catalogue | Confirm current edition, legal applicability, regulator requirements and institutional approvals |
+| SRC-SUDO-20261230-004 | TVET CDACC — FAQ, https://tvetcdacc.go.ke/faq-page/ | Official description of CDACC mandate and CBET curriculum development sequence | Institutional description; current mandates and specific awarding arrangements require direct confirmation |
+| SRC-SUDO-20261230-005 | MIT OpenCourseWare, https://ocw.mit.edu/ | Candidate course materials for mathematics, science, computing and engineering | Course-specific terms and embedded third-party rights must be checked individually |
+
+Review status: OFFICIAL SOURCE-PAGE SCREENED / RESOURCE-BY-RESOURCE EDITION, LICENCE AND PEDAGOGICAL REVIEW PENDING.

@@ -922,3 +922,218 @@ These claims are bounded to the sources and screening levels recorded below. The
 - **Editorial status:** VERIFIED AS AN ATTRIBUTED STATEMENT IN THE OFFICIAL UN TRANSCRIPT.
 - **Scope/limits:** This records the Secretary-General's statement; it does not quantify the barriers or establish the effectiveness of any policy response.
 - **Next check:** Identify measurable national and regional indicators for rights, participation, discrimination and inclusive development.
+
+
+## Collective Sovereignty — bounded initial claims · 30 December 2026
+
+### CLM-CSOV-20261230-001 — Pelindaba establishes an African nuclear-weapon-free-zone treaty framework
+
+- **Claim:** The Treaty of Pelindaba entered into force on 15 July 2009. Its Article 3 prohibits parties from researching, developing, manufacturing, stockpiling, acquiring, possessing or controlling nuclear explosive devices; Article 8 recognises peaceful nuclear science and technology subject to the treaty's safeguards and security framework.
+- **Sources:** SRC-CSOV-20261230-001; SRC-CSOV-20261230-002.
+- **Editorial status:** VERIFIED AT TREATY-TEXT / AU SOURCE-PAGE LEVEL.
+- **Limits:** The treaty's obligations attach to parties and must be read with its protocols and current status list. This claim is not a country-by-country compliance assessment or legal opinion.
+
+### CLM-CSOV-20261230-002 — The AU Free Movement Protocol had not entered into force on the reviewed 21 December 2026 source page
+
+- **Claim:** The AU's 21 December 2026 migration update states that the continental Free Movement Protocol still lacked the 15 national ratifications required for entry into force; the AU treaty register lists the protocol as adopted on 29 January 2018 without an entry-into-force date in the reviewed listing.
+- **Sources:** SRC-CSOV-20261230-005; SRC-CSOV-20261230-006.
+- **Editorial status:** VERIFIED AT SOURCE-PAGE LEVEL, DATE-BOUNDED.
+- **Limits:** Re-check the depositary status before any current legal statement. This does not negate regional mobility rights already created by other instruments, including the EAC Common Market Protocol.
+
+### CLM-CSOV-20261230-003 — EAC Common Market instruments provide for regional movement and economic rights subject to treaty rules
+
+- **Claim:** The EAC describes its Common Market framework as covering free movement of persons and workers, rights of residence and establishment, and movement of services and capital, subject to treaty provisions and specified limitations.
+- **Source:** SRC-CSOV-20261230-007.
+- **Editorial status:** VERIFIED AS AN EAC INSTITUTIONAL DESCRIPTION.
+- **Limits:** Institutional description is not proof of uniform implementation. Country law, administrative practice, restrictions and remedies require separate review.
+
+### CLM-CSOV-20261230-004 — The AU defines an African diaspora for institutional engagement purposes
+
+- **Claim:** The AU Diaspora Division describes the African diaspora as people of African origin living outside the continent, irrespective of citizenship or nationality, and identifies diaspora participation in the building and development of the AU and continent.
+- **Source:** SRC-CSOV-20261230-008.
+- **Editorial status:** VERIFIED AS AN AU INSTITUTIONAL DEFINITION.
+- **Limits:** This definition is not a national citizenship rule, visa category, residence entitlement or proof of ancestry for an individual.
+
+### CLM-CSOV-20261230-005 — Official AU materials display an unresolved discrepancy in the stated reparations decade end-year
+
+- **Claim:** The AU AUCER/AULER meeting page describes the Decade of Justice for Africans and People of African Descent through Reparations as 2026–2035, while ACHPR Resolution 653 (2025) refers to an AU Decade spanning 2026–2036.
+- **Sources:** SRC-CSOV-20261230-003; SRC-CSOV-20261230-004.
+- **Editorial status:** DISPUTED / UNRESOLVED SOURCE CONFLICT.
+- **Limits:** Do not select or silently reconcile either end-year. Acquire the controlling Assembly or Executive Council decision and check whether the discrepancy reflects different instruments, inclusive counting or an editorial error.
+
+### CLM-CSOV-20261230-006 — WIPO describes collective management as one mechanism for administering copyright and related rights
+
+- **Claim:** WIPO describes collective management organisations as intermediaries that may monitor uses, negotiate licensing terms, license works and collect and distribute fees for represented rights holders.
+- **Source:** SRC-CSOV-20261230-009.
+- **Editorial status:** VERIFIED AT WIPO SOURCE-PAGE LEVEL.
+- **Limits:** National law, repertoire coverage, membership rules, mandates, tariffs, deductions, transparency and actual distributions must be examined before evaluating any particular CMO.
+
+These are bounded institutional and treaty-page claims, not a completed assessment of African mobility, reparations, creator income, nuclear policy or continental security outcomes.
+
+
+## Kenya / EAC mobility — bounded initial claims · 30 December 2026
+
+### CLM-MOB-20261230-001 — Kenyan citizens by birth do not lose citizenship by acquiring another nationality
+
+- **Claim:** Article 16 of the Constitution of Kenya provides that a citizen by birth does not lose Kenyan citizenship by acquiring another nationality.
+- **Sources:** SRC-MOB-20261230-001; SRC-MOB-20261230-002.
+- **Editorial status:** VERIFIED AT CONSTITUTIONAL / OFFICIAL IMMIGRATION SOURCE-PAGE LEVEL.
+- **Limits:** Individual citizenship status, documentation and any obligations under the other nationality's law require separate review.
+
+### CLM-MOB-20261230-002 — Kenya's Directorate publishes a three-month disclosure instruction for acquired dual citizenship
+
+- **Claim:** The Directorate of Immigration Services states that a Kenyan who acquires another nationality must disclose the other citizenship within three months.
+- **Source:** SRC-MOB-20261230-002.
+- **Editorial status:** VERIFIED AS CURRENT PUBLISHED ADMINISTRATIVE GUIDANCE.
+- **Limits:** Verify the statutory provision, applicable forms and current procedure before giving individual advice.
+
+### CLM-MOB-20261230-003 — Kenya publishes a permit and pass architecture for foreign nationals' work and residence
+
+- **Claim:** The Directorate of Immigration Services identifies permit and pass categories, including Classes A, B, C, D, F, G, I, K and M, and states that work permits and passes are regulated by the Kenya Citizenship and Immigration Act, 2011 and attendant regulations.
+- **Sources:** SRC-MOB-20261230-003; SRC-MOB-20261230-004.
+- **Editorial status:** VERIFIED AS OFFICIAL ADMINISTRATIVE DESCRIPTION.
+- **Limits:** Category summaries do not establish an individual's eligibility or cover every later amendment.
+
+### CLM-MOB-20261230-004 — EAC Common Market framework includes movement of persons and workers, residence and establishment
+
+- **Claim:** The EAC describes its Common Market as covering movement of persons, workers, services and capital, and rights of residence and establishment, including provisions under Articles 7 and 10.
+- **Source:** SRC-MOB-20261230-005.
+- **Editorial status:** VERIFIED AS EAC INSTITUTIONAL DESCRIPTION OF TREATY FRAMEWORK.
+- **Limits:** Rights are subject to treaty limitations and national procedures; the EAC acknowledges incomplete implementation against the original 2015 target.
+
+### CLM-MOB-20261230-005 — EAC guidance describes permit/pass procedures and a stated Kenya/Rwanda fee exemption for EAC nationals
+
+- **Claim:** EAC guidance says a worker with a contract longer than 90 days should apply for a work permit within 15 working days of entry, a worker employed for no more than 90 days should apply for a special pass, and Kenya and Rwanda abolished work-permit fees for EAC nationals.
+- **Source:** SRC-MOB-20261230-006.
+- **Editorial status:** VERIFIED AS PUBLISHED EAC GUIDANCE.
+- **Limits:** Verify current national implementation, amendments, exemptions and actual administrative practice before relying on the details for a particular case.
+
+### CLM-MOB-20261230-006 — The AU stated on 21 December 2026 that the continental Free Movement Protocol still lacked the 15 ratifications required to take legal effect
+
+- **Claim:** The AU's 21 December 2026 migration update states that the Protocol still lacked the 15 national ratifications required to take legal effect.
+- **Sources:** SRC-MOB-20261230-007; SRC-MOB-20261230-008.
+- **Editorial status:** VERIFIED AS DATE-BOUNDED AU STATEMENT.
+- **Limits:** Refresh the AU depositary status list before publication or legal use. This does not displace EAC and other regional instruments already in force.
+
+These claims establish a Kenya/EAC research baseline only. They do not amount to a 55-country legal comparison or legal advice for a particular traveller, creator, employer or diaspora claimant.
+
+
+## EAC country comparison — bounded source-page claims · 30 December 2026
+
+### CLM-MOB-20261230-007 — Rwanda publishes a professional player or artist employment-permit category
+
+- **Claim:** Rwanda's Directorate General of Immigration and Emigration lists employment permit category C2 for a professional player or artist, with an employment-contract and supporting-document process.
+- **Source:** SRC-MOB-20261230-012.
+- **Editorial status:** VERIFIED AS PUBLISHED OFFICIAL ADMINISTRATIVE GUIDANCE.
+- **Limits:** The page does not establish a universal artist visa, automatic eligibility for independent/self-employed creators, or an exemption for short-term performances. Confirm current fees and scope.
+
+### CLM-MOB-20261230-008 — DRC's 15 October 2025 Gazette order requires a foreign-worker work card for employment under contract
+
+- **Claim:** The identified DRC ministerial order states that a foreigner may not occupy employment under a work contract without first obtaining a foreign-worker work card and places duties on employers.
+- **Source:** SRC-MOB-20261230-011.
+- **Editorial status:** VERIFIED AT THE IDENTIFIED OFFICIAL-GAZETTE DOCUMENT LEVEL.
+- **Limits:** The cited provisions concern employment contracts; do not extrapolate to all independent, short-term or self-employed creative activity. Verify subsequent amendments and full Gazette issue.
+
+### CLM-MOB-20261230-009 — Uganda publishes fee treatment for some EAC nationals while retaining a permit application requirement
+
+- **Claim:** Uganda's Directorate states that Kenyan and Rwandan nationals are exempt from immigration fees but must still apply for and obtain a work permit.
+- **Source:** SRC-MOB-20261230-019.
+- **Editorial status:** VERIFIED AS PUBLISHED OFFICIAL ADMINISTRATIVE GUIDANCE.
+- **Limits:** Reconfirm the current fee schedule and legal basis; this is not a general permit exemption for all EAC nationals.
+
+### CLM-MOB-20261230-010 — South Sudan publishes a separate work-permit procedure through its Ministry of Labour
+
+- **Claim:** South Sudan's Ministry of Labour publishes a work-permit procedure for foreign nationals and lists required supporting documentation.
+- **Source:** SRC-MOB-20261230-015.
+- **Editorial status:** VERIFIED AS PUBLISHED GOVERNMENT SERVICE GUIDANCE.
+- **Limits:** Current fees, statutory authority, exemptions and practical implementation require confirmation.
+
+
+## Collective Sovereignty execution frameworks — bounded claims · 30 December 2026
+
+### CLM-CSOV-20261230-007 — The AU recognises 55 Member States
+- **Claim:** The AU's official Member States page lists 55 Member States.
+- **Source:** SRC-CSOV-20261230-010.
+- **Editorial status:** VERIFIED AT OFFICIAL AU MEMBER-STATE PAGE LEVEL.
+- **Limits:** This establishes the register's coverage universe, not uniform continental law or REC membership.
+
+### CLM-CSOV-20261230-008 — The continental Free Movement Protocol remained below its entry-into-force ratification threshold in the AU's 21 December 2026 update
+- **Claim:** The AU stated that the Protocol still lacked the 15 national ratifications required to take legal effect.
+- **Source:** SRC-CSOV-20261230-011.
+- **Editorial status:** VERIFIED AS DATE-BOUNDED AU STATEMENT.
+- **Limits:** Refresh the AU depositary status before publication; do not infer that regional instruments are inoperative.
+
+### CLM-CSOV-20261230-009 — The ICA defines cooperatives through voluntary association, joint ownership and democratic control
+- **Claim:** The ICA's Statement on the Cooperative Identity defines a cooperative as an autonomous voluntary association meeting members' shared needs through a jointly owned and democratically controlled enterprise.
+- **Source:** SRC-CSOV-20261230-012.
+- **Editorial status:** VERIFIED AS ICA NORMATIVE DEFINITION.
+- **Limits:** Actual national legal forms, member rights and implementation vary.
+
+### CLM-CSOV-20261230-010 — ILO Recommendation 193 is an international recommendation concerning cooperative promotion
+- **Claim:** ILO Recommendation 193 addresses cooperative promotion and recognises cooperatives' potential contribution to employment, resource mobilisation, investment and participation.
+- **Source:** SRC-CSOV-20261230-013.
+- **Editorial status:** VERIFIED AT ILO NORMLEX SOURCE LEVEL.
+- **Limits:** It is a Recommendation, not a binding convention; national adoption and law must be assessed.
+
+### CLM-CSOV-20261230-011 — Ostrom's commons principles are analytical design principles, not a universal institutional template
+- **Claim:** Ostrom's Nobel Prize lecture describes design principles associated with long-enduring common-pool resource institutions, including boundaries, locally congruent rules, collective choice, monitoring, graduated sanctions, conflict resolution, recognition of local rule-making and nested enterprises.
+- **Source:** SRC-CSOV-20261230-014.
+- **Editorial status:** VERIFIED AS ATTRIBUTED SCHOLARLY FRAMEWORK.
+- **Limits:** Adaptation to digital, cultural, urban or other commons requires separate analysis.
+
+### CLM-CSOV-20261230-012 — Free Software and Open Source have distinct published definitions and emphases
+- **Claim:** GNU describes Free Software in terms of four user freedoms, while the OSI's Open Source Definition sets licence criteria including source code, derived works and non-discrimination.
+- **Sources:** SRC-CSOV-20261230-016; SRC-CSOV-20261230-017.
+- **Editorial status:** VERIFIED AT RESPECTIVE ORGANISATION'S DEFINITION LEVEL.
+- **Limits:** Neither definition by itself determines company ownership, data control, platform governance or revenue distribution.
+
+### CLM-CSOV-20261230-013 — UN General Assembly adopted resolution A/RES/80/250 on 25 March 2026
+- **Claim:** The UN Digital Library records the adoption of A/RES/80/250 on 25 March 2026.
+- **Source:** SRC-CSOV-20261230-018.
+- **Editorial status:** VERIFIED AGAINST UN DIGITAL LIBRARY RECORD.
+- **Limits:** Do not treat the resolution alone as a judicial determination of a specific respondent's liability or an automatic individual compensation award.
+
+### CLM-CSOV-20261230-014 — AU materials describe a 2026–2035 reparations decade and a Common African Position process
+- **Claim:** The AU's 10 December 2026 AUCER/AULER meeting page describes a 2026–2035 Decade of Justice through Reparations and work on a Common African Position and Programme of Action.
+- **Source:** SRC-CSOV-20261230-019.
+- **Editorial status:** VERIFIED AS AU MEETING-PAGE DESCRIPTION.
+- **Limits:** A previously identified ACHPR source gives a different end-year; discrepancy remains unresolved and must not be silently harmonised.
+
+### CLM-CSOV-20261230-015 — The Treaty of Pelindaba entered into force on 15 July 2009
+- **Claim:** The AU treaty page records adoption on 11 April 1996 and entry into force on 15 July 2009.
+- **Source:** SRC-CSOV-20261230-020.
+- **Editorial status:** VERIFIED AT OFFICIAL AU TREATY-PAGE LEVEL.
+- **Limits:** Party status, protocols, safeguards and national compliance require separate verification.
+
+
+## SUDO SCIENCE — education, open resources and research governance · 30 December 2026
+
+### CLM-SUDO-20261230-001 — UNESCO defines OER by public-domain status or an open licence that permits reuse and adaptation
+- **Claim:** UNESCO describes Open Educational Resources as learning, teaching and research materials in any format that are in the public domain or under an open licence permitting no-cost access, reuse, repurposing, adaptation and redistribution.
+- **Source:** SRC-SUDO-20261230-001.
+- **Editorial status:** VERIFIED AT UNESCO SOURCE-PAGE LEVEL.
+- **Limits:** This definition does not grant permission to reuse a particular linked resource; verify the specific work, licence and embedded third-party content.
+
+### CLM-SUDO-20261230-002 — UNESCO's Open Science Recommendation recognises justified restrictions on openness
+- **Claim:** UNESCO's Recommendation describes open science as inclusive and equitable, while recognising that access may need to be restricted for privacy, human rights, confidentiality, intellectual property and sacred or secret Indigenous knowledge among other grounds.
+- **Source:** SRC-SUDO-20261230-002.
+- **Editorial status:** VERIFIED AGAINST UNESCO RECOMMENDATION TEXT.
+- **Limits:** Apply restrictions proportionately; this is not a blanket basis for withholding public-interest information.
+
+### CLM-SUDO-20261230-003 — TVETA publishes Kenyan TVET standards including CBETA and RPL
+- **Claim:** TVETA's published standards catalogue identifies a Competency-Based Education, Training and Assessment standard (TVETS 01:2023, second edition) and a Recognition of Prior Learning standard (TVETS 08:2023).
+- **Source:** SRC-SUDO-20261230-003.
+- **Editorial status:** VERIFIED AT TVETA CATALOGUE PAGE LEVEL.
+- **Limits:** This does not establish that SUDO SCIENCE is approved, accredited, registered or authorised to assess/certify learners.
+
+### CLM-SUDO-20261230-004 — TVET CDACC describes its role in curriculum development, examinations, competence assessment and certification
+- **Claim:** TVET CDACC's published FAQ describes its mandate to design/develop curricula, conduct examinations, assess competence and certify in TVET, and outlines a CBET curriculum development sequence.
+- **Source:** SRC-SUDO-20261230-004.
+- **Editorial status:** VERIFIED AT CDACC FAQ SOURCE-PAGE LEVEL.
+- **Limits:** The FAQ is an institutional summary; confirm current procedures and awarding authority for any actual programme.
+
+### CLM-SUDO-20261230-005 — MIT OpenCourseWare publishes free online course materials
+- **Claim:** MIT OpenCourseWare states that it publishes materials from more than 2,500 MIT courses for learners and educators.
+- **Source:** SRC-SUDO-20261230-005.
+- **Editorial status:** VERIFIED AT OCW LANDING-PAGE LEVEL.
+- **Limits:** Availability does not imply that all course materials have identical licences or that all third-party content can be redistributed.
