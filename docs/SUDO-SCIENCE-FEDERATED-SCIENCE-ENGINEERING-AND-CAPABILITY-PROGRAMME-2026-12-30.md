@@ -13,6 +13,12 @@
 
 This document establishes a federated learning, research and applied-capability framework. It does not claim that courses have been delivered, laboratories established, qualifications accredited, partnerships agreed, equipment procured or outcomes achieved. Each such claim requires separate evidence.
 
+
+
+## Core units and learning materials
+
+The detailed [SUDO SCIENCE Core Units, Topics, Materials & Learning Workflows](SUDO-SCIENCE-CORE-UNITS-TOPICS-MATERIALS-AND-LEARNING-WORKFLOWS-2026-12-30.md) companion defines 24 proposed core units, prerequisite bands, specialist pathways, tools, learning/research/engineering workflows, assessment, capstones, source library, licence checks and a 16-week foundation pilot. It is a curriculum blueprint; delivery, accreditation, facilities and staffing remain unverified and unapproved.
+
 ## 1. Purpose and relationship to Collective Sovereignty
 
 SUDO SCIENCE is the knowledge-to-capability programme within the wider Collective Sovereignty agenda. Collective Sovereignty concerns legitimate authority, ownership, self-determination, accountability and cooperation. SUDO SCIENCE develops the scientific, technical, organisational and intellectual capabilities required to exercise those responsibilities in practice.
