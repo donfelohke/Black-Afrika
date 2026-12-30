@@ -455,3 +455,11 @@ The programme is ready for substantive research only when:
 **Current conclusion:** This programme establishes an integrated research architecture and an initial official-source intake. It does not establish that any proposed continental institution, visa regime, reparations mechanism, cooperative federation, deterrence arrangement or energy project has been implemented.
 
 **Guiding direction:** COLLECTIVE OWNERSHIP · CREATIVE FREEDOM · DIASPORA CONNECTION · REPARATORY JUSTICE · TERRITORIAL INTEGRITY · TECHNOLOGICAL SOVEREIGNTY · DEMOCRATIC ACCOUNTABILITY.
+
+
+### Additional political-economy and commons sources
+
+- Eric S. Raymond, *The Cathedral and the Bazaar* (version 3.0, 2002): https://www.catb.org/~esr/writings/cathedral-bazaar/ — software-development coordination model; not a general economic-system taxonomy.
+- Richard Stallman / GNU Project, “Why Open Source Misses the Point of Free Software”: https://www.gnu.org/philosophy/open-source-misses-the-point.html — Free Software's user-freedom framing; an attributed movement position, not a neutral definition of every Open Source advocate's views.
+- Yochai Benkler, *The Wealth of Networks: How Social Production Transforms Markets and Freedom* (Yale University Press, 2006; publisher page): https://yalebooks.yale.edu/book/9780300127232/the-wealth-of-networks/ — networked information economy and social production; read alongside critical scholarship.
+- Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009): https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf — design principles and polycentric governance; not a claim that all commons arrangements succeed.
