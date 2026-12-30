@@ -38,8 +38,8 @@ The following are the latest default-branch commits returned by GitHub commit se
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | FELOH public website and audience routing | `7a79127e206e9feedf0617514b86ff41c5e2e0d7` |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | F3L0H founder profile and portfolio orientation | `223b9c3bed477f1cda8fb62d5c22a583976d34f6` |
 | [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | Research & Knowledge Preservation; shared FELOH Corpus governance | `758542ac2e74309e179a957bbc5decdc28813702` |
-| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `cd739290d859cc03a66808ad6ee5db4c1449cfbd` |
-| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative Expression | `5eab1f60903bd12cf923d1531a52115ae0031e11` |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `519b2dc2c64b1b55c34de5976bd5715110544daf` |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative Expression | `bd01f8e302a61e53a32685e0328ee1b3c42dde64` |
 | [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research & Experimentation | `381c004c35cfa17511b45970a3d6963639a22675` |
 | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial & Cultural Expression; sole transaction authority | `c282b35b3a86638a9e70f7e8b61122f4167396df` |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent and publication approval | `d6daf80654a19c5cd05e34e84d6607ef770a8253` |
@@ -50,7 +50,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; ecosystem link integrity run #1003 was pending at read-back |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1003 pending; PR link run #1004 in progress |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
@@ -191,6 +191,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** Add `SPDX-License-Identifier: GPL-3.0-only` immediately after each Python shebang in focused PRs. Keep code behavior unchanged.
 - **Acceptance:** [Website PR #431](https://github.com/donfelohke/donfelohke.github.io/pull/431) passes static validation, site checks and Pages build (deploy correctly skipped on PR); [WARENA PR #153](https://github.com/donfelohke/WARENA-Digital/pull/153) passes repository baseline and the standard-library regression suite; headers are verified on the final PR heads.
 
+### AUD-014 — Disable persisted checkout credentials in Gallery CI
+
+- **Repository/path:** [Gallery/.github/workflows/validate.yml](https://github.com/donfelohke/Gallery/blob/main/.github/workflows/validate.yml).
+- **Class / severity:** Security hardening gap / P2.
+- **Evidence:** Review of all eight repository workflow definitions found that seven use `persist-credentials: false` on checkout. Gallery's validation workflow uses the same pinned `actions/checkout` SHA but did not disable credential persistence. Its workflow has read-only `contents: read` permission and does not need a persisted Git credential for subsequent steps.
+- **Finding:** Gallery is the sole workflow with this avoidable credential-persistence setting.
+- **Dependency:** Gallery workflow validation on the PR head.
+- **Remediation:** Add `with: persist-credentials: false` to the checkout step without changing permissions, action pin or validation logic.
+- **Acceptance:** Gallery PR [#77](https://github.com/donfelohke/Gallery/pull/77) passes its governance-baseline workflow; the final workflow retains read-only permissions and does not persist checkout credentials.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,080 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
@@ -204,7 +214,7 @@ A recursive Git tree read was completed for all eight default branches. All eigh
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
 | IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 open; privacy implementation evidence open |
 | NAKEBUSEN | 76 | `.github/workflows/validate.yml` | Service-catalogue, price, payment-boundary and required-document assertions; no separate test directory | Baseline validation passed; public facts reconciliation still required |
-| Gallery | 38 | `.github/workflows/validate.yml` | Asset-manifest and governance assertions; no separate test directory | Governance baseline passed; intake refresh and operational approval-state review open |
+| Gallery | 38 | `.github/workflows/validate.yml` | Asset-manifest and governance assertions; no separate test directory | Governance baseline passed; checkout credential hardening proposed in PR #77; intake refresh and operational approval-state review open |
 
 ### 4.1 Main-branch protection read-back
 
