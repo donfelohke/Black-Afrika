@@ -26,57 +26,80 @@ Non-negotiable principles (five-repository architecture, specialist authority, n
 ### Black-Afrika / FELOH Corpus
 - Subject Design & Knowledge Progression Standard present (30 Dec 2026).
 - Dense research programmes, evidence standards, governance and institutional proposals.
-- Progression surfaces and seven-element mapping not yet systematically applied to individual research programmes.
+- Progression surfaces and seven-element mapping not yet systematically applied to individual research programmes at audit time.
 
 ### WARENA-Digital
 - Engineering principles, Technology Constitution, case studies, research programmes and one verified read-only tool (MAVERIK auditor).
-- Progression path and seven-element mapping not yet explicit on the public README surface.
+- Progression path not yet explicit on the public README surface at audit time.
 
 ### NAKEBUSEN-The-Black-Pearl
 - Service catalogue, brand standards, operating knowledge, customer journey and local access records.
-- Strong real-world application and practice elements; conceptual and assessment scaffolding can be made more explicit without altering commercial facts.
+- Strong real-world application and practice elements.
 
 ### GENJE-Digital-Natives / IKAI-Reflective-Computing
-- Creative and reflective-computing records present; public progression surfaces minimal.
-
-### Gallery / donfelohke (profile)
-- Asset governance and founder profile; secondary to progression architecture.
+- Creative and reflective-computing records present; public progression surfaces minimal at audit time.
 
 **Audit conclusion:** Established work is substantial. Implementation must extend and cross-link rather than rewrite. Gaps are structural (missing progression and seven-element mapping), not absence of underlying material.
 
 ---
 
-## 3. Workstream status
+## 3. Workstream status (updated 30 December 2026)
 
-| Workstream | Status | Notes |
+| Workstream | Status | Evidence |
 |---|---|---|
-| 1. Public Platform Architecture | In progress | Architecture document complete; public-site structural revision next |
-| 2. Subject Pathways | Foundation laid | Standard + Architecture; priority pathways to be authored |
-| 3. Progression Framework | Foundation laid | Four stages defined; operational surfaces next |
-| 4. Repository Integration | Started | Specialist pointers and Corpus surfaces updated |
-| 5. Assessment & Evidence | Not started | Requires grounded criteria only |
+| 1. Public Platform Architecture | Foundation complete | Architecture document in Corpus; public-platform requirement document in `donfelohke.github.io` |
+| 2. Subject Pathways | Foundation + specialist surfaces | Seven-element mapping surfaces added in WARENA, NAKEBUSEN, GENJE, IKAI |
+| 3. Progression Framework | Foundation + specialist surfaces | Four-stage mapping recorded on specialist progression surfaces |
+| 4. Repository Integration | In progress | Specialist progression documents committed; Corpus authority surfaces updated |
+| 5. Assessment & Evidence | Not started | Requires grounded criteria only; no generic claims |
 | 6. Institutional Continuity | Linked | Existing proposed instruments referenced; no premature ratification |
 
 ---
 
-## 4. Acceptance criteria (programme level)
+## 4. Commits and surfaces (this tranche)
 
-- [ ] Progressive Knowledge Architecture document present and linked from Corpus authority surfaces.
-- [ ] Subject Design Standard remains controlling for structure.
-- [ ] Each specialist practice repository has an explicit progression or subject-structure pointer that respects specialist authority.
-- [ ] Public platform preserves NAKEBUSEN conversion strength while offering progressive secondary journeys.
-- [ ] At least one priority subject pathway documents the seven elements with explicit gaps where material is incomplete.
-- [ ] No fabricated maturity, certification, deployment or competence claims introduced.
-- [ ] Commercial boundary (ONLY NAKEBUSEN TRANSACTS) preserved on all public surfaces.
-- [ ] Established research, engineering and service records remain the authoritative sources; public surfaces link rather than duplicate.
+| Repository | Surface | Purpose |
+|---|---|---|
+| Black-Afrika | `docs/FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md` | Formal design requirement |
+| Black-Afrika | `docs/FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md` | This register |
+| Black-Afrika | Authority register update | Source ownership and editorial requirements |
+| WARENA-Digital | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Engineering progression surface |
+| NAKEBUSEN-The-Black-Pearl | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Craft/service progression surface |
+| GENJE-Digital-Natives | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Creative progression surface |
+| IKAI-Reflective-Computing | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Research progression surface |
+| donfelohke.github.io | `docs/FELOH-PROGRESSIVE-KNOWLEDGE-PUBLIC-PLATFORM-REQUIREMENT-2026-12-30.md` | Public-platform requirement |
 
 ---
 
-## 5. Change log (this register)
+## 5. Acceptance criteria (programme level)
+
+- [x] Progressive Knowledge Architecture document present and linked from Corpus authority surfaces.
+- [x] Subject Design Standard remains controlling for structure.
+- [x] Each specialist practice repository has an explicit progression or subject-structure surface that respects specialist authority.
+- [ ] Public platform preserves NAKEBUSEN conversion strength while offering progressive secondary journeys (requirement recorded; structural page revision still open).
+- [ ] At least one priority subject pathway documents the seven elements with explicit gaps where material is incomplete (WARENA MAVERIK unit and NAKEBUSEN service practice are partial reference implementations).
+- [x] No fabricated maturity, certification, deployment or competence claims introduced.
+- [x] Commercial boundary (ONLY NAKEBUSEN TRANSACTS) preserved.
+- [x] Established research, engineering and service records remain the authoritative sources; public and progression surfaces link rather than duplicate.
+
+---
+
+## 6. Next ordered steps
+
+1. Public-site structural revision that strengthens progressive secondary journeys without touching conversion strength.
+2. One fully documented priority subject pathway (recommended: WARENA MAVERIK auditor as engineering reference; NAKEBUSEN service practice as commercial/craft reference).
+3. Grounded assessment criteria only where existing practice supports them.
+4. Continued institutional continuity linkage without ratification claims.
+5. Validation pass: link integrity, maturity honesty, commercial boundary, accessibility baseline.
+
+---
+
+## 7. Change log
 
 | Date | Change |
 |---|---|
 | 2026-12-30 | Register created. Architecture document committed. Pre-modification audit baseline recorded. Implementation authorised. |
+| 2026-12-30 | Specialist progression surfaces committed (WARENA, NAKEBUSEN, GENJE, IKAI). Public-platform requirement committed. Authority register updated. Acceptance criteria partially closed. |
 
 ---
 
