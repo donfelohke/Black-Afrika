@@ -9,6 +9,21 @@
 **Identity boundary:** Black-Afrika is the research and knowledge-preservation practice. FELOH Corpus is the shared governance framework, not this repository’s project title or an alternate repository name.
 <!-- End canonical repository identity -->
 
+## Featured programme · African Civilian Aerospace, Space & Autonomous Systems
+
+The civilian, peaceful research programme covers Earth observation, satellite infrastructure, space science, aviation, drones, robotics, materials, manufacturing, education and space governance. Black-Afrika owns the canonical evidence baseline and country research; specialist repositories retain their technical and creative authority.
+
+- [Programme architecture](programmes/african-civilian-aerospace-space-autonomous-systems/README.md)
+- [Initial research baseline and source register](programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md)
+- [Country profile template](programmes/african-civilian-aerospace-space-autonomous-systems/country-profile-template.md)
+- [WARENA engineering research backlog](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-RESEARCH-BACKLOG-2026-12-30.md)
+- [IKAI space-data research protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/research/AFRICAN-CIVILIAN-SPACE-DATA-RESEARCH-PROTOCOL-2026-12-30.md)
+- [GENJE science communication practice](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/AFRICAN-CIVILIAN-SPACE-SCIENCE-COMMUNICATION-PRACTICE-2026-12-30.md)
+
+**Status:** Programme architecture approved; initial source-backed baseline started. Continental country census and technical/industrial capability verification remain incomplete.
+
+
+
 ## Featured programme · African Civilisational Knowledge
 
 Research across African memory, intellectual traditions, living folklore, multilingual societies, urban culture, nganya/matatu, digital folklore and African futures. The programme includes a staged curriculum, regional and language register, and evidence/community protocol.
