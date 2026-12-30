@@ -180,3 +180,52 @@ Maintain a dated status table for AU Free Movement Protocol, EAC Common Market, 
 - Do not issue country rankings, visa eligibility guidance or claims of universal work rights until matched country evidence is complete.
 
 **Research conclusion:** Kenya and the EAC provide a practical first implementation laboratory for the Collective Sovereignty programme. The objective is not a symbolic “open borders” declaration; it is a rights-respecting, administratively workable mobility framework that enables people and independent creators to move, work, study, perform, collaborate and build enterprises lawfully across borders.
+
+
+## 11. EAC partner-state source intake — first comparative pass
+
+This section upgrades the EAC comparison from an empty research queue to a first source-backed map. It is still not a full country-law opinion. Sources vary in authority: government service pages and official gazettes are primary administrative/legal sources; treaty bodies and UN/ILO legal databases help locate laws; secondary investment portals are leads requiring primary-source confirmation.
+
+| Partner State | Source-backed initial finding | Source authority | Unresolved verification |
+|---|---|---|---|
+| Burundi | Law No. 1/25 of 5 November 2021 regulates migration for Burundians and foreigners, including asylum seekers, refugees and stateless persons; the law identifies the National Police / General Commissioner for Migration as the migration authority. | Migration law record indexed by UNHCR Rimap | Obtain official Journal Officiel text; verify implementing decrees, EAC worker rules, work permit categories, fee schedule and appeal rights |
+| DRC | Official Gazette ministerial order dated 15 October 2025 states that a foreign worker may not work under an employment contract without a foreign-worker work card; it also sets national-worker priority, foreign-worker quotas and employer obligations. | DRC Ministry of Labour official-gazette PDF | Acquire full Gazette issue and current consolidated labour/immigration law; verify the order's scope, amendments, EAC treatment, work-establishment visa and independent creator/self-employment rules |
+| Kenya | Constitution protects Kenyan citizenship by birth against loss through acquisition of another nationality; immigration publishes work-permit/pass classes and an online application channel. | Constitution / Directorate of Immigration / eFNS | Already documented in Sections 2 and 8; obtain current consolidated law and test EAC/creator practice |
+| Rwanda | Official migration authority lists multiple employment permits. It explicitly includes C2 for a professional player or artist and H4 for a semi-skilled worker or artisan who is a national of a country within the region. | Rwanda Directorate General of Immigration and Emigration | Verify current fees and permit conditions; confirm exact EAC national treatment, event/short engagement rules, self-employment and tax treatment |
+| Somalia | Federal Government service page describes a work permit for foreign nationals, administered by the Ministry of Labour and Social Affairs, requiring an employer request before the employee begins work. ILO NATLEX records a Somali Immigration Law adopted in 2023 and in force from 21 March 2023. | Federal Government of Somalia service page; ILO NATLEX law record | Verify federal and member-state competence, official Somali law text, regulations, permit categories, EAC implementation and territorial application |
+| South Sudan | Ministry of Labour publishes a work-permit application procedure and lists documentary requirements; the 2011 Passports and Immigration Act contains residence-permit provisions. | Ministry of Labour and Ministry of Foreign Affairs / official government publications | Verify current consolidated law, regulations, current fees, EAC implementation and whether published procedures have changed |
+| Tanzania | Official e-permit portal publishes work-permit classes and fees; Immigration Department guidance distinguishes residence permit Classes A, B and C and describes the integrated work/residence application process. | Tanzania government e-permit and Immigration Department sources | Reconcile current portal rules with Immigration Act as amended in 2024; verify EAC exemptions, self-employed creator routes and actual processing practice |
+| Uganda | Directorate of Citizenship and Immigration Control publishes entry-permit classes and states that Kenyan and Rwandan nationals are exempt from immigration fees but still must apply for and obtain a work permit; its page also states a revised fee for Tanzanian nationals. | Uganda Directorate of Citizenship and Immigration Control | Verify current fee schedule, treaty/legal basis, scope of exemptions, appeal process and independent creative-work routes |
+
+### 11.1 Creator-specific signal — Rwanda
+
+Rwanda's official employment permit page is a particularly useful case for this programme because it expressly lists **C2: Professional Player or Artist**. It describes an employment-contract, CV, employer recommendation and police-clearance pathway, a published fee of RWF 100,000 and validity up to two years. These are page-level published details; confirm current conditions, whether the permit applies to all paid performances or only employment contracts, and whether a separate short-term/event route applies.
+
+The same official page describes **H4** for semi-skilled workers or artisans who are nationals of countries in the region. It is a potentially relevant comparative model for regional craft and technical work, but it must not be assumed to cover every EAC national or every self-employed creator.
+
+### 11.2 Comparative cautions
+
+- Do not assume the same EAC worker procedure is implemented identically across eight Partner States.
+- Do not interpret a permit fee exemption as a permit exemption. Uganda's published guidance expressly says exempted Kenyan and Rwandan nationals still must apply for and obtain a work permit.
+- Do not assume “artist” in a permit class includes all independent cultural workers, digital creators, touring groups, contractors, unpaid residencies or remote work.
+- Do not assume the DRC Gazette rule applies to all self-employment or short-term creative services; the cited provisions concern employment contracts and employer recruitment.
+- Do not treat a government service webpage as a complete statement of immigration law.
+- Obtain primary law in the relevant official language and, where needed, a competent translation.
+
+### 11.3 New sources screened
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-MOB-20261230-010 | Burundi, Law No. 1/25 of 5 November 2021 on regulation of migration, indexed at https://rimap.unhcr.org/node/40328 | Legal text record; scope and migration authority | Obtain official Gazette copy and implementing regulations |
+| SRC-MOB-20261230-011 | DRC Journal Officiel, Ministerial Order No. 030/CAB/MINETAT/FMM/JTN/10/2025 of 15 October 2025, https://annuairetravail.gouv.cd/admin/pdf_storage/arr-t-ministerminist-riel-n-030-cab-minetat-fmm-jtn-10-2025-du-15-octobre-2025-fixant-les-pourcentages-maxima-autoris-s-des-travailleurs-etrangers-au-sein-des-entreprises-1_695833b67a79a.pdf | Official Gazette rules on foreign-worker cards, national priority and quotas | Confirm full Gazette issue, authority, commencement and subsequent amendments |
+| SRC-MOB-20261230-012 | Rwanda Directorate General of Immigration and Emigration — Employment Permits, https://www.migration.gov.rw/our-services/permit/employment | Official permit classes including C2 artist/player and H4 regional artisan | Confirm current fees, short-term activity and self-employment scope |
+| SRC-MOB-20261230-013 | Federal Government of Somalia — Work Permit, https://www.somalia.gov.so/services/work-permit | Official service description and responsible Ministry | Obtain current regulations and verify federal/member-state territorial application |
+| SRC-MOB-20261230-014 | ILO NATLEX — Somali Immigration Law 2023, https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=118290 | National immigration law record, date and scope | Retrieve original Somali-language law and authoritative translation |
+| SRC-MOB-20261230-015 | South Sudan Ministry of Labour — Work Permit Applications, https://mol.gov.ss/page/work-permit-applications | Official work-permit procedure and documentary requirements | Confirm current procedure, fees and consolidated law |
+| SRC-MOB-20261230-016 | South Sudan Ministry of Foreign Affairs — Passports and Immigration Act 2011, https://mofaic.gov.ss/wp-content/uploads/2023/03/Passport-and-Immigration-Act-2011.pdf | Officially hosted immigration statute, including residence provisions | Check amendments, regulations and EAC implementation |
+| SRC-MOB-20261230-017 | Tanzania e-permit — Work Permit Guidelines, https://epermit.kazi.go.tz/main/guidelines | Official work-permit classes, fees and duration | Check current date, legal basis and fee updates |
+| SRC-MOB-20261230-018 | Tanzania Immigration Department — Residence Permits, https://www.immigration.go.tz/websiteportal/uploads/information_links/info_link_20260730_195800_61c7c7338a79a.pdf | Official residence class and process summary | Confirm current portal content and 2024 statutory amendments |
+| SRC-MOB-20261230-019 | Uganda Directorate of Citizenship and Immigration Control — Entry Permit, https://www.immigration.go.ug/index.php/permit/entry-permit | Official permit categories and published EAC fee treatment | Verify current fee schedule and legal basis |
+| SRC-MOB-20261230-020 | Uganda Citizenship and Immigration Control Act, consolidated to 31 December 2023, ULII, https://ulii.org/en/akn/ug/act/1999/3/eng%402023-12-31 | Accessible consolidated statute | Cross-check against Uganda Gazette and later amendments |
+
+Review status: INITIAL SOURCE-PAGE SCREENED / COUNTRY LAW AND IMPLEMENTATION REVIEW PENDING.
