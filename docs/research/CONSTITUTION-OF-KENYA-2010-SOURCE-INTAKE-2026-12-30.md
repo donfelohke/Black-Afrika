@@ -84,3 +84,25 @@ This is source metadata and document-structure screening only. It does not estab
 | Current consolidated text and amendment history | SEPARATE WORKSTREAM; NOT ESTABLISHED BY THIS INTAKE |
 
 **Release rule:** do not label a file “verbatim Constitution of Kenya, 2010” or “verified transcription” until the binary, edition identity, checksum and independent page-level comparison are documented.
+
+
+## 6. Source-screen findings requiring preservation
+
+### 6.1 Article 153 / Article 154 table-of-contents discrepancy
+
+The Parliament/NCLR PDF's arrangement of articles lists:
+- Article 153 — Decisions, responsibility and accountability of the Cabinet.
+- A second entry labelled Article 153 — Secretary to the Cabinet.
+- Article 155 — Principal Secretaries.
+
+The body of the same PDF labels “Secretary to the Cabinet” as **Article 154**, following Article 153. This is an internal discrepancy in the screened reprint's table of contents. It must not be silently normalised in a transcription or copied as though it were the promulgated text. The archival and Kenya Law editions must be compared before resolving the authoritative wording and numbering.
+
+### 6.2 Appended subsidiary legislation
+
+The Parliament/NCLR PDF contains a separate “SUBSIDIARY LEGISLATION” section after the Constitution's schedules, including the promulgation instrument and a Director of Public Prosecutions delegation notice. A transcription of the Constitution proper must preserve a separate boundary for these appended instruments and must not merge them into the Constitution's articles or schedules.
+
+### 6.3 Archival page-count discrepancy
+
+The Presidential Library catalogue's 290-page metadata and its linked PDF's 137-page count remain unreconciled. This is a catalogue/file metadata discrepancy only; it is not evidence that the archival record is incomplete. Resolve it by inspecting the binary and the archive's pagination description.
+
+The three findings are entered in the Corpus-wide [claim register](../claim-register.md) as CLM-KNO-20261230-001–003 and linked to the existing source records SRC-KNO-20261230-001–002.
