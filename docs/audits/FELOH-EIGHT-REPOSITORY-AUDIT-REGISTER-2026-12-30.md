@@ -212,6 +212,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** Add `with: persist-credentials: false` to the checkout step without changing permissions, action pin or validation logic.
 - **Acceptance:** Gallery PR [#77](https://github.com/donfelohke/Gallery/pull/77) passes its governance-baseline workflow; the final workflow retains read-only permissions and does not persist checkout credentials.
 
+### AUD-015 — Align Kiswahili reviewer instructions with approved payment terminology
+
+- **Repository/path:** [Website/translations/KISWAHILI-HUMAN-REVIEW-PACK.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/translations/KISWAHILI-HUMAN-REVIEW-PACK.md); controlling sources: [NAKEBUSEN/docs/payments-and-support.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/payments-and-support.md) and [Website/docs/PUBLIC-FACTS-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) PF-045.
+- **Class / severity:** Verified editorial-control inconsistency / P2.
+- **Evidence:** The human-review pack instructs reviewers to preserve “M-PESA Buy Goods”, merchant FELIX LWOVA and Till 3511456. The controlling NAKEBUSEN payment record and website PF-045 approve the merchant name and Till but explicitly prohibit “Buy Goods” in customer-facing copy. The payment sticker may contain provider wording; that does not authorise reproducing it in public copy.
+- **Finding:** A translation reviewer could preserve wording that the commercial authority expressly excludes from customer-facing publication.
+- **Dependency:** Translation editorial pack and route-level copy review; no change to payment destination or transaction process.
+- **Remediation:** Correct the reviewer instruction to preserve merchant FELIX LWOVA and Till 3511456 while explicitly prohibiting “Buy Goods” in customer-facing copy. Focused correction is proposed in [Website PR #434](https://github.com/donfelohke/donfelohke.github.io/pull/434).
+- **Acceptance:** Reviewer pack, translation governance and NAKEBUSEN payment authority agree on exact customer-facing payment terminology; no draft or published route reintroduces the prohibited label.
+  
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
