@@ -10,6 +10,8 @@ Start with the [FELOH Canonical Authority & Supersession Register](FELOH-CANONIC
 
 **Knowledge freedom & Independent Works (draft, 30 December 2026):** [FELOH Knowledge Freedom & Independent Works Programme — Framework and Six Subject-Division Outlines](FELOH-KNOWLEDGE-FREEDOM-AND-INDEPENDENT-WORKS-PROGRAMME-2026-12-30.md) — six principles, six divisions, rights and remuneration doctrine, digital sovereignty, collective economy, preservation, evidence controls and the mandatory dual-independence test. **RESEARCH / PROPOSED; not ratified.** The LIBRESOURCE name remains uncleared; no repository creation or rename is authorised by this document.
 
+**GNU philosophy & African digital sovereignty (research dossier, 30 December 2026):** [GNU Philosophy & African Digital Sovereignty — Research Dossier](GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md) — source-led analysis of the four freedoms, African digital sovereignty, Kenya public-code policy and DPGA commitments, indigenous data governance, critical limits, and the practical learning pathway. Supporting dossier for the Knowledge Freedom programme; not a separate institutional programme.
+
 **Application records:** [Portfolio Application & Completeness Audit](FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) · [Subject Review Record Template](FELOH-SUBJECT-REVIEW-RECORD-TEMPLATE-2026-12-30.md) · [Source-to-Claim Research Practicum](subjects/SOURCE-TO-CLAIM-RESEARCH-PRACTICUM-2026-12-30.md).
 
 ## Canonical identity
