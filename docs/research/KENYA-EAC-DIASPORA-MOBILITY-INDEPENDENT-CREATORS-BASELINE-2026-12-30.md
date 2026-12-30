@@ -1,7 +1,7 @@
 # Kenya & EAC Mobility, Diaspora and Independent-Works Legal Baseline
 
 **Date:** 30 December 2026  
-**Parent programme:** [Collective Sovereignty — Integrated Research & Institution-Building Programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md)  
+**Parent programme:** [Collective Sovereignty — Integrated Research & Institution-Building Programme](../COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md)  
 **Status:** INITIAL OFFICIAL-SOURCE BASELINE / COUNTRY VERIFICATION INCOMPLETE  
 **Scope:** Kenya-first baseline; EAC Partner State comparative matrix; continental 55-state research protocol  
 **Not legal advice:** This is a research map, not an immigration decision, legal opinion, permit eligibility determination or statement that a proposed visa category exists.
