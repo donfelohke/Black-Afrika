@@ -39,15 +39,11 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 
 **One FELOH ecosystem · one founder identity · distinct practices · shared authority.**
 
-Black-Afrika researches, recovers and documents Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity—from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru. The FELOH Corpus is the shared source of record for identity, terminology, governance, research methods, evidence, provenance and cross-project navigation, housed in this repository alongside the Afrika research programme. Specialist repositories remain authoritative for their own engineering, creative work, business operations and assets. This repository connects those records; it does not duplicate or replace specialist ownership.
-
 **Founder and author:** F3L0H · [@donfelohke](https://github.com/donfelohke)  
 **Public entry:** [donfelohke.github.io](https://donfelohke.github.io/) · [GitHub portfolio](https://github.com/donfelohke?tab=repositories)
 
 
 ## Canonical domain categories & statements · owner-supplied verbatim
-
-These are the canonical domain definitions for the four specialist practice repositories. Preserve category labels and statements exactly wherever those domains are described. They are distinct from GitHub About descriptions.
 
 ### 02 · WARENA-Digital
 **Category:** Engineering & Technology  
@@ -65,16 +61,6 @@ These are the canonical domain definitions for the four specialist practice repo
 **Category:** Commercial & Cultural Expression  
 **Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
 
-## Communication and editorial governance
-
-**SHOW, DON'T TELL — OWNER-APPROVED WORKING STANDARD · 29 DECEMBER 2026.** The consolidated [FELOH Communication & Production System](standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs six production disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy—across all eight repositories. Copy Research / Researchcopy is the cross-cutting evidence discipline informing all six; it is not a seventh production channel. Apply it immediately while retaining specialist authority, evidence grades and separate formal institutional ratification.
-
-**Canonical standards location:** [communication standards index](standards/communication/README.md)
-
-- [**FELOH Communication & Design Doctrine**](standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) — principle and design foundation for the six production disciplines.
-- [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — historical public editorial baseline, retained for provenance.
-- [Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed Diátaxis-informed technical writing, reproducible examples and case-study guidance; proposal status retained.
-
 ## Progressive Knowledge Architecture · 30 December 2026
 
 **Formal design requirement.** The programme moves from a collection of repositories and discovery pages to an integrated system of knowledge, practice, competence, independent production and institutional continuity.
@@ -85,18 +71,27 @@ These are the canonical domain definitions for the four specialist practice repo
 
 Reading without doing is insufficient. Doing without understanding is fragile. Specialist authority and the commercial boundary (ONLY NAKEBUSEN TRANSACTS) are unchanged.
 
+## Beauty Programme · 30 December 2026
+
+**Priority subject domain.** Beauty is structured as a professional education, enterprise and industry-development programme: craft, care, culture and enterprise — from personal care and technical skill to professional practice, independent businesses and industry ownership.
+
+- [**FELOH Beauty Programme — Complete Subject Architecture**](docs/FELOH-BEAUTY-PROGRAMME-COMPLETE-SUBJECT-ARCHITECTURE-2026-12-30.md) — twelve divisions, eight portfolios, African beauty value chain, success measures and FELOH institutional positioning.
+- **NAKEBUSEN** is the practical case study for loc care, professional services and commercial expression. It remains the sole commercial transaction authority; service catalogue and prices are unchanged.
+
+No FELOH-issued beauty credentials or institutions are claimed. Medical aesthetics remain outside scope.
+
 ## Public platform
 
-[FELOH public website](https://donfelohke.github.io/) is the primary audience-facing front door for the FELOH ecosystem. This Corpus remains the shared source of record for identity, terminology, governance, evidence, provenance and cross-project navigation; it is not the public website's content-management system and does not replace specialist repositories.
+[FELOH public website](https://donfelohke.github.io/) is the primary audience-facing front door. This Corpus remains the shared source of record for identity, terminology, governance, evidence and cross-project navigation.
 
 ## Start here
 
-- [**FELOH Progressive Knowledge Architecture · 30 December 2026**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md) — formal design requirement for the integrated system of knowledge, practice, competence, independent production and institutional continuity.
-- [**Implementation Register**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md) — audit baseline, workstream status and acceptance criteria.
+- [**FELOH Progressive Knowledge Architecture · 30 December 2026**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md) — formal design requirement for the integrated system.
+- [**Implementation Register**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md) — workstream status and acceptance criteria.
+- [**Beauty Programme — Complete Subject Architecture**](docs/FELOH-BEAUTY-PROGRAMME-COMPLETE-SUBJECT-ARCHITECTURE-2026-12-30.md) — priority domain: education, craft, products, culture, enterprise, science, institutions, sustainability.
 - [**Subject Design & Knowledge Progression Standard**](docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — seven elements and four-stage progression.
-- [FELOH Canonical Authority & Supersession Register · 30 December 2026](docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) — current identity, ownership and status vocabulary.
-- [FELOH Portfolio Documentation Reconciliation · 29 December 2026](docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md) — live eight-repository README review. **PARTIALLY VERIFIED; not a completion certificate.**
-- [Documentation index](docs/README.md) — detailed navigation, current workstreams and specialist destinations.
+- [FELOH Canonical Authority & Supersession Register · 30 December 2026](docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) — identity, ownership and status vocabulary.
+- [Documentation index](docs/README.md) — detailed navigation.
 
 ## Practice architecture
 
@@ -106,7 +101,7 @@ Reading without doing is insufficient. Doing without understanding is fragile. S
 | **GRIT** | **WARENA** | Libre-first systems engineering and infrastructure | [WARENA](https://github.com/donfelohke/WARENA-Digital) |
 | **GLORY** | **GENJE / GENJENESS** | Creative authorship, sound and movement | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) |
 
-**FELOH** is the human author and founder, not an additional practice domain. **IKAI** is reflective-computing research. **Gallery** is asset governance.
+**FELOH** is the human author and founder. **IKAI** is reflective-computing research. **Gallery** is asset governance.
 
 **NAKEBUSEN · Powered by WARENA**  
 **GRACE · GRIT · GLORY · GENJE ZA WARENA**  
@@ -119,7 +114,7 @@ Reading without doing is insufficient. Doing without understanding is fragile. S
 ## Governance and assurance
 
 - [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md).
-- [Evidence and Editorial Standards](EVIDENCE-AND-EDITORIAL-STANDARDS.md) · [Evidence and Provenance Method](EVIDENCE-AND-PROVENANCE-METHOD.md).
+- [Evidence and Editorial Standards](EVIDENCE-AND-EDITORIAL-STANDARDS.md).
 
 ## Repository ownership
 
