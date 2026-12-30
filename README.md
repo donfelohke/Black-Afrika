@@ -22,7 +22,7 @@ The civilian, peaceful research programme covers Earth observation, satellite in
 - [IKAI space-data research protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/research/AFRICAN-CIVILIAN-SPACE-DATA-RESEARCH-PROTOCOL-2026-12-30.md)
 - [GENJE science communication practice](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/AFRICAN-CIVILIAN-SPACE-SCIENCE-COMMUNICATION-PRACTICE-2026-12-30.md)
 
-**Status:** Programme architecture approved; initial source-backed baseline started. Specialist research contributions are merged in WARENA-Digital, IKAI-Reflective-Computing and GENJE-Digital-Natives. Continental country census and technical/industrial capability verification remain incomplete. These repository changes establish research plans and safeguards, not deployed aerospace capabilities.
+**Status:** Programme architecture approved. The initial research baseline is published with an AU 55-member coverage register, nine initial national institution profiles and a preliminary Kenya profile. The continental capability census, detailed country assessments, asset verification and technical/industrial depth research remain in progress. Specialist engineering, experimentation and creative-communication contributions are merged in WARENA-Digital, IKAI-Reflective-Computing and GENJE-Digital-Natives. No deployed aerospace capability is implied.
 
 
 
