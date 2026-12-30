@@ -55,6 +55,8 @@ The programme has eight connected pillars. These are programme workstreams, not 
 
 **Integration rule:** Existing dossier IDs, topic IDs, evidence registers and specialist repositories remain authoritative. This programme adds a coordination layer; it does not mint a new C-, D- or T-ID. In particular, it extends rather than duplicates C-10, C-11, C-19, D-57 and D-61.
 
+**Scientific and technical capability companion:** the [SUDO SCIENCE programme](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) develops the federated curriculum, research methods, engineering practice and practical capability needed to advance the programme's energy, resource, industrial and technological workstreams. It is a learning and capability framework, not a separate legal institution or accreditation authority.
+
 ## 3. Pillar I — Collective Economy & Ownership
 
 ### 3.1 Comparative political economy
