@@ -202,6 +202,7 @@ jobs:
         with:
           args: >-
             --offline --verbose --no-progress
+            --root-dir repositories/donfelohke.github.io
             --config repositories/Black-Afrika/lychee.toml
             './repositories/Black-Afrika/**/*.md' './repositories/Black-Afrika/**/*.html' './repositories/Black-Afrika/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.md' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.html' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.org' './repositories/WARENA-Digital/**/*.md' './repositories/WARENA-Digital/**/*.html' './repositories/WARENA-Digital/**/*.org' './repositories/GENJE-Digital-Natives/**/*.md' './repositories/GENJE-Digital-Natives/**/*.html' './repositories/GENJE-Digital-Natives/**/*.org' './repositories/IKAI-Reflective-Computing/**/*.md' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
           fail: true
