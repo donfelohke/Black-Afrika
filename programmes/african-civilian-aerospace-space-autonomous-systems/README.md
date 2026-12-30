@@ -1,7 +1,7 @@
 # African Civilian Aerospace, Space & Autonomous Systems Programme
 
 **Canonical authority:** Black-Afrika / FELOH Corpus  
-**Status:** APPROVED PROGRAMME ARCHITECTURE; RESEARCH BASELINE NOT YET COMPLETED  
+**Status:** APPROVED PROGRAMME ARCHITECTURE; INITIAL SOURCE-BACKED BASELINE PUBLISHED; CONTINENTAL ASSESSMENT IN PROGRESS  
 **Date:** 30 December 2026  
 **Mandate:** Civilian, peaceful, public-interest research and industrial development.
 
