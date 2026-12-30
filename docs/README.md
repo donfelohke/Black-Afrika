@@ -506,3 +506,14 @@ The files above port the unique substantive additions from the earlier Before Af
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
+
+
+## Energy & Data Self-Determination Programme
+
+- [Programme package index](../programmes/energy-data-self-determination/README.md)
+- [Integrated 16-pillar architecture](programmes/ENERGY-DATA-SELF-DETERMINATION-ARCHITECTURE-AND-PILLAR-REGISTER.md)
+- [Work packages and roadmap](programmes/ENERGY-DATA-SELF-DETERMINATION-WORK-PACKAGES-AND-ROADMAP.md)
+- [Governance and assurance](programmes/ENERGY-DATA-SELF-DETERMINATION-GOVERNANCE-AND-ASSURANCE.md)
+- [Monitoring, evaluation and learning](programmes/ENERGY-DATA-SELF-DETERMINATION-MEL-FRAMEWORK.md)
+- [Risk and safeguards](programmes/ENERGY-DATA-SELF-DETERMINATION-RISK-AND-SAFEGUARDS-REGISTER.md)
+- [Standards and licensing](programmes/ENERGY-DATA-SELF-DETERMINATION-STANDARDS-AND-LICENSING.md)
