@@ -1137,3 +1137,24 @@ These claims establish a Kenya/EAC research baseline only. They do not amount to
 - **Source:** SRC-SUDO-20261230-005.
 - **Editorial status:** VERIFIED AT OCW LANDING-PAGE LEVEL.
 - **Limits:** Availability does not imply that all course materials have identical licences or that all third-party content can be redistributed.
+
+
+## Constitution of Kenya, 2010 — source-screen claims · 30 December 2026
+
+### CLM-KNO-20261230-001 — The Parliament/NCLR reprint has an internal Article 153/154 table-of-contents discrepancy
+- **Claim:** In the Parliament-hosted NCLR PDF, the arrangement of articles lists “153—Secretary to the Cabinet” immediately after “153—Decisions, responsibility and accountability of the Cabinet”; the body labels the Secretary to the Cabinet provision as Article 154. The body therefore distinguishes Articles 153 and 154 while the table-of-contents entry appears misnumbered.
+- **Source:** SRC-KNO-20261230-002.
+- **Editorial status:** VERIFIED AS AN INTERNAL DISCREPANCY IN THE SCREENED PDF.
+- **Limits:** This is a finding about the screened reprint's table of contents, not evidence that the promulgated Constitution itself misnumbers Article 154. Compare against the archival source and Kenya Law edition before transcription; do not silently correct or reproduce the TOC error as constitutional text.
+
+### CLM-KNO-20261230-002 — The Parliament/NCLR PDF includes a distinct subsidiary-legislation section after the constitutional text
+- **Claim:** The screened PDF places a “SUBSIDIARY LEGISLATION” section after the Constitution's schedules, including a promulgation instrument and a Director of Public Prosecutions delegation notice. The appended material must be separated from the Constitution proper during transcription and preservation.
+- **Source:** SRC-KNO-20261230-002.
+- **Editorial status:** VERIFIED AT PDF SOURCE LEVEL.
+- **Limits:** The exact boundary, complete contents and edition-specific pagination require binary inspection. Do not treat appended notices as constitutional articles or schedules.
+
+### CLM-KNO-20261230-003 — The Presidential Library catalogue and linked PDF expose inconsistent page counts
+- **Claim:** The Presidential Library catalogue for KPL-DOC-194 reports 290 pages, while the linked PDF service identifies the PDF as 137 pages.
+- **Source:** SRC-KNO-20261230-001.
+- **Editorial status:** VERIFIED AS A CATALOGUE/PDF-METADATA DISCREPANCY.
+- **Limits:** This does not establish missing content or an incomplete archival record. Inspect the binary, physical/printed pagination and archival catalogue record before drawing conclusions.
