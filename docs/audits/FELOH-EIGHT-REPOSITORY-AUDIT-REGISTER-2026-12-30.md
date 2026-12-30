@@ -1,0 +1,295 @@
+# FELOH Eight-Repository Audit Register
+
+**Register ID:** FELOH-AUDIT-2026-12-30-01  
+**Version:** 0.1 — evidence-backed baseline  
+**Status:** ACTIVE / INCOMPLETE — not a certification or closure report  
+**Audit date:** 30 December 2026  
+**Audit authority:** FELOH Corpus, hosted in Black-Afrika  
+**Scope:** All eight canonical public repositories owned by `donfelohke`  
+**Method:** Read-only source inspection, current-main commit identification, selected policy/document review, and GitHub Actions read-back.  
+**Change discipline:** Remediation must be delivered through focused, reviewable pull requests. Do not merge this register as evidence that its findings are resolved.
+
+## 1. Purpose and interpretation
+
+This register makes audit work traceable to repository paths, observed commits, evidence, severity, dependencies, remediation and measurable acceptance criteria.
+
+Finding classes:
+
+- **Verified defect:** a directly observed contradiction, failure or incorrect implementation.
+- **Control gap:** a necessary assurance, inventory or operating control is not yet evidenced.
+- **Unverified:** the available inspection does not support a conclusion. This is not a defect finding.
+- **Passed check:** a specific automated check passed on the stated commit; it does not imply wider assurance.
+
+Severity:
+
+- **P0 — Critical:** immediate risk of serious harm, disclosure, financial misdirection or unsafe release.
+- **P1 — High:** blocks a release, materially affects rights, privacy, source integrity or core operation.
+- **P2 — Medium:** material governance, maintainability, reproducibility or completeness gap.
+- **P3 — Low:** editorial, discoverability or non-blocking improvement.
+
+No P0 finding is asserted in this baseline. A missing test is not evidence of a failed implementation. A policy is not evidence that a control is deployed.
+
+## 2. Canonical repository snapshot
+
+The following are the latest default-branch commits returned by GitHub commit search during this audit. Findings must be rechecked if the branch head changes before remediation.
+
+| Repository | Responsibility | Observed main SHA |
+|---|---|---|
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | FELOH public website and audience routing | `7a79127e206e9feedf0617514b86ff41c5e2e0d7` |
+| [donfelohke](https://github.com/donfelohke/donfelohke) | F3L0H founder profile and portfolio orientation | `223b9c3bed477f1cda8fb62d5c22a583976d34f6` |
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | Research & Knowledge Preservation; shared FELOH Corpus governance | `758542ac2e74309e179a957bbc5decdc28813702` |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `cd739290d859cc03a66808ad6ee5db4c1449cfbd` |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative Expression | `5eab1f60903bd12cf923d1531a52115ae0031e11` |
+| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research & Experimentation | `381c004c35cfa17511b45970a3d6963639a22675` |
+| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial & Cultural Expression; sole transaction authority | `c282b35b3a86638a9e70f7e8b61122f4167396df` |
+| [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent and publication approval | `d6daf80654a19c5cd05e34e84d6607ef770a8253` |
+
+### 2.1 CI read-back on the observed commits
+
+| Repository | Workflow result observed |
+|---|---|
+| Website | Static site validation: success; GitHub Pages: success |
+| Founder profile | Documentation link validation: success |
+| Black-Afrika | Knowledge base documentation validation: success; ecosystem link integrity run #1003 was pending at read-back |
+| WARENA | Validate repository baseline: success |
+| GENJE | Validate repository baseline: success |
+| IKAI | Validate and build IKAI portal: success |
+| NAKEBUSEN | Validate repository baseline: success |
+| Gallery | Validate Gallery governance baseline: success |
+
+**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #1003 on the snapshot SHA above was still pending. Do not transfer the older success to the newer commit.
+
+## 3. Findings register
+
+### AUD-001 — Refresh current cross-repository link-integrity evidence
+
+- **Repository/path:** [Black-Afrika/.github/workflows/ecosystem-link-integrity.yml](https://github.com/donfelohke/Black-Afrika/blob/main/.github/workflows/ecosystem-link-integrity.yml); cross-repository target set is the eight repositories in §2.
+- **Class / severity:** Control gap / P1 release-evidence dependency.
+- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #1003 on current snapshot `758542ac2e74309e179a957bbc5decdc28813702` was pending at read-back.
+- **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
+- **Dependency:** Workflow #1003 completion and log review.
+- **Remediation:** Read back #1003 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
+- **Acceptance:** Run #1003 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
+
+### AUD-002 — Complete the semantic, provenance and source-claim audit
+
+- **Repository/path:** [Black-Afrika/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md); [Black-Afrika/docs/LICENSING-AND-RIGHTS-MATRIX.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md); [Black-Afrika/docs/README.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/README.md); issue [#229](https://github.com/donfelohke/Black-Afrika/issues/229).
+- **Class / severity:** Control gap / P1.
+- **Evidence:** The authority register explicitly assigns specialist source ownership. Issue #229 remains open and its latest recorded disposition says the full semantic, provenance, source-claim, external-link, workflow, runtime/security and reproducibility review is incomplete.
+- **Finding:** The current source-of-truth model is documented, but the full file-by-file review has not been completed.
+- **Dependency:** A fresh tracked-file inventory for each of the eight observed main SHAs; source-register and programme indexes; domain-owner review where claims concern specialist facts.
+- **Remediation:** Inventory every tracked file; classify by artefact type, authority, maturity and rights class; inspect substantive claims against primary sources; identify duplicates, stale copies and supersession; preserve historical records; log each unresolved item here or in a linked finding record.
+- **Acceptance:** Every tracked path has an audit disposition; every substantive research claim sampled has source, date, evidence class and limitation; every discrepancy has an owner, dependency and measurable closure test; issue #229 is closed only after review evidence is linked.
+
+### AUD-003 — Verify licence application at artefact level
+
+- **Repository/path:** [Black-Afrika/docs/LICENSING-AND-RIGHTS-MATRIX.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md); [Black-Afrika/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md); `LICENSING.md` and `LICENSE` in Black-Afrika, WARENA, GENJE, IKAI and NAKEBUSEN; Gallery asset manifest and policy.
+- **Class / severity:** Control gap / P1 before redistribution of affected artefacts.
+- **Evidence:** The shared matrix correctly distinguishes software, substantial documentation, third-party dependencies, datasets, models, hardware, creative works and cultural knowledge. The five practice repositories have local licensing guidance. Root `LICENSE` files are GPL Version 3 texts; local `LICENSING.md` files state `GPL-3.0-only` for controlled first-party software and `GFDL-1.3-or-later` for qualifying substantial documentation.
+- **Finding:** The policy architecture is present. A complete artefact-level inventory, rights-holder authority check, SPDX metadata/header review and third-party compatibility review has not been evidenced across all tracked files. No claim is made that all files are incorrectly licensed.
+- **Dependency:** Tracked-file inventory; dependency manifests and lockfiles; Gallery asset records; source and rights-holder provenance.
+- **Remediation:** Produce a per-file or per-directory rights ledger for software, documentation, dependencies, data, model artefacts, hardware, media, trademarks and cultural materials. Preserve upstream notices. Record exceptions and unknown rights; quarantine unknown material from redistribution.
+- **Acceptance:** Every distributed artefact has an identified rights basis and authority; software identifiers match the adopted decision; qualifying documentation has explicit notices; third-party terms are compatible; unknown or restricted items are excluded from release.
+
+### AUD-004 — Reconcile IKAI AI-assistance licensing wording with current policy
+
+- **Repository/path:** [IKAI/AI-ASSISTED-DEVELOPMENT.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/AI-ASSISTED-DEVELOPMENT.md); [IKAI/LICENSING.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/LICENSING.md); [shared FELOH copyleft policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md).
+- **Class / severity:** Verified wording inconsistency / P2.
+- **Evidence:** The IKAI AI-assistance document says the root GPL-3 grant covers original software and documentation released under it. Current local licensing guidance and the 30 December shared policy distinguish GPL software from substantial documentation under GFDL and separately governed research/media artefacts. The AI-assistance document labels itself a proposed research policy.
+- **Finding:** The older broad sentence can be read as collapsing the newer software/documentation distinction.
+- **Dependency:** Rights-holder review of the intended treatment of the existing document and any earlier documentation grants. Focused wording correction is proposed in [IKAI PR #118](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/118); its portal validation/build passed on the PR head.
+- **Remediation:** Clarify that the root GPL text applies only to works actually released under that grant; distinguish software/code examples, documentation, datasets, participant material and third-party works. Do not retroactively relicense existing contributions.
+- **Acceptance:** IKAI AI-assistance guidance, local `LICENSING.md` and shared policy use compatible work-class language; the PR records the reviewed licence decision and preserves existing grants.
+
+### AUD-005 — Evidence IKAI privacy controls in an implementation, not policy alone
+
+- **Repository/path:** [IKAI/docs/privacy-model.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/privacy-model.md); [IKAI/SECURITY.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/SECURITY.md); [IKAI/GOVERNANCE.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/GOVERNANCE.md).
+- **Class / severity:** Control gap / P1 before any participant-data study or deployment.
+- **Evidence:** The privacy model requires purpose, authority, data inventory, processing location, access, persistence, export/correction and deletion records. It explicitly states that a policy document alone is not an implementation audit. The current tree contains `.github/workflows/validate.yml` and a static Jekyll portal build, but no dedicated functional test suite for prototype data flows. Security guidance says the repository does not assert automated scanning or branch protection.
+- **Finding:** Privacy principles and required controls are documented; operational data-flow and test evidence for each actual prototype/study has not been established by this audit.
+- **Dependency:** Inventory of implemented prototypes and their hardware/software revisions; `docs/privacy-model.md`; `docs/IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md`; any real data flows. Use synthetic data for validation where possible.
+- **Remediation:** For each prototype, produce a data-flow diagram and threat model; test consent/withdrawal, capture-off, local-only operation, access, retention, export and deletion; document logs and failure states. Do not collect participant data until the relevant safeguards are approved and tested.
+- **Acceptance:** Every active prototype has a named version, test report and data-flow record; tests demonstrate the declared controls; no diagnostic, scoring, face-identification, covert-monitoring or undisclosed cloud behaviour is introduced.
+
+### AUD-006 — Refresh Gallery asset intake and approval state
+
+- **Repository/path:** [Gallery/ASSET-MANIFEST.md](https://github.com/donfelohke/Gallery/blob/main/ASSET-MANIFEST.md); [Gallery/CURATION-QUEUE.md](https://github.com/donfelohke/Gallery/blob/main/CURATION-QUEUE.md); [Gallery/ASSET-APPROVAL-WORKFLOW.md](https://github.com/donfelohke/Gallery/blob/main/ASSET-APPROVAL-WORKFLOW.md).
+- **Class / severity:** Control-readiness gap / P2; P1 for any proposed public asset lacking clearance.
+- **Evidence:** The manifest states intake is in progress, says it does not approve assets for public release, and records its last review as 6 December 2026. It labels entries as candidate intake and says original bytes, provenance, rights and human review are required. The curation queue is recommendation-only and dated 31 October 2026. The asset-approval workflow labels itself proposed.
+- **Finding:** The controls are conceptually sound, but the manifest and queue need a current reconciliation and the proposed workflow needs an explicit operational adoption decision. No asset is presumed cleared.
+- **Dependency:** Original asset files, creator/source records, licences or written permissions, identifiable-person consent and channel-specific publication purpose.
+- **Remediation:** Reconcile candidate entries against actual repository bytes; migrate admitted assets to the canonical lifecycle/rights/publication state model; record checksum and provenance; retain unresolved candidates as proposed or restricted; approve only named derivatives for named channels.
+- **Acceptance:** Every admitted asset has a unique ID, repository path, integrity record, creator/source, rights basis, consent status, intended use, reviewer, decision date and channel conditions; no unapproved asset is linked from a public surface.
+
+### AUD-007 — Verify WARENA reproducibility and operational claims against executable evidence
+
+- **Repository/path:** [WARENA/README.md](https://github.com/donfelohke/WARENA-Digital/blob/main/README.md); [WARENA/docs/PROJECT-OVERVIEW-2026-12-29.md](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/PROJECT-OVERVIEW-2026-12-29.md); [WARENA/CONTRIBUTING.md](https://github.com/donfelohke/WARENA-Digital/blob/main/CONTRIBUTING.md); [WARENA/GOVERNANCE.md](https://github.com/donfelohke/WARENA-Digital/blob/main/GOVERNANCE.md).
+- **Class / severity:** Control gap / P2.
+- **Evidence:** WARENA governance and contribution guidance require exact assumptions, commands, observed results, rollback/recovery and reproducibility evidence. The observed current workflow is named `Validate repository baseline` and passed; the workflow name/result alone does not establish a reproducible system build or operational deployment.
+- **Finding:** The repository has a reproducibility plan, a proposal-stage environment runbook, and a passing test for one read-only historical archive-audit utility. The audit has not yet tied any claimed deployed host/system environment to a clean-build record, pinned inputs, command transcript and independent rerun.
+- **Dependency:** Full WARENA tracked-file inventory; `docs/reproducibility-plan.md`; `docs/reproducible-environment-runbook.md`; `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py`; declared Guix/Nix manifests, scripts and hardware assumptions where present.
+- **Remediation:** Create or refresh reproducibility records for each executable artefact; pin upstream inputs and tool versions; document hardware and network assumptions; perform clean build/rebuild or explicitly classify the item as research/design only.
+- **Acceptance:** Each claimed reproducible artefact has a commit-pinned recipe, dependency closure, environment, commands, exit status, output hashes where useful, and a second clean run or documented reason it cannot be reproduced.
+
+### AUD-008 — Verify GENJE work-level authorship, media rights and release records
+
+- **Repository/path:** [GENJE/README.md](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/README.md); [GENJE/LICENSING.md](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/LICENSING.md); [GENJE/CONTRIBUTING.md](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/CONTRIBUTING.md); [GENJE/GOVERNANCE.md](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/GOVERNANCE.md).
+- **Class / severity:** Control gap / P2; P1 before public release of uncleared media.
+- **Evidence:** Local guidance requires authorship, collaborators, credits, source assets, licensing, consent, privacy and release maturity. The root licensing guidance expressly separates music, samples, performance, choreography and audiovisual assets from software licences.
+- **Finding:** The required rules are documented. A complete work-by-work rights, collaborator and publication-state reconciliation has not been evidenced in this audit. This is not a finding that a particular work is infringing.
+- **Dependency:** Inventory of actual creative works and embedded third-party media; contributor and permission records.
+- **Remediation:** Create or verify a per-work release ledger, linked to asset-level Gallery records where applicable. Distinguish research, draft, prototype, live practice, archive and public release.
+- **Acceptance:** Every publicly released work has creator/collaborator credits, provenance, permitted use, consent where needed, third-party terms, attribution and an approved publication state.
+
+### AUD-009 — Cross-check NAKEBUSEN public facts against its controlling service catalogue
+
+- **Repository/path:** [NAKEBUSEN/docs/service-catalogue.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md); [NAKEBUSEN/README.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/README.md); [NAKEBUSEN/GOVERNANCE.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/GOVERNANCE.md); [NAKEBUSEN/SECURITY.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/SECURITY.md).
+- **Class / severity:** Release control / P1 for any public mismatch; no price defect asserted in this baseline.
+- **Evidence:** The service catalogue identifies itself as the controlling record for approved service names, fixed prices, scope and publication conditions. It specifies Retouch & Styling KES 700; Sisterlocs Retie KES 1,500; Artificial Locs Installation KES 3,500, with scope and approval safeguards. The README and governance preserve Eldoret as the sole current operating base and **ONLY NAKEBUSEN TRANSACTS**.
+- **Finding:** Canonical service authority is identifiable. A complete current-public-surface comparison, including all seven website routes, payment details, directions, contact handoffs and archived material, remains to be recorded.
+- **Dependency:** Website source snapshot, current public fetch and owner confirmation for any operational facts that have changed.
+- **Remediation:** Compare every live customer-facing claim with the service catalogue and payment policy. Keep enquiry distinct from appointment confirmation; preserve price/scope safeguards and the sole transaction boundary.
+- **Acceptance:** All public service names, prices, scopes, payment recipient details, location and contact routes match the current specialist authority; no unsupported service, booking or availability promise remains.
+
+### AUD-010 — Confirm founder profile and account-level presentation
+
+- **Repository/path:** [Profile README.md](https://github.com/donfelohke/donfelohke/blob/main/README.md); [Profile CONTRIBUTING.md](https://github.com/donfelohke/donfelohke/blob/main/CONTRIBUTING.md); account-level About, pinned repositories, topics and security settings.
+- **Class / severity:** Coverage gap / P2.
+- **Evidence:** Profile README and contribution guidance establish the founder identity and require the profile to route to specialist sources rather than replace them. Documentation link validation passed on observed main commit `223b9c3bed477f1cda8fb62d5c22a583976d34f6`.
+- **Finding:** Repository content was inspected; account-level metadata, pinned repository order and security settings were not accessible through this content review.
+- **Dependency:** Authorized account-level read access or owner-provided screenshots/export of About, pins, topics and security settings.
+- **Remediation:** Review description, website URL, pinned repository order, topics and security controls; compare each to the canonical repository register. Do not claim settings are enabled without direct read-back.
+- **Acceptance:** Account-level settings are recorded with date and evidence; pins route to the intended eight-repository architecture; no stale or non-canonical repository destination remains.
+
+### AUD-011 — Complete website source acceptance, then run browser release gates
+
+- **Repository/path:** [Website/docs/RELEASE-CHECKLIST.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/RELEASE-CHECKLIST.md); [Website/docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md); issues [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and [#391](https://github.com/donfelohke/donfelohke.github.io/issues/391).
+- **Class / severity:** Release gate / P1.
+- **Evidence:** Static site validation and GitHub Pages workflow passed on observed commit `7a79127e206e9feedf0617514b86ff41c5e2e0d7`. Issue #187 remains the real-browser/deployed-page acceptance gate; issue #391 records six secondary routes awaiting EN/SW parity and human Kiswahili review.
+- **Finding:** Automated source/build/deploy evidence is positive. Browser/device/accessibility acceptance and full bilingual parity remain unverified/outstanding.
+- **Dependency:** Tranches A–D, current deployed SHA, real browser/device and human Kiswahili review.
+- **Remediation:** After A–D, execute the full #187 viewport, keyboard, screen-reader, focus, contrast, zoom, reduced-motion, CTA and live-route matrix; complete all six secondary translations and human editorial review under #391.
+- **Acceptance:** Browser report identifies deployed SHA, routes, devices, viewport sizes, assistive technologies, results and defects; Kiswahili review is signed off; all critical and high defects are fixed and re-tested before closing the release gate.
+
+### AUD-012 — Establish enforceable main-branch review and status-check controls
+
+- **Repository/path:** `main` branch settings and repository rulesets for all eight repositories; current visible rulesets are [Website protect-main](https://github.com/donfelohke/donfelohke.github.io/rules/25816590) and [Black-Afrika protect-main](https://github.com/donfelohke/Black-Afrika/rules/25816591).
+- **Class / severity:** Governance/security control gap / P1 for repositories publishing production-facing or rights-sensitive changes; P2 for the remaining documentation-only repositories.
+- **Evidence:** GitHub branch metadata reports `protected=true` only for Website and Black-Afrika. Founder profile, WARENA, GENJE, IKAI, NAKEBUSEN and Gallery report `protected=false`; their repository rulesets endpoint returned an empty list. The two active rulesets enforce only `deletion` and `non_fast_forward`, and both grant repository-role bypass mode `always`. No required PR review or status-check rule appears in the visible ruleset definitions. The branch-protection detail endpoint returned HTTP 403 for Website and Black-Afrika, so legacy protection details could not be independently verified.
+- **Finding:** Six default branches have no visible active repository ruleset; the two existing rulesets protect against deletion and force-push but do not enforce the review/CI gates described in repository contribution guidance.
+- **Dependency:** Owner/admin decision on required review count, status checks, emergency bypass policy and treatment of repositories where the workflow is documentation-only. The connected integration did not provide branch-protection administration access.
+- **Remediation:** Design one consistent main-branch protection baseline. Require pull requests for substantive changes; require the repository's relevant validation workflows; block force-push and deletion; restrict bypass to a documented emergency role/process; record any justified repository-specific exception. Do not enable required checks until their exact check names and successful branch runs are verified.
+- **Acceptance:** All eight main branches have an active, readable ruleset or an explicitly approved exception; rules require PR review and the correct passing checks; bypass is restricted and documented; a test PR demonstrates that direct push or missing checks cannot bypass the intended gate; settings are re-read after application.
+
+### AUD-013 — Add explicit SPDX identifiers to first-party Python source modules
+
+- **Repository/path:** Website `tests/test_design_and_integrity.py`, `tests/test_pages.py`, `tests/test_site.py`; WARENA `tests/test_maverik_source_audit.py`, `prototypes/maverik-historical/tools/maverik-source-audit.py`.
+- **Class / severity:** Verified source-header omission against the adopted policy / P2.
+- **Evidence:** Direct inspection of all five Python files found no `SPDX-License-Identifier` header. Their repository `LICENSING.md` guidance identifies controlled first-party software as `GPL-3.0-only`. The shared policy calls for exact SPDX identifiers in source headers where applicable.
+- **Finding:** These five first-party Python source/test files lack the explicit source-level identifier. No runtime or licence-grant defect is asserted; the root GPL text and local licensing guidance remain present.
+- **Dependency:** Confirm the files remain first-party and controlled by the licensor; preserve executable shebangs as line one.
+- **Remediation:** Add `SPDX-License-Identifier: GPL-3.0-only` immediately after each Python shebang in focused PRs. Keep code behavior unchanged.
+- **Acceptance:** [Website PR #431](https://github.com/donfelohke/donfelohke.github.io/pull/431) passes static validation, site checks and Pages build (deploy correctly skipped on PR); [WARENA PR #153](https://github.com/donfelohke/WARENA-Digital/pull/153) passes repository baseline and the standard-library regression suite; headers are verified on the final PR heads.
+
+## 4. Repository-by-repository coverage ledger
+
+A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,080 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
+
+| Repository | Tracked files | Workflow definitions | Test files / executable validation | Current disposition |
+|---|---:|---|---|---|
+| Website | 176 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
+| Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
+| Black-Afrika | 417 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1003 pending at read-back; PR run #988 passed local checks, external URL audit skipped |
+| WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
+| GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
+| IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 open; privacy implementation evidence open |
+| NAKEBUSEN | 76 | `.github/workflows/validate.yml` | Service-catalogue, price, payment-boundary and required-document assertions; no separate test directory | Baseline validation passed; public facts reconciliation still required |
+| Gallery | 38 | `.github/workflows/validate.yml` | Asset-manifest and governance assertions; no separate test directory | Governance baseline passed; intake refresh and operational approval-state review open |
+
+### 4.1 Main-branch protection read-back
+
+GitHub branch metadata and repository rulesets were inspected for all eight repositories.
+
+| Repository | `main` protected flag | Active repository ruleset |
+|---|---|---|
+| Website | true | `protect-main` — active |
+| Founder profile | false | None returned |
+| Black-Afrika | true | `protect-main` — active |
+| WARENA | false | None returned |
+| GENJE | false | None returned |
+| IKAI | false | None returned |
+| NAKEBUSEN | false | None returned |
+| Gallery | false | None returned |
+
+The two visible rulesets (Website and Black-Afrika) enforce only branch deletion and non-fast-forward prevention. Both allow repository-role bypass with mode `always`. No required pull-request review or required status-check rule was present in the returned ruleset definitions. The branch-protection detail endpoint returned HTTP 403 for the protected branches, so any additional legacy protection settings could not be independently read through this connection.
+
+### 4.2 Coverage limitation
+
+The **tracked-file inventory is complete for the eight default-branch tree snapshots** (1,080 files; no tree response was truncated). The semantic review is not complete: not every Markdown claim, code path, workflow step, dependency, binary/asset right, generated artifact, external source or repository setting has been examined. The inventory establishes the file universe; it does not certify the contents. The account-level settings and protected-branch detail endpoints remain partially inaccessible.
+
+## 5. Tranche plan and exit criteria
+
+### Tranche A — Cross-repository integrity
+1. Complete current Black-Afrika run #1003 and review logs.
+2. Confirm all eight canonical repository checkouts and local routes.
+3. Record external URL results and classify intentional archive/historical references.
+4. Fix only verified broken current destinations in focused PRs.
+
+**Exit:** current-main link-integrity workflow passes with exact SHA and run evidence.
+
+### Tranche B — Semantic and source audit
+1. Generate fresh tracked-file inventories for all eight repositories.
+2. Classify each path: source, policy, research, data, code, asset, generated, archive or operational record.
+3. Review claims, citations, evidence labels, maturity, supersession and specialist ownership.
+4. Record findings by path, line/section where stable, source and owner.
+
+**Exit:** every tracked path has a disposition; material claims have traceable evidence or an explicit unknown/limitation.
+
+### Tranche C — Rights, security and provenance
+1. Complete the artefact-level rights ledger across all repositories.
+2. Review dependencies, licences, notices, provenance and redistribution rights.
+3. Check security policies against actual GitHub settings and workflow configuration where access permits.
+4. Inspect Gallery candidate/admitted asset states and creative work rights.
+5. Check IKAI privacy and participant-data controls against actual implementations.
+
+**Exit:** no material release artefact has unknown rights; sensitive-data and security controls are either tested or clearly marked not implemented/not verified; no restricted material is released.
+
+### Tranche D — Reproducibility and implementation claims
+1. Inventory executable artefacts, build systems, scripts, tests, configurations and hardware assumptions.
+2. Distinguish architecture, prototype, tested implementation and live deployment.
+3. Run clean, commit-pinned reproducibility checks where executable artefacts exist.
+4. Record commands, environment, dependencies, output, exit status and logs.
+5. Reconcile README and website claims with implementation evidence.
+
+**Exit:** every material implementation claim is supported by reproducible evidence or downgraded to research/proposal/unknown.
+
+### Website release gates — after Tranches A–D
+Proceed to issues #187 and #391 only after the shared source, rights and implementation review is reconciled. Browser acceptance and Kiswahili review are separate human verification activities and cannot be substituted by CI.
+
+## 6. Audit record requirements
+
+Every new finding or update must include:
+
+- Finding ID and exact repository/path.
+- Observed commit SHA and inspection date.
+- Finding class and severity with rationale.
+- Evidence: direct source, workflow run, command output or review record.
+- Dependency and responsible specialist authority.
+- Remediation proposal and affected surfaces.
+- Measurable acceptance criteria.
+- PR/commit and re-test evidence when resolved.
+- Residual risk or explicit reason for deferral.
+
+A finding may be closed only when the acceptance criteria are demonstrated on the relevant current commit. A merged PR, green documentation workflow or policy statement alone is not sufficient.
+
+## 7. Current disposition
+
+**ACTIVE AUDIT — DO NOT CLOSE.**
+
+- Tranche A: previous link-integrity run #951 passed on an earlier commit; current run #1003 pending at snapshot read-back.
+- Tranche B: incomplete; full tracked-file semantic review remains open.
+- Tranche C: policy baselines exist; artefact-level rights, security settings and implementation privacy checks remain incomplete.
+- Tranche D: baseline workflows pass; executable artefact and clean reproducibility review remains incomplete.
+- Website release gates: #187 and #391 remain open.
+
+This register is an evidence-backed starting point for the next focused PRs. It does not certify legal compliance, security, accessibility, privacy, production readiness or completeness of the portfolio.
