@@ -160,16 +160,19 @@ These programme records are proposals and research work packages. They do not as
 - [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — GPL/GFDL application, contributor authority and migration safeguards.
 
 
-## Kenya · Africa · World research programme — 30 December 2026\n\n- [**Delivery baseline and tranche register**](research/KENYA-AFRICA-WORLD-DELIVERY-BASELINE-2026-12-30.md) — evidence-bounded implementation status, repository/federation boundary, tranche acceptance gates and immediate work queue. Initial baseline; not a completion certificate.\n
+## Kenya · Africa · World research programme — 30 December 2026
 
 - [Programme authority](programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md)
+- [Delivery baseline and tranche register](research/KENYA-AFRICA-WORLD-DELIVERY-BASELINE-2026-12-30.md)
+- [Tranche 0 file-level reconciliation](research/KENYA-AFRICA-WORLD-TRANCHE-0-RECONCILIATION-2026-12-30.md)
+- [CoK 2010 source intake and verification record](research/CONSTITUTION-OF-KENYA-2010-SOURCE-INTAKE-2026-12-30.md)
 - [CoK 2010 verbatim and implementation standard](research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
 - [Kenya bilateral and G2G diplomacy standard](research/KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md)
 - [Africa with itself and Africa with the world](research/AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md)
 - [Registers and metadata](research/KENYA-AFRICA-GLOBAL-RELATIONS-REGISTERS-AND-METADATA.md)
 - [Implementation roadmap](research/KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
 
-This programme extends the existing Kenya geopolitical atlas and World & Africa Today research. It does not create a competing master atlas or duplicate the existing source, claim, country and programme registers.
+The programme extends the existing Kenya geopolitical atlas and World & Africa Today research. It does not create a competing master atlas, topic taxonomy, or duplicate source/claim register. See the reconciliation record for the exact file-level disposition and remaining gates.
 
 
 ## African Knowledge & Civilisation Programme
