@@ -97,3 +97,8 @@ No proposed council, legal personality, accreditation, funding, partnership or c
 - [Kenya National Knowledge Observatory interface](KENYA-OBSERVATORY-INTERFACE.md)
 
 **Programme maxim:** Africa without inferiority. The world without idealisation. Knowledge without intellectual dependency.
+
+
+## Evergreen operating model
+
+**TIMELESS IN KNOWLEDGE. CURRENT IN EVIDENCE. CONTINUOUS IN PRACTICE.** The programme distinguishes enduring foundations, historical records, time-sensitive evidence and future scenarios. Contemporary facts carry dates and review triggers; historical records retain provenance and version history; new evidence can revise interpretations without erasing the record. See the [Timeless Knowledge and Maintenance Standard](TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md).
