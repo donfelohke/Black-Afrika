@@ -262,6 +262,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** Corrected wording is proposed in [Website PR #436](https://github.com/donfelohke/donfelohke.github.io/pull/436). Preserve Akai as the clearest founder-provided word-level gloss; label Ikai/Ekai as reported variants and retain uncertainty.
 - **Acceptance:** PF-040 matches the canonical dictionary and IKAI name note; no active public or internal index describes IKAI as a verified female name or states a settled “home” translation; no linguistic validation is implied.
 
+### AUD-020 — Supersede stale Eldoret location correction in dated operations research
+
+- **Repository/path:** [NAKEBUSEN/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/ELDORET-LOC-CARE-OPERATIONS-AND-REGULATORY-VERIFICATION-2026-11-24.md); current authority: [NAKEBUSEN/docs/service-catalogue.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/service-catalogue.md) and [Malel local-area access directory](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/MALEL-LOCAL-AREA-ACCESS-AND-WALK-IN-DIRECTORY-2026-12-27.md).
+- **Class / severity:** Verified stale-current-facts note / P2; not a confirmed live-site defect.
+- **Evidence:** The dated operations research record's 6 December correction still prescribes “Beside King's Square” and an older map URL, and says not to publish F743+R35. The later owner-supplied 27 December record and current Service Catalogue use F743+R35 · Malel · C39 and a different map pin. The Malel directory states King's Square has a distinct plus code F753+3CJ and that the exact relationship and shop entrance remain unverified.
+- **Finding:** A reader consulting the older correction could use a superseded destination or incorrectly describe King's Square as the immediate location. The newer Service Catalogue is authoritative, but the dated research document lacks an explicit supersession notice.
+- **Dependency:** Owner-supplied destination pin and current Service Catalogue; field verification of the exact entrance remains outstanding.
+- **Remediation:** [NAKEBUSEN PR #113](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/113) adds a dated supersession notice, retains the old correction as history, identifies the current map pin, and preserves the entrance/landmark uncertainty.
+- **Acceptance:** The dated record clearly distinguishes the 6 December historical correction from the 27 December current destination anchor; no current document directs visitors to the retired map URL or states “Beside King's Square” as a verified entrance.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
