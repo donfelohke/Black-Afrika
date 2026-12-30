@@ -14,11 +14,11 @@
 >
 > This addendum supersedes the earlier snapshot where values differ. The eight default-branch trees were re-read at the exact SHAs in §2; all eight responses returned `truncated=false`. The current tracked-file inventory is **1,132 files** (Website 222; Founder profile 33; Black-Afrika 423; WARENA 159; GENJE 72; IKAI 109; NAKEBUSEN 76; Gallery 38). The previous 1,085-file total is superseded.
 >
-> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** is in progress on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`; GitHub now reports the eight-repository link-check job in progress; no final result is inferred. PR link-integrity run **#1018** passed local checkout/link/rendered-route checks on the audit branch, but its external URL audit was skipped. Neither result certifies external URL integrity on current main.
+> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** is in progress on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`; GitHub now reports the eight-repository link-check job in progress; no final result is inferred. PR link-integrity run **#1023** passed local checkout/link/rendered-route checks on the audit branch, but its external URL audit was skipped. Neither result certifies external URL integrity on current main.
 >
 > Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. Website PR #431 remains open with refreshed checks passing; Gallery PR #77 remains open with its governance-baseline check passing. AUD-015 is proposed in Website PR #434; AUD-016 records the static-site architecture gate for the isolated preview. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
 >
-> PR **#317** remains draft and is **14 commits ahead / 0 commits behind** current Black-Afrika main. Branch reconciliation is complete; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
+> PR **#317** remains draft and is **0 commits behind; branch is based on current main** current Black-Afrika main. Branch reconciliation is complete; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
 
 ## 1. Purpose and interpretation
 
@@ -61,7 +61,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 in progress; PR link run #1018 passed local checks; external URL audit skipped on PR |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 in progress; PR link run #1023 passed local checks; external URL audit skipped on PR |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
