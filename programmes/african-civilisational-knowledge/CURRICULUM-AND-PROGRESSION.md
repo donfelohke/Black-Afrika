@@ -41,6 +41,19 @@ Africanfuturism, Afrofuturism and indigenous futurisms; speculative writing, cin
 ### Digital folklore and network cultures
 Memes, viral language, remix, platform-native storytelling and gaming; algorithmic circulation, moderation and platform power; synthetic media, authenticity and consent; community-governed archives.
 
+
+## First research-lab sequence
+
+The first delivery sequence links the curriculum to actual source-backed briefs:
+
+1. **Intellectual inheritance:** contextualise Sankofa and Ma'at, then compare a second tradition without assuming equivalence. Submit a source-led concept comparison.
+2. **Multilingual Kenya:** map a language repertoire, analyse a consented interaction and examine Sheng/Engsh scholarship. Submit a methods-aware discourse note.
+3. **Folklore and oral history:** examine narrative variants, provenance and permission. Submit a contextualised record or a non-public sample protocol.
+4. **Nganya and matatu:** analyse visual design alongside labour, mobility, passenger experience and regulation. Submit a bounded case study.
+5. **African futures:** create multiple scenarios, identify assumptions and distinguish fiction from forecast. Submit a scenario brief and design-fiction artefact.
+
+Use the research laboratory source lists as entry points, not as closed bibliographies. Learners must identify gaps and add sources. No interview or community validation is simulated by a desk exercise.
+
 ## Core learning sequence
 
 1. Orient: choose a bounded question and identify place, people, period, language and subject.
