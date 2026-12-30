@@ -304,3 +304,12 @@ The African Landmass Knowledge Atlas now has three linked bounded records: the [
 The new records reinforce the programme's historical, philosophical, liberation and contemporary sovereignty priorities. They are initial research dossiers, not completed scholarship. The programme must distinguish self-naming from external labels, textual setting from manuscript date, legal independence from substantive liberation, and technological ownership from effective operational capability. Existing programme domains and canonical topic identifiers remain unchanged.
 
 UNESCO's General History of Africa now comprises the completed Volumes I–XI, with Volumes IX–XI announced as completed on 17 October 2025. The new volumes extend coverage to historiography, diasporas and contemporary Global Africa. The source must be assessed chapter by chapter rather than cited as blanket proof for individual claims.
+
+
+## 2026-12-30 — Collective Sovereignty programme integration
+
+The [Collective Sovereignty — Integrated Research & Institution-Building Programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) coordinates existing research on political economy, Black enterprise and capital networks, independent creative works, diaspora mobility, reparations, territorial integrity, strategic security, nuclear policy, energy, resources, technology, democratic institutions and ecological stewardship.
+
+This is an integration architecture, not a thirteenth research domain or replacement taxonomy. It routes work through existing T-01–T-48 and D-49–D-75 authorities, especially C-10, C-11, C-19, D-54, D-57, D-59, D-61, D-62 and D-63. No new canonical identifier is created. The programme distinguishes policy proposal from existing treaty obligation, treaty text from implementation, diaspora participation from immigration status, and strategic deterrence from nuclear-weapons acquisition. The Treaty of Pelindaba remains a binding legal anchor for its parties; nuclear work is confined to lawful peaceful uses, non-proliferation, risk reduction and non-nuclear security analysis.
+
+**Status:** PROPOSED PROGRAMME ARCHITECTURE / INITIAL OFFICIAL-SOURCE INTAKE. Country-level legal review, full instrument acquisition, source/claim expansion and outcome research remain open.
