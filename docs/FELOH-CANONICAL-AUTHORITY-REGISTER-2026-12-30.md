@@ -93,3 +93,22 @@ A merged policy is not proof of execution. Passing CI is not proof of browser be
 
 ## 9. Review
 Review whenever identity, repository ownership, commercial boundaries or source-of-truth assignments change. Amendments must identify affected derivative views and migration steps.
+
+
+## 8. Programme authority routing · African Civilian Aerospace, Space & Autonomous Systems
+
+The **African Civilian Aerospace, Space & Autonomous Systems Programme** is a cross-repository civilian research programme housed under Black-Afrika's Research & Knowledge Preservation practice. It is not a new FELOH practice domain, statutory agency, regulator, military programme or separate commercial entity.
+
+- **Canonical programme charter and evidence:** [Black-Afrika programme entry point](../programmes/african-civilian-aerospace-space-autonomous-systems/README.md).
+- **Continental source register and initial baseline:** [Research baseline](../programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md).
+- **Country coverage:** [AU 55-member register](../programmes/african-civilian-aerospace-space-autonomous-systems/country-coverage-register.md).
+- **Initial institutional profiles:** [National institution profiles](../programmes/african-civilian-aerospace-space-autonomous-systems/initial-national-institution-profiles-2026-12-30.md).
+- **WARENA:** [Engineering contribution](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-CONTRIBUTION-2026-12-30.md) and [engineering research backlog](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-RESEARCH-BACKLOG-2026-12-30.md).
+- **IKAI:** [Experimentation boundary](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/AFRICAN-CIVILIAN-AUTONOMY-EXPERIMENTATION-BOUNDARY-2026-12-30.md) and [space-data research protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/research/AFRICAN-CIVILIAN-SPACE-DATA-RESEARCH-PROTOCOL-2026-12-30.md).
+- **GENJE:** [Science communication practice](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/AFRICAN-CIVILIAN-SPACE-SCIENCE-COMMUNICATION-PRACTICE-2026-12-30.md).
+
+**Authority boundaries:** Black-Afrika owns programme-wide evidence, institutional and country research, and publication. WARENA owns engineering methods and qualification evidence. IKAI owns experimental protocols, privacy and research results. GENJE owns creative authorship and rights-cleared communication. Specialist authority is not transferred by a cross-link.
+
+**Civilian mandate:** Peaceful space science, civil aviation, Earth observation, satellite services, robotics, autonomous systems, education and industrial development. Weapons engineering, missile systems, combat autonomy, targeting, weapon delivery and military drone operations are excluded.
+
+**Maturity rule:** Programme architecture, research baseline, proposal, experiment, prototype, certification, operational service and sustained industrial capability are separate states. A merged document or passing CI is not evidence of real-world capability or deployment.
