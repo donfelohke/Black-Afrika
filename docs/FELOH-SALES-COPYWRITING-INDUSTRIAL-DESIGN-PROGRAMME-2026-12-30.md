@@ -191,3 +191,13 @@ The website remains a discovery and progression interface, not an LMS or a dupli
 - [ ] Update the Corpus implementation register after specialist PRs are reviewed.
 
 **Human authority:** AI may propose structure and draft exercises. The owner and relevant practitioners decide what is adopted, validated, published or used in practice.
+
+
+## 13. Specialist learning deliverables
+
+- [NAKEBUSEN — Sales & Commercial Development Practicum](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/learning/sales-commercial-development-2026-12-30/docs/learning/SALES-AND-COMMERCIAL-DEVELOPMENT-PRACTICUM-2026-12-30.md) — prospecting, cold calling, discovery, conversion, retention and sales ethics.
+- [GENJE — Copywriting & Creative Communication Practicum](https://github.com/donfelohke/GENJE-Digital-Natives/blob/learning/copywriting-practice-2026-12-30/docs/learning/COPYWRITING-AND-CREATIVE-COMMUNICATION-PRACTICUM-2026-12-30.md) — six copy disciplines, research, writing, design integration and assessment.
+- [WARENA — Japanese Industrial & Iconic Design Case Studies](https://github.com/donfelohke/WARENA-Digital/blob/learning/japanese-industrial-design-2026-12-30/docs/case-studies/JAPANESE-INDUSTRIAL-AND-ICONIC-DESIGN-CASE-STUDIES-2026-12-30.md) — Toyota, Kikkoman, Sony Walkman and Naoto Fukasawa.
+- [IKAI — Product & Market Research Methods Practicum](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/learning/product-market-research-2026-12-30/docs/learning/PRODUCT-AND-MARKET-RESEARCH-METHODS-PRACTICUM-2026-12-30.md) — observation, interviews, usability, market sizing and evidence discipline.
+
+These links currently point to proposed PR branches. They become canonical main-branch references only after their respective changes are reviewed and merged.
