@@ -18,6 +18,7 @@ This is a programme architecture and research mandate. It does not establish a s
 - [Initial national institution profiles](initial-national-institution-profiles-2026-12-30.md)
 - [AfSA institutional and continental report audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md)
 - [Initial national space law and regulatory register](INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md)
+- [Supplementary country profiles and governance findings](SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md)
 - [55-country coverage register](country-coverage-register.md)
 - [55-country profile template](country-profile-template.md)
 - [WARENA engineering contribution and qualification boundary](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-CONTRIBUTION-2026-12-30.md)
