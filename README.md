@@ -61,7 +61,9 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 **Category:** Commercial & Cultural Expression  
 **Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
 
-## Progressive Knowledge Architecture · 30 December 2026
+## Progressive Knowledge
+
+- [FELOH Beauty Programme — Curriculum Decomposition & Implementation Plan](docs/FELOH-BEAUTY-PROGRAMME-CURRICULUM-DECOMPOSITION-AND-IMPLEMENTATION-PLAN-2026-12-30.md) — working Hair & Scalp and Loc Craft pathways, evidence gates and practitioner-review backlog. Architecture · 30 December 2026
 
 **Formal design requirement.** The programme moves from a collection of repositories and discovery pages to an integrated system of knowledge, practice, competence, independent production and institutional continuity.
 
