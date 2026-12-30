@@ -124,9 +124,9 @@ These examples demonstrate record separation; they do not replace the detailed s
 | Expression | Record type | Current treatment |
 |---|---|---|
 | GENJE | Authored interpretation + cultural/lexical research | Authored English interpretation: **GREATNESS**. Documented and contextual Sheng uses are a separate research question. |
-| WARENA | Authored interpretation + technical name | Authored English interpretation: **THE POWERFUL**. Technical expansion: **Warena Architecture Re Network/ed Artefact**. This expansion is not the etymology of the Sheng word. |
+| WARENA | Authored interpretation + technical name | Authored English interpretation: **THE POWERFUL**. Current technical expansion: **Warena Advanced Reproducible Extensible Networked Artefact/s** (recursive acronym). The earlier “Warena Architecture Re Network/ed Artefact” expansion is superseded. Neither technical expansion is the etymology of the Sheng word. |
 | GENJE ZA WARENA | Brand / creative expression | Preferred creative identity. Do not assert a literal translation or collapse the separate GENJE and WARENA meanings. |
-| IKAI | Founder-provided proper-name interpretation | Recorded as a Turkana female name meaning **home**, attributed to the founder; independent linguistic/community validation is not claimed unless separately documented. |
+| IKAI | Founder-provided proper-name interpretation | Founder-provided Turkana name context associated with **home / homestead**; *Akai* is the clearest word-level gloss in that account. Do not assume all spelling variants (Ikai/Ekai) are interchangeable or assert a gendered naming rule without stronger community and linguistic validation. Independent validation is not claimed unless separately documented. |
 | NAKEBUSEN | Proper-name / naming research + authored brand expression | Founder-selected Turkana-rooted name associated with beauty. Exact `nakebusen` is attested in contemporary Ng'aturkana text; Ohta (1989) and Kinyua (2020) document related forms. Preserve original spellings and source context; exact morphology, tone, pronunciation and sentence-level gloss remain open. See [canonical name evidence record](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md). |
 
 ## 8. Review and change control

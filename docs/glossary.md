@@ -8,13 +8,13 @@ This glossary records working meanings for terms used across the corpus. A defin
 | NAKEBUSEN | Specialist loc-care enterprise and sole commercial transaction interface. Commercial promise: **Beautiful Roots. Considered Loc Care.** | Cultural/business provenance: Kanamkemer, Lodwar, Turkana County; sole current operating base: Eldoret Town, Uasin Gishu County. Turkana beauty association is supported by historical and contemporary written evidence; exact morphology and pronunciation remain open. |
 | LOCS · CROWN | NAKEBUSEN customer-facing path for loc care, styling and beauty craft. | Service scope, prices, location and availability require current approval. |
 | WARENA · CAPABILITY | Distinct engineering and infrastructure practice providing technical capability and systems architecture. | WARENA is not a second NAKEBUSEN checkout or a public salon-service category. NAKEBUSEN's commercial catalogue remains loc-care focused. |
-| WARENA | **Warena Architecture Re Network/ed Artefact.** Architecture for creating, connecting, reproducing, maintaining and evolving computational artefacts. | Owner-confirmed 2026-11-17. Earlier “Advanced Reproducible Extensible Networked Artefacts” is historical/superseded. **Freedom Is a System.** The technical construction is distinct from the Kenyan Sheng word *warena*. See [name and Sheng context note](warena-name-and-sheng-context-2026-11-17.md). |
+| WARENA | **Warena Advanced Reproducible Extensible Networked Artefact/s.** A recursive acronym for the engineering architecture and system of reproducible, extensible, networked artefacts. | Current founder-confirmed expansion. Preserve **WARENA** in uppercase for the acronym/system layer and **Warena** in grammatical title case. The earlier “Warena Architecture Re Network/ed Artefact” expansion is superseded. Keep the technical acronym distinct from the Kenyan Sheng word *warena*. **Freedom Is a System.** |
 | warena (Sheng) | Recorded Kenyan Sheng usages include fire, formidable energy, and being exceptionally capable; meanings vary by context and speaker. | Vernacular word, not the source/translation of WARENA's technical expansion. Go Sheng proposes a reverse-form relation to *nare*, but the etymology remains provisional. See [name and Sheng context note](warena-name-and-sheng-context-2026-11-17.md). |
 | nare (Sheng) | Recorded Sheng term for fire. | Do not infer a definitive origin from the dictionary entry. |
 | genje (Sheng) | Recorded senses include trouble/problems; popular-culture usage also associates it with a formidable or hardcore crew/quality. | Context-dependent; do not describe a universal or complete semantic replacement. Mbogi Genje's own explanation of its name is separately attributed in the research note. |
 | genjeness | Creative English–Sheng formation used to express a quality, state or presence associated with *genje*. | Authored/pop-cultural usage; not a fixed dictionary definition. |
 | His Genjeness | Honorific/identity expression playing on formal English titles and the creative term *genjeness*. | Personal creative identity expression; do not universalise as a general Sheng honorific. |
-| IKAI | Turkana female name meaning **home**; reflective, embodied and spatial-computing research. | Owner-confirmed 2026-11-17. “Reflective Compute” is a functional descriptor; “a mirror, not a judge” is a metaphor, not a translation. Research, not a released product. See [name record](research-briefs/ikai-name-exploration-2026-11.md). |
+| IKAI | Founder-provided Turkana name context associated with **home / homestead**; reflective, embodied and spatial-computing research. | Akai is the clearest word-level gloss supplied in the founder's account. Do not assume every spelling variant (Ikai/Ekai) is linguistically interchangeable, or assert a gendered naming rule, without stronger community and linguistic validation. “Reflective Compute” is a functional descriptor; “a mirror, not a judge” is a metaphor, not a translation. Research, not a released product. See [name record](research-briefs/ikai-name-exploration-2026-11.md). |
 | GENJE | Cultural and creative practice spanning Genge, livecoding, performance, movement and choreohacking; authored English interpretation: **GREATNESS**. | See [name exploration brief](research-briefs/genje-name-exploration-2026-11.md). Keep this authored interpretation separate from attested Sheng senses and from claims of verified etymology. |
 | GENJE ZA WARENA | Preferred creative identity and collaboration phrase. | Preserve GENJE = authored interpretation GREATNESS and WARENA = authored interpretation THE POWERFUL as distinct meanings; the combined phrase is not a literal translation or separate commercial division. |
 | Don Feloh / Felix Lwova / #HisGenjeness | Human founder, author and creative/technical practitioner identity. | Preserve human authorship and attribution. |
@@ -95,3 +95,40 @@ The following entries provide shared working definitions. They are orientation-l
 - **UNKNOWN** — available evidence is insufficient to classify the claim confidently.
 
 Use **LIVE** for this repository's documentation only when referring to documents that are actually present and committed. Do not infer that all projects or services described by the corpus are live.
+
+## FELOH ecosystem canon · 2026-12-30
+
+These entries record the current shared identity and institutional relationships. They do not replace specialist repositories' authority over their own operational facts, research protocols, implementation records or creative works.
+
+| Term | Working meaning | Boundary or note |
+|---|---|---|
+| GRACE | The NAKEBUSEN pillar: beauty, heritage, loc care, dignity and commercial-cultural expression. | Pillar mapping is fixed: **GRACE = NAKEBUSEN**. |
+| GRIT | The WARENA pillar: engineering, technology, infrastructure, capability and reproducible systems. | Pillar mapping is fixed: **GRIT = WARENA**. |
+| GLORY | The GENJE / GENJE-ness pillar: greatness, creative expression and embodied cultural work. | Pillar mapping is fixed: **GLORY = GENJE / GENJE-ness**. Do not substitute an older identity mapping. |
+| GENJE | Creative practice and founder-authored interpretation **GREATNESS**. | Keep authored interpretation distinct from attested/contextual Sheng senses and unverified etymology. |
+| GENJE-ness / genjeness | Creative English–Sheng expression of a quality, state or presence associated with GENJE. | Creative identity usage, not a fixed dictionary definition. |
+| F3L0H | Stylised founder identity used in digital and portfolio contexts. | Preserve exact spelling and zero; distinguish from the human name and repository slugs. |
+| Feloh | First-person identity form used in founder-authored expression. | Grammatical/creative usage; do not treat as a separate institution. |
+| ROOTED · SOVEREIGN · OPEN | Three-part anchor for heritage, self-determination and openness. | A philosophical signature, not a list of operating divisions. |
+| Black-Afrika | FELOH's Research & Knowledge Preservation practice and host repository for shared FELOH Corpus governance records. | Exact repository: `donfelohke/Black-Afrika`. |
+| FELOH Corpus | Shared governance and knowledge-coordination framework for identity, terminology, evidence, provenance and cross-repository indexes. | Housed within Black-Afrika; **not** a separate `feloh-corpus` repository or alternate project title. |
+| WARENA-Digital | Canonical repository for WARENA engineering and technology. | Exact repository slug; WARENA is the practice identity, not the repository slug. |
+| GENJE-Digital-Natives | Canonical repository for GENJE creative expression. | Exact repository slug; GENJE is the practice identity, not the repository slug. |
+| IKAI-Reflective-Computing | Canonical repository for IKAI research and experimentation. | Exact repository slug; IKAI is the research identity, not the repository slug. |
+| NAKEBUSEN-The-Black-Pearl | Canonical repository for NAKEBUSEN commercial and cultural expression. | Exact repository slug; NAKEBUSEN is the enterprise identity, not the repository slug. |
+| Gallery | Supporting asset-governance repository for provenance, rights, consent, attribution and publication approval. | Not a sixth practice, commercial destination or public asset CDN. |
+| Before Africa | FELOH research programme examining historical foundations, knowledge and inheritances preceding contemporary African conditions. | A programme within the wider research architecture, not a separate repository. |
+| Africa Today | FELOH research programme examining contemporary African realities, institutions, challenges and transformations. | A programme within the wider research architecture, not a separate repository. |
+| Becoming Africa | FELOH research programme examining African futures, transformation, agency and aspirations. | A programme within the wider research architecture, not a separate repository. |
+| ONLY NAKEBUSEN TRANSACTS | Commercial boundary reserving customer transactions, service sales and payment instructions to NAKEBUSEN. | WARENA, IKAI, GENJE, Black-Afrika, FELOH Corpus and Gallery are not alternative checkout or payment destinations. |
+
+## Glossary governance states
+
+These states describe the authority of a term or definition. They are separate from project maturity labels such as LIVE, PROTOTYPE, RESEARCH and CONCEPT.
+
+- **CANONICAL** — approved current wording within its stated scope.
+- **PROPOSED** — suggested wording awaiting owner approval or formal adoption.
+- **UNVERIFIED** — a factual, linguistic, historical or technical claim not yet supported by adequate evidence.
+- **SUPERSEDED** — a former definition or spelling retained for provenance but no longer governing current use.
+
+Do not silently promote a proposed or unverified claim to canonical status. Preserve superseded wording in change history where it explains earlier records. Founder-authored interpretations must remain attributed and must not be presented as independently verified dictionary meanings.
