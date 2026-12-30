@@ -2,7 +2,9 @@
 
 **Status:** Proposed programme charter and implementation baseline; not a ratified legal institution, certified technical standard, or claim of deployed infrastructure.  
 **Stewardship:** FELOH Corpus shared governance; specialist repositories retain authority over their own outputs.  
-**Version:** 1.0 · 30 December 2026
+**Version:** 1.1 · 30 December 2026
+
+**Integrated programme package:** [Architecture and 16-pillar register](programmes/energy-data-self-determination/README.md), [work-package roadmap](docs/programmes/ENERGY-DATA-SELF-DETERMINATION-WORK-PACKAGES-AND-ROADMAP.md), [governance and assurance](docs/programmes/ENERGY-DATA-SELF-DETERMINATION-GOVERNANCE-AND-ASSURANCE.md), [monitoring and evaluation](docs/programmes/ENERGY-DATA-SELF-DETERMINATION-MEL-FRAMEWORK.md), [risk and safeguards](docs/programmes/ENERGY-DATA-SELF-DETERMINATION-RISK-AND-SAFEGUARDS-REGISTER.md), and [standards and licensing](docs/programmes/ENERGY-DATA-SELF-DETERMINATION-STANDARDS-AND-LICENSING.md).
 
 ## 1. Purpose
 
@@ -115,9 +117,9 @@ There is no single blanket licence suitable for every programme output. Apply li
 
 | Work type | Default selection, subject to rights review |
 |---|---|
-| Original software | GPL-3.0-or-later |
-| Network-facing software where network copyleft is intended | AGPL-3.0-or-later |
-| Libraries where weaker copyleft is deliberately justified | LGPL-3.0-or-later |
+| Original software | GPL-3.0-only |
+| Network-facing software where network copyleft is intended | AGPL-3.0-only |
+| Libraries where weaker copyleft is deliberately justified | LGPL-3.0-only |
 | Manuals and technical documentation | GFDL-1.3-or-later, where its terms fit |
 | Research and policy publications | CC-BY-SA-4.0, where rights and third-party content permit |
 | Hardware design documentation | CERN-OHL-S-2.0 for reciprocal sharing; assess CERN-OHL-P-2.0 where permissive reuse is intended |
@@ -139,7 +141,7 @@ There is no single blanket licence suitable for every programme output. Apply li
 
 ### 8.2 SPDX and REUSE
 
-Use exact SPDX identifiers, including GPL-3.0-or-later, AGPL-3.0-or-later, LGPL-3.0-or-later, GFDL-1.3-or-later, CC-BY-SA-4.0, CC0-1.0 and the applicable CERN-OHL identifier. Confirm identifiers against the current SPDX licence list before use.
+Use exact SPDX identifiers, including GPL-3.0-only, AGPL-3.0-only, LGPL-3.0-only, GFDL-1.3-or-later, CC-BY-SA-4.0, CC0-1.0 and the applicable CERN-OHL identifier. Confirm identifiers against the current SPDX licence list before use.
 
 Adopt REUSE practices incrementally. Do not claim REUSE compliance merely because REUSE.toml exists: file-level copyright and licence coverage, valid annotations and a successful reuse lint run are required.
 
