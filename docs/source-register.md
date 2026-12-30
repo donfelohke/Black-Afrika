@@ -1070,3 +1070,22 @@ Review status: OFFICIAL SOURCE-PAGE SCREENED / FULL STATUTE, TREATY ANNEX AND CO
 | SRC-MOB-20261230-020 | Uganda Citizenship and Immigration Control Act, consolidated to 31 December 2023, ULII, https://ulii.org/en/akn/ug/act/1999/3/eng%402023-12-31 | Accessible consolidated statute | Cross-check against Uganda Gazette and later amendments |
 
 Review status: INITIAL SOURCE-PAGE SCREENED / COUNTRY LAW AND IMPLEMENTATION REVIEW PENDING.
+
+
+## Collective Sovereignty execution frameworks — additional sources · 30 December 2026
+
+| Source ID | Source | Use | Verification boundary |
+|---|---|---|---|
+| SRC-CSOV-20261230-010 | African Union — Member States, https://www.au.int/en/AU_Member_States | Official 55-member-state coverage basis for the continental register | Membership list does not establish immigration rights or REC membership |
+| SRC-CSOV-20261230-011 | AU — African Union Member States Urged to Turn Migration Pledges into Reality, 21 Dec 2026, https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality | Date-bounded status of continental Free Movement Protocol ratifications | Recheck depositary register; statement is not a national implementation audit |
+| SRC-CSOV-20261230-012 | International Cooperative Alliance — Cooperative Identity, Values & Principles, https://ica.coop/en/cooperatives/cooperative-identity | Definition, values and seven cooperative principles | Normative identity statement; not a national cooperative statute |
+| SRC-CSOV-20261230-013 | ILO — Recommendation 193, Promotion of Cooperatives, https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB:12100:0::NO::P12100_ILO_CODE:R193 | International labour guidance for cooperative promotion | Recommendation, not a binding treaty; check national law |
+| SRC-CSOV-20261230-014 | Elinor Ostrom — Nobel Prize Lecture, https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Commons governance design principles | Analytical framework; contextual adaptation required |
+| SRC-CSOV-20261230-015 | Eric S. Raymond — The Cathedral and the Bazaar, https://nakamotoinstitute.org/library/the-cathedral-and-the-bazaar/ | Software development coordination metaphor | Not a universal theory of political economy |
+| SRC-CSOV-20261230-016 | GNU Project — The Free Software Definition, https://www.gnu.org/philosophy/free-sw.html | Four freedoms and ethical framing of Free Software | Licence and philosophy distinctions must be preserved |
+| SRC-CSOV-20261230-017 | Open Source Initiative — The Open Source Definition, https://opensource.org/osd | Open Source licence criteria | Does not by itself establish ownership or democratic control |
+| SRC-CSOV-20261230-018 | UN General Assembly — A/RES/80/250, https://digitallibrary.un.org/record/4107547 | 2026 resolution on trafficking of enslaved Africans and racialized chattel enslavement | Political/normative resolution; not an individual award or automatic compensation judgment |
+| SRC-CSOV-20261230-019 | AU — Fourth Joint Meeting of AUCER and AULER, 10 Dec 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | AU reparations agenda, decade wording and Common African Position process | Resolve discrepancy with ACHPR source before treating decade end-year as definitive |
+| SRC-CSOV-20261230-020 | AU — Treaty of Pelindaba, https://au.int/en/treaties/african-nuclear-weapon-free-zone-treaty-pelindaba-treaty | African Nuclear-Weapon-Free Zone treaty status and text | Country party status, protocols and compliance require separate review |
+| SRC-CSOV-20261230-021 | IAEA — Safeguards, https://www.iaea.org/topics/safeguards | Safeguards context for peaceful nuclear activities | Country-specific safeguards agreements and implementation require review |
+| SRC-CSOV-20261230-022 | Open Source Initiative — Open Source Definition (OSD), https://opensource.org/osd | Licence criteria and distinction from source-available claims | Version and licence compatibility must be checked at use time |
