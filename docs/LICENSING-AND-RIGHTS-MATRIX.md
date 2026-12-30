@@ -94,3 +94,8 @@ GitHub's detected licence metadata is a classification aid, not proof that every
 ## 11. Change control
 
 This matrix is a policy baseline, not legal advice and not a retrospective grant of rights. Existing works retain their current valid grants. If a rights holder, contributor agreement, upstream licence or community protocol imposes a different condition, document the exception and resolve compatibility before distribution. Consult qualified counsel for material legal uncertainty.
+
+
+## Copyleft application detail
+
+For detailed GPL-3.0-only and GFDL-1.3-or-later application rules, explicit document notices, migration safeguards, contributor authority, third-party compatibility and release controls, see the [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). The matrix above remains the broader artefact-level rights and provenance register; the copyleft policy supplies the detailed software/documentation implementation rules.
