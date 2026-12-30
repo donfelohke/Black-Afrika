@@ -14,7 +14,7 @@
 >
 > This addendum supersedes the earlier snapshot where values differ. The eight default-branch trees were re-read at the exact SHAs in §2; all eight responses returned `truncated=false`. The current tracked-file inventory is **1,132 files** (Website 222; Founder profile 33; Black-Afrika 423; WARENA 159; GENJE 72; IKAI 109; NAKEBUSEN 76; Gallery 38). The previous 1,085-file total is superseded.
 >
-> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** is in progress on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`; GitHub now reports the eight-repository link-check job in progress; no final result is inferred. PR link-integrity run **#1023** passed local checkout/link/rendered-route checks on the audit branch, but its external URL audit was skipped. Neither result certifies external URL integrity on current main.
+> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** completed successfully on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`. All eight repository checkouts, canonical identity checks, local Markdown/HTML/Org links, rendered IKAI local routes and the advisory external URL audit completed successfully. PR link-integrity run **#1032** passed local checkout/link/rendered-route checks on the audit branch; its external URL audit was skipped by the PR-event condition. The latest PR run **#1034** is in progress after the AUD-021 index update.
 >
 > Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. Website PR #431 remains open with refreshed checks passing; Gallery PR #77 remains open with its governance-baseline check passing. AUD-015 is proposed in Website PR #434; AUD-016 records the static-site architecture gate for the isolated preview. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
 >
@@ -61,14 +61,14 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 in progress; PR link run #1023 passed local checks; external URL audit skipped on PR |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 passed including advisory external URL audit; PR link run #1032 passed local checks; newer PR run #1034 in progress |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
 | NAKEBUSEN | Validate repository baseline: success |
 | Gallery | Validate Gallery governance baseline: success |
 
-**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #1014 on the snapshot SHA above is in progress. Do not transfer the older success to the newer commit.
+**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #1014 on the snapshot SHA above completed successfully, including the advisory external URL audit. Do not transfer the older run's success to a different commit.
 
 ## 3. Findings register
 
@@ -76,11 +76,11 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** [Black-Afrika/.github/workflows/ecosystem-link-integrity.yml](https://github.com/donfelohke/Black-Afrika/blob/main/.github/workflows/ecosystem-link-integrity.yml); cross-repository target set is the eight repositories in §2.
 - **Class / severity:** Control gap / P1 release-evidence dependency.
-- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #1014 on current snapshot `1e0b0a563341d7bcca790a4d857d8e34baf8c52a` is in progress at read-back.
+- **Evidence:** Ecosystem link integrity run #1014 completed successfully on current main commit `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`. The eight-repository checkout, identity, local Markdown/HTML/Org links, rendered IKAI routes and advisory external URL audit all passed.
 - **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
-- **Dependency:** Workflow #1007 completion and log review.
-- **Remediation:** Read back #1007 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
-- **Acceptance:** Run #1014 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
+- **Dependency:** Re-run after any change to a repository head or workflow; current-main acceptance is complete for the observed SHA.
+- **Remediation:** Current-main acceptance is complete for the observed SHA. Re-run after any change to a repository head or workflow; isolate failures in the owning repository and do not weaken URL or identity checks to obtain a green result.
+- **Acceptance:** Run #1014 passed on the exact observed main SHA; all intended local-route and advisory external URL steps completed. Revalidate if any of the eight main SHAs changes.
 
 ### AUD-002 — Complete the semantic, provenance and source-claim audit
 
@@ -290,7 +290,7 @@ A recursive Git tree read was completed for all eight default branches. All eigh
 |---|---:|---|---|---|
 | Website | 222 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
 | Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
-| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 in progress at read-back; PR run #1018 passed local checkout/link/rendered-route checks; external URL audit skipped |
+| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 passed including advisory external URL audit; PR run #1032 passed local checkout/link/rendered-route checks; newer PR run #1034 in progress |
 | WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; SPDX source-header correction #153 is on main; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
 | IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction #118 is on main; privacy implementation evidence remains open |
@@ -316,12 +316,12 @@ The two visible rulesets (Website and Black-Afrika) enforce only branch deletion
 
 ### 4.2 Coverage limitation
 
-The **tracked-file inventory is complete for the eight default-branch tree snapshots** (1,085 files; no tree response was truncated). The semantic review is not complete: not every Markdown claim, code path, workflow step, dependency, binary/asset right, generated artifact, external source or repository setting has been examined. The inventory establishes the file universe; it does not certify the contents. The account-level settings and protected-branch detail endpoints remain partially inaccessible.
+The **tracked-file inventory is complete for the eight default-branch tree snapshots** (1,132 files; no tree response was truncated). The semantic review is not complete: not every Markdown claim, code path, workflow step, dependency, binary/asset right, generated artifact, external source or repository setting has been examined. The inventory establishes the file universe; it does not certify the contents. The account-level settings and protected-branch detail endpoints remain partially inaccessible.
 
 ## 5. Tranche plan and exit criteria
 
 ### Tranche A — Cross-repository integrity
-1. Complete current Black-Afrika run #1014 and review logs.
+1. Current-main run #1014 has completed successfully; retain its exact SHA and re-run after future main changes.
 2. Confirm all eight canonical repository checkouts and local routes.
 3. Record external URL results and classify intentional archive/historical references.
 4. Fix only verified broken current destinations in focused PRs.
@@ -377,7 +377,7 @@ A finding may be closed only when the acceptance criteria are demonstrated on th
 
 **ACTIVE AUDIT — DO NOT CLOSE.**
 
-- Tranche A: previous link-integrity run #951 passed on an earlier commit; current run #1014 in progress at snapshot read-back.
+- Tranche A: current-main ecosystem link-integrity run #1014 passed on the observed SHA, including the advisory external URL audit; latest PR validation run #1034 is in progress.
 - Tranche B: incomplete; full tracked-file semantic review remains open.
 - Tranche C: policy baselines exist; artefact-level rights, security settings and implementation privacy checks remain incomplete.
 - Tranche D: baseline workflows pass; executable artefact and clean reproducibility review remains incomplete.
