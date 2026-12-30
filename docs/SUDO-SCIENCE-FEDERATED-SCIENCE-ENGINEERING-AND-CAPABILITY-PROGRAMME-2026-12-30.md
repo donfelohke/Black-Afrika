@@ -395,7 +395,7 @@ The Corpus maintains shared definitions, research method, provenance and cross-p
 
 - [Master Topic Register](MASTER-TOPIC-REGISTER.md): especially T-04, T-18 and T-22–T-32.
 - [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md).
-- [Energy & Data Self-Determination Programme](ENERGY-DATA-SELF-DETERMINATION-PROGRAMME.md) and its architecture, work-package, governance, risk, MEL and standards instruments.
+- [Energy & Data Self-Determination Programme](../ENERGY-DATA-SELF-DETERMINATION-PROGRAMME.md) and its architecture, work-package, governance, risk, MEL and standards instruments.
 - [WARENA African Digital Sovereignty Programme](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/WARP-000-AFRICAN-DIGITAL-SOVEREIGNTY-PROGRAMME-CHARTER-AND-REGISTER-2026-12-24.md).
 - [WARENA GNU Software Engineering and Maintainer Practice Reference](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md).
 - [IKAI Research Protocol](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/RESEARCH-PROTOCOL.md).
