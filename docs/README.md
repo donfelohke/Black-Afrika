@@ -142,3 +142,7 @@ These are the canonical domain definitions for the four specialist practice repo
 - [Delivery Operations, Federation & Pilot Playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md) — proposed federated operating model and staged pilot gates.
 
 These programme records are proposals and research work packages. They do not assert institutional ratification, accreditation, legal entitlements, funding, facilities, delivery or outcomes.
+
+## Sales, copywriting & industrial design · 30 December 2026
+
+[FELOH Sales, Copywriting & Industrial Design Programme](FELOH-SALES-COPYWRITING-INDUSTRIAL-DESIGN-PROGRAMME-2026-12-30.md) — integrated programme architecture for sales and prospecting, copywriting and creative communication, Japanese and global industrial design, entrepreneurship and independent enterprise. Specialist implementation remains in NAKEBUSEN, GENJE, WARENA and IKAI respectively. **ONLY NAKEBUSEN TRANSACTS.**
