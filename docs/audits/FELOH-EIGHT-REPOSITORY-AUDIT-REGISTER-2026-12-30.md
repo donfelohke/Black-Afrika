@@ -252,6 +252,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** Focused correction is proposed in [Black-Afrika PR #321](https://github.com/donfelohke/Black-Afrika/pull/321): remove the duplicate Sage block, consolidate duplicate loc-care source rows, assign distinct IDs to the four reused political-economy sources, add a uniqueness/non-reuse rule, and renumber the second claim to `CLM-0022`.
 - **Acceptance:** On the PR head, all 261 retained source rows have unique IDs and all 22 claim headings have unique IDs; source descriptions and limitations are preserved; documentation validation passes. Do not treat this register cleanup as verification of the substantive claims or external sources.
 
+### AUD-019 — Correct IKAI's unverified gendered name claim
+
+- **Repository/path:** [Website/docs/PUBLIC-FACTS-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md), PF-040; controlling context: [Black-Afrika canonical dictionary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md), §4 “IKAI language note”; [IKAI/docs/IKAI-NAME-NOTE.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/IKAI-NAME-NOTE.md).
+- **Class / severity:** Verified semantic/evidence mismatch / P2; P1 if repeated as a public linguistic or cultural fact.
+- **Evidence:** Website PF-040 states “IKAI is a Turkana female name meaning ‘home’” and labels it F2. The current Black-Afrika dictionary and IKAI name note instead record founder-provided context associating **Akai** with **house / homestead**, with **Ikai/Ekai** only reported as spelling variants. They explicitly state that the spelling relationship, pronunciation, morphology, usage and gendered naming are not independently established; no gendered naming rule may be asserted.
+- **Finding:** PF-040 promotes an attributed, uncertain language account into a definitive gendered name and gloss. That conflicts with the controlling language note and the corpus glossary.
+- **Dependency:** Founder attribution may be retained; independent linguistic/community validation remains outstanding. Do not infer a gendered naming rule from the founder's account.
+- **Remediation:** Corrected wording is proposed in [Website PR #436](https://github.com/donfelohke/donfelohke.github.io/pull/436). Preserve Akai as the clearest founder-provided word-level gloss; label Ikai/Ekai as reported variants and retain uncertainty.
+- **Acceptance:** PF-040 matches the canonical dictionary and IKAI name note; no active public or internal index describes IKAI as a verified female name or states a settled “home” translation; no linguistic validation is implied.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
