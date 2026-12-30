@@ -9,6 +9,20 @@
 **Identity boundary:** Black-Afrika is the research and knowledge-preservation practice. FELOH Corpus is the shared governance framework, not this repository’s project title or an alternate repository name.
 <!-- End canonical repository identity -->
 
+## Featured programme · African Civilisational Knowledge
+
+Research across African memory, intellectual traditions, living folklore, multilingual societies, urban culture, nganya/matatu, digital folklore and African futures. The programme includes a staged curriculum, regional and language register, and evidence/community protocol.
+
+- [Programme architecture](programmes/african-civilisational-knowledge/README.md)
+- [Curriculum and progression](programmes/african-civilisational-knowledge/CURRICULUM-AND-PROGRESSION.md)
+- [Research, evidence and community protocol](programmes/african-civilisational-knowledge/RESEARCH-AND-COMMUNITY-PROTOCOL.md)
+- [Regional, language and culture register](programmes/african-civilisational-knowledge/REGIONAL-LANGUAGE-AND-CULTURE-REGISTER.md)
+- [Futures, urban and digital cultures](programmes/african-civilisational-knowledge/FUTURES-URBAN-AND-DIGITAL-CULTURES.md)
+
+**Status:** Programme architecture and curriculum framework established. Regional coverage, source-backed studies, community validation and learner-tested courses remain staged work.
+
+
+
 ## Featured programme · African Spiritual & Intellectual Inheritance
 
 A complete eight-school programme to recover, document, interpret and transmit African spiritual, philosophical and intellectual traditions. It distinguishes indigenous traditions, African Christianity and African Islam; studies historical sages, scholars and knowledge custodians; and applies evidence, translation, provenance and community-consent standards.
