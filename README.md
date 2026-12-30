@@ -166,3 +166,15 @@ The Corpus governs shared definitions and cross-project records. Specialist repo
 ## Licensing and copyleft
 
 See [LICENSING.md](LICENSING.md), the [FELOH Licensing & Rights Matrix](docs/LICENSING-AND-RIGHTS-MATRIX.md) and the [FELOH Libre-Source and Copyleft Policy](docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). No blanket retroactive relicensing is made; preserve upstream, contributor, participant and community rights.
+
+
+## Featured programme · Kenya, Africa and the World
+
+- [Kenya–Africa–World Research Programme](docs/programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md) — constitutional Kenya, peoples and national development, bilateral and G2G diplomacy, Africa with itself, Africa with the world, and African futures.
+- [CoK 2010 verbatim and implementation standard](docs/research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
+- [Kenya bilateral and G2G diplomacy research standard](docs/research/KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md)
+- [Africa with itself and Africa with the world](docs/research/AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md)
+- [Registers and metadata standard](docs/research/KENYA-AFRICA-GLOBAL-RELATIONS-REGISTERS-AND-METADATA.md)
+- [Implementation roadmap](docs/research/KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
+
+**Status:** Research architecture and standards added. Existing Kenya geopolitical and World/Africa research records are retained and cross-referenced; country dossiers, treaty inventories, constitutional transcription verification and implementation evaluations remain staged research.
