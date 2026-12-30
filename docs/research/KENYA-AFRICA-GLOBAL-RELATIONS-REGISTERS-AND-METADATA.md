@@ -99,3 +99,8 @@ Connect records rather than copying them:
 ## 7. Review and publication
 
 Registers are research infrastructure, not proof of completeness. Each record must state its maturity, evidence status, last verification date and limitations. Human legal, historical, statistical and community review remains necessary for substantive conclusions.
+
+
+### Identifier namespace reconciliation — 30 December 2026
+
+The Corpus-wide `docs/source-register.md` and `docs/claim-register.md` are the canonical source and claim authorities. Their established dated IDs (for example, `SRC-KNO-YYYYMMDD-###` and `CLM-KNO-YYYYMMDD-###`) are retained for KNO records. Do not create parallel `KNO-SRC-###` or `KNO-CLM-###` records for the same sources or claims. The `KNO-SRC` / `KNO-CLM` forms in the initial identifier list are reserved and should not be minted unless a future governance decision explicitly changes the Corpus-wide register convention. Record-level identifiers such as `KNO-RES`, `KNO-INST`, `KNO-TREATY`, `KNO-EVENT` and `KNO-DATA` remain governed by this programme schema.

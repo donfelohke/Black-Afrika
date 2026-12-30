@@ -1158,3 +1158,54 @@ These claims establish a Kenya/EAC research baseline only. They do not amount to
 - **Source:** SRC-KNO-20261230-001.
 - **Editorial status:** VERIFIED AS A CATALOGUE/PDF-METADATA DISCREPANCY.
 - **Limits:** This does not establish missing content or an incomplete archival record. Inspect the binary, physical/printed pagination and archival catalogue record before drawing conclusions.
+
+
+## Kenya–Uganda bilateral relations pilot — 30 December 2026
+
+### CLM-KNO-20261230-004 — Kenya and Uganda maintain reciprocal diplomatic representation and publish bilateral cooperation areas
+- **Claim:** Kenya's Ministry of Foreign & Diaspora Affairs identifies Kenya's High Commission in Kampala and Uganda's High Commission in Nairobi, and lists trade/investment, education, agriculture, tourism, health, peace/security and social/cultural cooperation areas.
+- **Source:** SRC-KNO-20261230-004.
+- **Editorial status:** VERIFIED AT KENYA MFA BILATERAL-PAGE LEVEL.
+- **Limits:** Diplomatic representation and stated areas do not establish active programmes, budgets or outcomes.
+
+### CLM-KNO-20261230-005 — Uganda MOFA identifies a 20 February 2014 agreement establishing the Kenya–Uganda JMC
+- **Claim:** Uganda's Ministry of Foreign Affairs states that the JMC is held biennially on a rotational basis under an Agreement establishing the Uganda–Kenya JMC dated 20 February 2014.
+- **Source:** SRC-KNO-20261230-005.
+- **Editorial status:** VERIFIED AS AN OFFICIAL UGANDA MOFA DESCRIPTION OF THE ESTABLISHMENT BASIS.
+- **Limits:** Signed agreement text, legal status, amendments, duration and termination provisions were not inspected.
+
+### CLM-KNO-20261230-006 — The second Kenya–Uganda JMC session met in Kampala from 12 to 14 May 2024
+- **Claim:** Kenya MFA's official English communiqué records the second session, done at Kampala on 14 May 2024. It records a call for a joint monitoring and evaluation mechanism and an intention for Kenya to host the third session in 2026.
+- **Source:** SRC-KNO-20261230-006.
+- **Editorial status:** VERIFIED AGAINST THE OFFICIAL KENYA MFA COMMUNIQUÉ.
+- **Limits:** The communiqué does not prove that the proposed M&E mechanism became operational or that the third session occurred in 2026.
+
+### CLM-KNO-20261230-007 — Kenya's Presidency reported eight Kenya–Uganda agreements signed on 30 July 2025
+- **Claim:** The Presidency of Kenya reported eight agreements signed during President Museveni's official visit and identified sectors including tourism, Greater Busia Metro, mining, fisheries, agriculture, livestock, transport, standards/quality and investment promotion. It also attributed a count of 17 existing agreements to the President.
+- **Source:** SRC-KNO-20261230-007.
+- **Editorial status:** VERIFIED AS A PRESIDENCY STATEMENT.
+- **Limits:** Eight titles and texts were not individually listed. The 17 existing agreements are not a verified treaty inventory. Do not allocate individual instrument IDs until the documents are obtained.
+
+### CLM-KNO-20261230-008 — Kenya and Uganda's Greater Busia Metro bilateral MoU was reported signed in July 2025
+- **Claim:** Kenya's Permanent Mission to UN-Habitat reported on 5 November 2025 that the bilateral MoU between Kenya and Uganda was signed in Nairobi in July 2025 and that the inaugural JTC meeting took place in Busia on 5 November 2025.
+- **Source:** SRC-KNO-20261230-008.
+- **Editorial status:** VERIFIED AS AN OFFICIAL MISSION REPORT.
+- **Limits:** Full MoU, exact signing date, legal status, funding, safeguards and implementation results were not available. Its relationship to the eight agreements reported on 30 July 2025 must be confirmed before counting.
+
+### CLM-KNO-20261230-009 — Kenya, Uganda and UN-Habitat signed a tripartite Greater Busia Metro MoU on 6 November 2025
+- **Claim:** Kenya's Permanent Mission to UN-Habitat reports that the three parties signed a tripartite MoU on 6 November 2025, described as establishing a funding mechanism for the Greater Busia Metro 2025–2028 project.
+- **Source:** SRC-KNO-20261230-009.
+- **Editorial status:** VERIFIED AS AN OFFICIAL MISSION REPORT.
+- **Limits:** The source does not disclose the full MoU, funding amount, disbursement, procurement or results.
+
+### CLM-KNO-20261230-010 — Kenya MFA reported a tripartite petroleum agreement and an SGR extension agreement as 2024 diplomatic milestones
+- **Claim:** Kenya MFA's 20 December 2024 statement reports a tripartite agreement on importation/transit of refined petroleum products and an agreement for SGR extension to Malaba and from Malaba to Kampala.
+- **Source:** SRC-KNO-20261230-010.
+- **Editorial status:** VERIFIED AS AN OFFICIAL MFA REPORT OF THE MILESTONES.
+- **Limits:** The statement is not the instruments. Exact titles, parties, signing dates, legal status, financing and implementation require the signed texts. Do not infer the petroleum agreement's third party.
+
+### CLM-KNO-20261230-011 — Kenya High Commission Kampala's publication page stated that no bilateral instruments with Uganda were published on that page
+- **Claim:** The High Commission's newsroom “Reports & treaties” section stated that no bilateral instruments with Uganda were published there when the page was last updated on 1 November 2026.
+- **Source:** SRC-KNO-20261230-011.
+- **Editorial status:** VERIFIED AS A PAGE-LEVEL PUBLICATION-STATUS OBSERVATION.
+- **Limits:** This does not establish that no bilateral instruments exist or that they are not published by the Ministry, Presidency, Uganda or another official repository.
