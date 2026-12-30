@@ -202,10 +202,10 @@ A source grade does not automatically validate every statement inside it. A gove
 |---|---|---|---|
 | AERO-BASE-001 | Obtain and analyse AU Space Policy and Strategy | Official adopted text and implementation records | IN PROGRESS |
 | AERO-BASE-002 | Analyse AfSA Statute, governance and operational mandate | AU treaty record, statute text, current AfSA records | IN PROGRESS |
-| AERO-BASE-003 | Read AfSA EO/geospatial private-sector survey | Full report, scope, definitions, methodology and data date | NOT STARTED |
-| AERO-BASE-004 | Read AfSA satellite navigation infrastructure survey | Full report, system inventory and gap methodology | NOT STARTED |
+| AERO-BASE-003 | Acquire and analyse AfSA EO/geospatial private-sector survey | Full report, scope, definitions, methodology and data date; see [AfSA audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) | IN PROGRESS |
+| AERO-BASE-004 | Acquire and analyse AfSA satellite navigation infrastructure survey | Full report, system inventory and gap methodology; see [AfSA audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) | IN PROGRESS |
 | AERO-BASE-005 | Build national space institution register | Legal instruments and official institutional records | IN PROGRESS |
-| AERO-BASE-006 | Build 55-country legal and policy register | Gazette, legislation, regulator and treaty sources | NOT STARTED |
+| AERO-BASE-006 | Build 55-country legal and policy register | Gazette, legislation, regulator and treaty sources; initial 8-country legal sample published in [legal register](INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md) | IN PROGRESS |
 | AERO-BASE-007 | Verify satellite mission and ownership records | Launch records, registry entries, operators and mission status | NOT STARTED |
 | AERO-BASE-008 | Map ground infrastructure | Operator, ownership, location precision, services and status | NOT STARTED |
 | AERO-BASE-009 | Map African EO and geospatial firms | Company registry, operations, products, contracts and rights | NOT STARTED |
@@ -266,3 +266,9 @@ Before publishing a continental capability map:
 - publish data limitations and unresolved questions alongside findings.
 
 **Current conclusion:** African space and civil aviation have established continental institutions and policy foundations. Kenya has a documented national space agency, historical Malindi infrastructure, two satellite milestones and education initiatives. The depth of domestic manufacturing, sustained operations, commercial value retention and country-by-country capability remains a research question—not a conclusion to be guessed.
+
+
+## 10. Linked legal and AfSA audit records
+
+- [AfSA institutional and continental report audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) — legal chronology, continental coordination, 2026 initiatives and report acquisition protocol.
+- [Initial national space law and regulatory register](INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md) — primary legal instruments, regulator distinctions and unresolved source discrepancies across the initial country sample.
