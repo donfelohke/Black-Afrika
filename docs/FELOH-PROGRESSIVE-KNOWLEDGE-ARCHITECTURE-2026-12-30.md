@@ -164,3 +164,9 @@ This document is an owner-directed formal design requirement effective 30 Decemb
 
 **FELOH · Beautiful Roots. Sovereign Systems.**  
 **AI suggests. The human decides.**
+
+## 8. Additional subject pathway — African Spiritual & Intellectual Inheritance
+
+The [African Spiritual & Intellectual Inheritance Programme](../programmes/african-spiritual-intellectual-inheritance/README.md) is an eight-school Before Africa pathway covering foundations of African spirituality; ancient African wisdom and philosophy; indigenous religions and cosmologies; African Christianity and Islam; prophets, sages and thinkers; spirituality, society and civilisation; disruption, survival and transformation; and intellectual renewal.
+
+Its implementation follows the existing seven-element subject design and four-stage progression model. The programme has a working curriculum, research/community-ethics protocol and three pilot course specifications. It does not yet claim completed lessons, a validated course, accreditation or a complete archive. Specialist repository responsibilities and community authority remain controlling.
