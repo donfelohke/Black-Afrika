@@ -100,6 +100,8 @@ Gallery remains the asset-governance authority for provenance, rights, consent, 
 
 ## 4. Six subject divisions
 
+**Research addendum:** [GNU Philosophy & African Digital Sovereignty — Research Dossier](GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md). This source-led dossier deepens Divisions 1 and 3 and provides cross-cutting African policy, indigenous data governance, critical political-economy analysis, Kenya case studies and practical research questions. It supplements this programme; it does not create a parallel programme or replace specialist authority.
+
 Each division is a coordinated subject domain, not a new repository or brand. Every division must connect the seven elements required by the FELOH Subject Design & Knowledge Progression Standard: concepts, materials, tools, practice, assessment, real-world application and further references. Where an element is not yet available, the gap must be stated rather than filled with invented completeness.
 
 ### Division 1 — Libre Knowledge
