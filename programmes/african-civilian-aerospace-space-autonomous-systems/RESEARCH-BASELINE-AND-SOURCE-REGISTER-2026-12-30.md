@@ -237,6 +237,16 @@ All web sources below were accessed on 30 December 2026. Preserve page title, is
 | SRC-SIA-001 | Space in Africa | [National Space Programmes & Agencies](https://data.spaceinafrica.com/national-space-programmes) | Secondary directory; 30 entities across 22 countries as of December 2026; validate legal status individually |
 | SRC-SIA-002 | Space in Africa | [Methodology](https://data.spaceinafrica.com/methodology) | Secondary methodology and limitations; cite and credit; do not copy proprietary records |
 | SRC-SIA-003 | Space in Africa | [Country Profiles](https://data.spaceinafrica.com/countries) | Secondary discovery and cross-country research index; not a substitute for primary records |
+| SRC-ALG-001 | Algerian Space Agency | [ASAL Mission](https://asal.dz/?page_id=50) and [Presidential Decree 02-48](https://asal.dz/wp-content/uploads/2022/02/Presidential-Decree-02-48_EN.pdf) | Official agency mandate and establishing instrument |
+| SRC-EGY-001 | Egyptian Space Agency | [EgSA About](https://egsa.gov.eg/About?lang=en) and [Vision & Strategy](https://egsa.gov.eg/Strategy?lang=en) | Official agency establishment and published mission; not performance evidence |
+| SRC-EGY-002 | NARSS | [NARSS About](https://narss.sci.eg/page/about-narss) | Official research-institute description and history |
+| SRC-NGA-001 | NASRDA | [NASRDA Background](https://www.nasrda.gov.ng/background/) and [Mandate](https://nasrda.gov.ng/mandate/) | Official agency history and statutory mandate |
+| SRC-ZAF-001 | South African Government / SANSA | [SANSA Act 36 of 2008](https://www.gov.za/nso/documents/south-african-national-space-agency-act) and [SANSA About](https://www.sansa.org.za/about-sansa/) | Official legal instrument and agency description |
+| SRC-ETH-001 | Space Science and Geospatial Institute | [SSGI official website](https://www.ssgi.gov.et/) | Official current research and service catalogue; legal instrument and capability depth still to verify |
+| SRC-GHA-001 | Ghana Space Science and Technology Institute | [GSSTI Overview](https://gssti.org/overview.html) | Official institute description, centres and research remit |
+| SRC-AGO-001 | GGPEN | [GGPEN About](https://www.ggpen.gov.ao/public/en/sobre) and [official programme site](https://ggpen.gov.ao/en) | Official programme office description and product listings; operational claims need independent verification |
+| SRC-GAB-001 | Gabonese Ministry | [AGEOS institutional profile](https://economie-numerique.gouv.ga/agence-gabonaise-detudes-et-dobservations-spatiales/) | Government source for legal reference and published mandate |
+| SRC-RWA-001 | Rwanda Space Agency | [RSA About](https://space.gov.rw/about-us) and [official website](https://space.gov.rw/) | Official agency mandate and law reference; ground and service claims need technical verification |
 
 ## 9. Next decision gate
 
