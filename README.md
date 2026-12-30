@@ -180,3 +180,18 @@ See [LICENSING.md](LICENSING.md), the [FELOH Licensing & Rights Matrix](docs/LIC
 - [Implementation roadmap](docs/research/KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
 
 **Status:** Research architecture and standards added. Existing Kenya geopolitical and World/Africa research records are retained and cross-referenced; country dossiers, treaty inventories, constitutional transcription verification and implementation evaluations remain staged research.
+
+
+## Featured programme · African Knowledge & Civilisation
+
+**AFRICA WITHOUT INFERIORITY. THE WORLD WITHOUT IDEALISATION.** A four-year-equivalent, multidisciplinary continental course and research programme spanning human origins, African civilisations, peoples, languages, philosophy, ecology, political economy, governance, science, technology, culture, diaspora, contemporary Africa and continental futures.
+
+- [Programme architecture](programmes/african-knowledge-and-civilisation/README.md)
+- [Full curriculum and progression](programmes/african-knowledge-and-civilisation/CURRICULUM.md)
+- [Research doctrine](programmes/african-knowledge-and-civilisation/RESEARCH-DOCTRINE.md)
+- [Country dossier standard](programmes/african-knowledge-and-civilisation/COUNTRY-DOSSIER-STANDARD.md)
+- [Regional framework](programmes/african-knowledge-and-civilisation/REGIONAL-FRAMEWORK.md)
+- [Implementation roadmap](programmes/african-knowledge-and-civilisation/IMPLEMENTATION-ROADMAP.md)
+- [Kenya National Knowledge Observatory interface](programmes/african-knowledge-and-civilisation/KENYA-OBSERVATORY-INTERFACE.md)
+
+**Status:** Architecture and course framework established on this branch. Course delivery, country dossiers, source verification, scholarly/community review and learner testing remain staged work. The programme is not an accredited degree and does not claim a formal partnership or legal institution.
