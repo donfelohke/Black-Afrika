@@ -517,3 +517,8 @@ This is the current public-facing repository identity. Older dated planning and 
 - [Monitoring, evaluation and learning](programmes/ENERGY-DATA-SELF-DETERMINATION-MEL-FRAMEWORK.md)
 - [Risk and safeguards](programmes/ENERGY-DATA-SELF-DETERMINATION-RISK-AND-SAFEGUARDS-REGISTER.md)
 - [Standards and licensing](programmes/ENERGY-DATA-SELF-DETERMINATION-STANDARDS-AND-LICENSING.md)
+
+
+## Collective sovereignty programme · 30 December 2026
+
+- [**Collective Sovereignty — Integrated Research & Institution-Building Programme**](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) — cross-pillar architecture connecting collective economy and ownership; independent works and cultural sovereignty; diaspora, mobility and belonging; reparations and restitution; territorial integrity, peace and strategic security; energy, resource and technological sovereignty; democratic accountability; and ecological stewardship. **PROPOSED PROGRAMME ARCHITECTURE / INITIAL SOURCE INTAKE.** Extends existing C-10, C-11, C-19, D-54, D-57, D-59, D-61, D-62 and D-63 and existing T-topic authorities; creates no new repository or canonical C-/D-/T-ID.
