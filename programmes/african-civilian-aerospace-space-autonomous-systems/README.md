@@ -15,6 +15,7 @@ This is a programme architecture and research mandate. It does not establish a s
 
 - [Full programme charter, research doctrine and implementation framework](../../docs/AFRICAN-CIVILIAN-AEROSPACE-SPACE-AND-AUTONOMOUS-SYSTEMS-PROGRAMME-2026-12-30.md)
 - [Initial research baseline and source register](RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md)
+- [55-country coverage register](country-coverage-register.md)
 - [55-country profile template](country-profile-template.md)
 - [WARENA engineering contribution and qualification boundary](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-CONTRIBUTION-2026-12-30.md)
 - [IKAI experimentation contribution and safeguards](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/AFRICAN-CIVILIAN-AUTONOMY-EXPERIMENTATION-BOUNDARY-2026-12-30.md)
