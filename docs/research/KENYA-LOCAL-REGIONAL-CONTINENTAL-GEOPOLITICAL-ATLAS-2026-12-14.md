@@ -298,3 +298,19 @@ The initial source set does not yet constitute a complete 47-county statistical 
 **Last checked:** 14 December 2026  
 **Next review:** after county, corridor and treaty-status source extraction  
 **Publication rule:** no county ranking, corridor completion claim, ownership assertion or community-impact conclusion without the corresponding primary evidence and stated limitations.
+
+
+---
+
+## Programme integration update · 30 December 2026
+
+This atlas remains the canonical Kenya local–regional–continental geopolitical research asset. It is now connected to the wider [Kenya–Africa–World Research Programme](../programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md).
+
+New governing standards:
+- [CoK 2010 verbatim and implementation](KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
+- [Kenya bilateral and G2G diplomacy](KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md)
+- [Africa with itself and Africa with the world](AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md)
+- [Registers and metadata](KENYA-AFRICA-GLOBAL-RELATIONS-REGISTERS-AND-METADATA.md)
+- [Implementation roadmap](KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
+
+**Reconciliation rule:** retain the existing 47-county framework, corridor analysis, evidence ladder and source/claim records. Do not create a second Kenya atlas or replace the current atlas with the programme overview. Add constitutional, bilateral, G2G, AU/REC, G20 and CARICOM links as cross-references and new research objects.
