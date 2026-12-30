@@ -69,17 +69,19 @@ A source's own description is evidence of its stated mandate or claim. Operation
 
 - **Institution:** Space Science and Geospatial Institute.
 - **Published research and service areas:** Space science, geospatial analysis, satellite-data services, training and capacity building, research and development, national spatial-data infrastructure, space-weather information, hazard/disaster monitoring and other geospatial platforms.
-- **Source:** [SSGI official website](https://www.ssgi.gov.et/).
+- **Legal foundation:** Federal Proclamation No. 1263/2021, Article 57 establishes SSGI as an autonomous federal government organ with legal personality; Council of Ministers Regulation No. 511/2022 defines its organisation, powers and duties and is listed as in force by the Ministry of Justice. The Ministry of Justice also lists Directive No. 573/2013 on registration, inspection, control and licensing of space materials and activities.
+- **Sources:** [SSGI official website](https://www.ssgi.gov.et/); [Ethiopian Ministry of Justice — Regulation No. 511/2022](https://justice.gov.et/en/law/definition-of-organization-power-and-duties-of-space-science-and-geospatial-institute-regulation-customs-regulation-council-of-ministers-regulation-no-511-2022/); [Federal Negarit Gazette — Proclamation 1263/2021, Article 57](https://www.ffic.gov.et/Portals/0/Definition%20of%20Powers%20and%20Duties%20of%20the%20Executive%20Organs%20Proclamation_1.pdf#page=98).
 - **Assessment boundary:** The current institutional website verifies the institute's stated research areas and service catalogue. Its establishing instrument, legal status, current staffing, facility inventory, satellite mission responsibilities, budget and service-level evidence remain to be collected.
 
 ## Ghana
 
 ### Ghana Space Science and Technology Institute (GSSTI)
 
-- **Institutional relationship:** GSSTI describes itself as a constituent research institute of the Ghana Atomic Energy Commission (GAEC), within the Ministry of Environment, Science, Technology and Innovation.
+- **Institutional relationship:** GSSTI describes itself as a constituent research institute of the Ghana Atomic Energy Commission (GAEC), within the Ministry of Environment, Science, Technology and Innovation. It is not yet verified as a statutory national space agency.
+- **Policy and proposed institutional transition:** Ghana's Cabinet-approved Space Policy 2022 identifies creation of a Ghana Space Agency as a strategic objective. In October–November 2026, the responsible Minister and MESTI officials reported Cabinet approval for the proposed agency and legislative drafting work. The 2026 Budget Statement also records Cabinet approval of the Ghana Space Agency Bill. As at 30 December 2026, no enacted Act, assent or Gazette commencement instrument has been retrieved. Record the proposed agency as CABINET-APPROVED / LEGISLATION IN PROCESS, not as an operational statutory agency.
 - **Published research centres:** Radio Astronomy and Astrophysics; Remote Sensing and Climate; Satellite Communications and Engineering.
 - **Published infrastructure and activity:** GSSTI describes the Ghana Radio Astronomy Observatory at Kutunse, a 32-metre radio telescope, transient-array radio astronomy activity, Earth-observation and climate work, satellite communications research and training.
-- **Sources:** [GSSTI — Overview](https://gssti.org/overview.html); [GSSTI official website](https://gssti.org/).
+- **Sources:** [GSSTI — Overview](https://gssti.org/overview.html); [Ghana Space Policy 2022](https://stimis.mesti.gov.gh/docs/Policies/Ghana%20Space%20Policy%20-%204Nov2024_compressed%20%281%29.pdf); [GSSTI announcement on proposed Agency, October 2026](https://gssti.org/ghana_to_establish_space_agency.html); [Ghana 2026 Budget Statement](https://www.pla.gov.gh/media/documents/budget_statements/2026-Budget-Statement-and-Economic-Policy.pdf#page=88).
 - **Assessment boundary:** These are institutional self-descriptions. Verify facility ownership, operator, commissioning and current technical status; separately assess research outputs, data services, workforce and commercial applications. Do not infer that GSSTI is a national satellite agency.
 
 ## Angola
@@ -141,3 +143,8 @@ A source's own description is evidence of its stated mandate or claim. Operation
 ## Legal register cross-reference
 
 See the [Initial National Space Law and Regulatory Register](INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md) for the country-by-country legal status, source conflicts, regulator/agency distinctions and remaining retrieval work. In particular, the Rwanda establishing-law discrepancy and South Africa's 2026 draft bill must remain explicit in all derivative summaries.
+
+
+## Supplementary country coverage
+
+See [Supplementary Country Profiles and Governance Findings](SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md) for expanded Ethiopia and Ghana legal status, plus Zimbabwe, Tunisia and Morocco institutional profiles and audit findings.
