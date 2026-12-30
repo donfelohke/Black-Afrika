@@ -204,7 +204,7 @@ A source grade does not automatically validate every statement inside it. A gove
 | AERO-BASE-002 | Analyse AfSA Statute, governance and operational mandate | AU treaty record, statute text, current AfSA records | IN PROGRESS |
 | AERO-BASE-003 | Acquire and analyse AfSA EO/geospatial private-sector survey | Full report, scope, definitions, methodology and data date; see [AfSA audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) | IN PROGRESS |
 | AERO-BASE-004 | Acquire and analyse AfSA satellite navigation infrastructure survey | Full report, system inventory and gap methodology; see [AfSA audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) | IN PROGRESS |
-| AERO-BASE-005 | Build national space institution register | Legal instruments and official institutional records | IN PROGRESS |
+| AERO-BASE-005 | Build national space institution register | Legal instruments and official institutional records; see [supplementary country profiles](SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md) | IN PROGRESS |
 | AERO-BASE-006 | Build 55-country legal and policy register | Gazette, legislation, regulator and treaty sources; initial 8-country legal sample published in [legal register](INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md) | IN PROGRESS |
 | AERO-BASE-007 | Verify satellite mission and ownership records | Launch records, registry entries, operators and mission status | NOT STARTED |
 | AERO-BASE-008 | Map ground infrastructure | Operator, ownership, location precision, services and status | NOT STARTED |
@@ -252,7 +252,17 @@ All web sources below were accessed on 30 December 2026. Preserve page title, is
 | SRC-GHA-001 | Ghana Space Science and Technology Institute | [GSSTI Overview](https://gssti.org/overview.html) | Official institute description, centres and research remit |
 | SRC-AGO-001 | GGPEN | [GGPEN About](https://www.ggpen.gov.ao/public/en/sobre) and [official programme site](https://ggpen.gov.ao/en) | Official programme office description and product listings; operational claims need independent verification |
 | SRC-GAB-001 | Gabonese Ministry | [AGEOS institutional profile](https://economie-numerique.gouv.ga/agence-gabonaise-detudes-et-dobservations-spatiales/) | Government source for legal reference and published mandate |
-| SRC-RWA-001 | Rwanda Space Agency | [RSA About](https://space.gov.rw/about-us) and [official website](https://space.gov.rw/) | Official agency mandate and law reference; ground and service claims need technical verification |
+| SRC-RWA-001 | Rwanda Space Agency | [RSA About](https://space.gov.rw/about-us) and [official website](https://space.gov.rw/) | Official agency mandate and law reference; conflicts with Gazette Law No. 022/2021; see legal register |
+| SRC-ETH-002 | Ethiopian Ministry of Justice | [SSGI Regulation No. 511/2022](https://justice.gov.et/en/law/definition-of-organization-power-and-duties-of-space-science-and-geospatial-institute-regulation-customs-regulation-council-of-ministers-regulation-no-511-2022/) | Current regulation listed in force; full implementation review pending |
+| SRC-ETH-003 | Ethiopian Ministry of Justice | [SSGI legal entity and registered directives](https://justice.gov.et/en/entity/space-science-and-geospatial-institute/) | Lists Directive No. 573/2013 on registration, inspection, control and licensing of space materials and activities |
+| SRC-GHA-002 | MESTI / Ghana Government | [Ghana Space Policy 2022](https://stimis.mesti.gov.gh/docs/Policies/Ghana%20Space%20Policy%20-%204Nov2024_compressed%20%281%29.pdf) | Cabinet-approved policy; strategic objective to establish a statutory Ghana Space Agency, not proof of establishment |
+| SRC-GHA-003 | Ghana Budget / Government | [2026 Budget Statement](https://www.pla.gov.gh/media/documents/budget_statements/2026-Budget-Statement-and-Economic-Policy.pdf#page=88) | Records Cabinet approval of Ghana Space Agency Bill; no enacted Act verified in this baseline |
+| SRC-GHA-004 | Ghana News Agency | [Ghana to establish Space Agency, 3 October 2026](https://gna.org.gh/2026/10/ghana-to-establish-space-agency-to-coordinate-national-space-activities/) | Official news agency report of Cabinet approval and legislation process; not enactment evidence |
+| SRC-ZWE-001 | Zimbabwe Government / Veritas archive | [General Notice 483/2019 establishing ZINGSA](https://www.veritaszim.net/sites/veritas_d/files/GN%202019-483%20-%20Establishment%20of%20Zimbabwe%20National%20Geospatial%20%26%20Space%20Agency.pdf) | Gazette notice establishing research institute under Research Act |
+| SRC-ZWE-002 | Zimbabwe Government / Veritas archive | [General Notice 611/2023 recognising ZINGSA as surveying entity](https://www.veritaszim.net/sites/veritas_d/files/GN%202023-611%20Recognition%20of%20Zimbabwe%20National%20Geospatial%20and%20Space%20Agency%20as%20a%20Surveying%20Entity.pdf) | Surveying-sector recognition; not comprehensive space law |
+| SRC-ZWE-003 | Auditor-General of Zimbabwe | [2024 appropriation and finance report](https://www.veritaszim.net/sites/veritas_d/files/Report%20of%20the%20Auditor-General%20for%20the%20Year%20Ended%202024%20on%20Appropriation%20Accounts%2CFinance%20and%20Revenue%20Statements%20and%20Fund%20Accounts.pdf#page=314) | Time-bounded audit finding on financial-statement submissions; update with subsequent reports |
+| SRC-TUN-001 | Journal Officiel de la République Tunisienne | [Law No. 2024-14 amending Law No. 88-83](https://jort.tn/view/journal-officiel/fr/2024/029/loi-2024-14/) | Official journal record of amendment to CNCT founding law |
+| SRC-MAR-001 | Royal Centre for Remote Sensing | [CRTS institutional mission](https://www.crts.gov.ma/page.html) and [official services](https://www.crts.gov.ma/) | Government institution description; founding legal instrument not yet retrieved |
 
 ## 9. Next decision gate
 
@@ -272,3 +282,8 @@ Before publishing a continental capability map:
 
 - [AfSA institutional and continental report audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) — legal chronology, continental coordination, 2026 initiatives and report acquisition protocol.
 - [Initial national space law and regulatory register](INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md) — primary legal instruments, regulator distinctions and unresolved source discrepancies across the initial country sample.
+
+
+## 11. Supplementary country and governance record
+
+See [Supplementary Country Profiles and Governance Findings](SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md) for Ethiopia, Ghana, Zimbabwe, Tunisia and Morocco. It records primary legal sources, the proposed Ghana Space Agency's not-yet-enacted status, ZINGSA's time-bounded Auditor-General finding, and institution-type distinctions.
