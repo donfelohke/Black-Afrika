@@ -14,7 +14,7 @@
 >
 > This addendum supersedes the earlier snapshot where values differ. The eight default-branch trees were re-read at the exact SHAs in §2; all eight responses returned `truncated=false`. The current tracked-file inventory is **1,132 files** (Website 222; Founder profile 33; Black-Afrika 423; WARENA 159; GENJE 72; IKAI 109; NAKEBUSEN 76; Gallery 38). The previous 1,085-file total is superseded.
 >
-> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** completed successfully on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`. All eight repository checkouts, canonical identity checks, local Markdown/HTML/Org links, rendered IKAI local routes and the advisory external URL audit completed successfully. PR link-integrity run **#1032** passed local checkout/link/rendered-route checks on the audit branch; its external URL audit was skipped by the PR-event condition. PR link-integrity run **#1040** passed after the AUD-023 update; the latest run **#1041** is queued after the AUD-011 production bilingual evidence update.
+> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** completed successfully on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`. All eight repository checkouts, canonical identity checks, local Markdown/HTML/Org links, rendered IKAI local routes and the advisory external URL audit completed successfully. PR link-integrity run **#1043** passed local checkout/link/rendered-route checks on the latest audit-register head; its external URL audit is skipped by the PR-event condition.
 >
 > Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. Website PR #431 remains open with refreshed checks passing; Gallery PR #77 remains open with its governance-baseline check passing. AUD-015 is proposed in Website PR #434; AUD-016 records the static-site architecture gate for the isolated preview. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
 >
@@ -61,7 +61,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 passed including advisory external URL audit; PR link run #1032 passed local checks; PR run #1040 passed; newer run #1041 queued |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 passed including advisory external URL audit; PR link run #1043 passed local checks; PR-event external URL audit skipped |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
@@ -320,7 +320,7 @@ A recursive Git tree read was completed for all eight default branches. All eigh
 |---|---:|---|---|---|
 | Website | 222 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
 | Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
-| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 passed including advisory external URL audit; PR run #1040 passed local checkout/link/rendered-route checks; newer PR run #1041 queued |
+| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 passed including advisory external URL audit; PR run #1043 passed local checkout/link/rendered-route checks; PR-event external URL audit skipped |
 | WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; SPDX source-header correction #153 is on main; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
 | IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction #118 is on main; privacy implementation evidence remains open |
@@ -407,7 +407,7 @@ A finding may be closed only when the acceptance criteria are demonstrated on th
 
 **ACTIVE AUDIT — DO NOT CLOSE.**
 
-- Tranche A: current-main ecosystem link-integrity run #1014 passed on the observed SHA, including the advisory external URL audit; PR run #1040 passed; latest PR run #1041 is queued.
+- Tranche A: current-main ecosystem link-integrity run #1014 passed on the observed SHA, including the advisory external URL audit; PR run #1043 passed on the latest audit-register head.
 - Tranche B: incomplete; full tracked-file semantic review remains open.
 - Tranche C: policy baselines exist; artefact-level rights, security settings and implementation privacy checks remain incomplete.
 - Tranche D: baseline workflows pass; executable artefact and clean reproducibility review remains incomplete.
