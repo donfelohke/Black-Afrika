@@ -50,26 +50,26 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; ecosystem link integrity run #961 was pending at read-back |
+| Black-Afrika | Knowledge base documentation validation: success; ecosystem link integrity run #975 was pending at read-back |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
 | NAKEBUSEN | Validate repository baseline: success |
 | Gallery | Validate Gallery governance baseline: success |
 
-**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #961 on the snapshot SHA above was still pending. Do not transfer the older success to the newer commit.
+**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #975 on the snapshot SHA above was still pending. Do not transfer the older success to the newer commit.
 
 ## 3. Findings register
 
 ### AUD-001 — Refresh current cross-repository link-integrity evidence
 
-- **Repository/path:** Black-Afrika workflow run #951 / #961 (workflow definition path not yet confirmed from the tracked-file inventory); cross-repository target set is the eight repositories in §2.
+- **Repository/path:** Black-Afrika workflow run #951 / #975 (workflow definition path not yet confirmed from the tracked-file inventory); cross-repository target set is the eight repositories in §2.
 - **Class / severity:** Control gap / P1 release-evidence dependency.
-- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #961 on current snapshot `a729cc2ce597b75d581d292cccf62f01e46a3956` was pending at read-back.
+- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #975 on current snapshot `b8ce19afe19b24276a32994b5dd41fd31f392778` was pending at read-back.
 - **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
-- **Dependency:** Workflow #961 completion and log review.
-- **Remediation:** Read back #961 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
-- **Acceptance:** Run #961 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
+- **Dependency:** Workflow #975 completion and log review.
+- **Remediation:** Read back #975 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
+- **Acceptance:** Run #975 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
 
 ### AUD-002 — Complete the semantic, provenance and source-claim audit
 
@@ -189,7 +189,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 ## 5. Tranche plan and exit criteria
 
 ### Tranche A — Cross-repository integrity
-1. Complete current Black-Afrika run #961 and review logs.
+1. Complete current Black-Afrika run #975 and review logs.
 2. Confirm all eight canonical repository checkouts and local routes.
 3. Record external URL results and classify intentional archive/historical references.
 4. Fix only verified broken current destinations in focused PRs.
