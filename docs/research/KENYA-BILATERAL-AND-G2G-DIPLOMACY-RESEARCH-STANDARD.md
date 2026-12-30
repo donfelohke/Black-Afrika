@@ -104,3 +104,8 @@ Prioritise Ministry of Foreign and Diaspora Affairs, Kenya Gazette, Parliament, 
 Official records establish what an institution formally issued. Independent analysis is required for evaluation of impact. Record source date and retrieval date. Use [S], [P], [C], [U] evidence classes and the Corpus claim-status vocabulary.
 
 **Boundary:** This standard establishes a research method. It is not a complete inventory of Kenya's agreements, current diplomatic representations or project outcomes.
+
+
+## 8. First populated bilateral pilot
+
+The [Kenya–Uganda Bilateral Relations pilot](KENYA-UGANDA-BILATERAL-RELATIONS-PILOT-2026-12-30.md) demonstrates the relationship, bilateral mechanism, instrument and event registers using official sources. It distinguishes the 2014 JMC establishment agreement, 2024 communiqué, reported 2024 agreements, 2025 eight-agreement signing event, bilateral Greater Busia MoU and separate tripartite MoU with UN-Habitat. Instrument texts, legal status and implementation remain open where not published or verified.
