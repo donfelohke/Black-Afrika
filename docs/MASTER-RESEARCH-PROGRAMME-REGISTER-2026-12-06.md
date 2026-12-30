@@ -395,3 +395,39 @@ The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDG
 - **Next gates:** full-text and methods review; country-specific colonial education and scientific-collection case studies; Kenyan statutory implementation research; community-led East African case studies; Africa-specific research funding and publication analysis.
 
 **Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The existence of this dossier does not establish completion of any case study or implementation programme.
+
+
+## 2026-12-30 — Integrated sovereignty programme
+
+| Programme | Canonical record | Status | Existing topic / dossier authorities |
+|---|---|---|---|
+| Collective Sovereignty — economy, independent works, diaspora mobility, reparations, territorial and strategic security, technology and ecological stewardship | [Integrated programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) | PROPOSED PROGRAMME ARCHITECTURE / INITIAL SOURCE INTAKE | C-10, C-11, C-19; D-54, D-57, D-59, D-61, D-62, D-63; existing T-topic authorities |
+| SUDO SCIENCE — federated science, engineering, technical education and applied capability | [Programme architecture](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md); [24-unit core curriculum and workflows](SUDO-SCIENCE-CORE-UNITS-TOPICS-MATERIALS-AND-LEARNING-WORKFLOWS-2026-12-30.md) | PROPOSED CURRICULUM BLUEPRINT; source/licence verification, learner diagnostics, laboratory baselines and pilot delivery outstanding | T-04, T-18, T-22–T-28, T-43–T-48 and specialist WARENA, IKAI, GENJE authorities |
+
+This is a cross-cutting integration layer, not a new research domain or identifier. Existing dossiers and specialist authorities remain controlling for their subjects.
+
+
+### Five connected execution frameworks — 30 December 2026
+
+| Workstream | Canonical research record | Current maturity |
+|---|---|---|
+| Continental mobility, citizenship and diaspora | [AU 55-State Register](research/AU-55-STATE-MOBILITY-AND-DIASPORA-REGISTER-2026-12-30.md) | 55/55 states represented; 0/55 complete legal assessments; eight EAC states initially source-screened |
+| Independent works and creator sovereignty | [Independent Works Framework](research/INDEPENDENT-WORKS-CREATOR-SOVEREIGNTY-FRAMEWORK-2026-12-30.md) | Rights, licensing, cooperative production, collective management and touring architecture; country-law verification pending |
+| Reparations and reparatory justice | [Reparations Framework](research/REPARATIONS-REPARATORY-JUSTICE-FRAMEWORK-2026-12-30.md) | Remedy and institutional architecture; jurisdiction-specific responsibility and claim assessment pending |
+| Collective economy, ownership and commons | [Collective Economy Framework](research/COLLECTIVE-ECONOMY-OWNERSHIP-COMMONS-FRAMEWORK-2026-12-30.md) | Comparative political-economy architecture; African country and sector evidence pending |
+| Strategic sovereignty, peace, energy and security | [Strategic Sovereignty Framework](research/STRATEGIC-SOVEREIGNTY-PEACE-ENERGY-AND-SECURITY-FRAMEWORK-2026-12-30.md) | Policy research architecture; country capability, treaty implementation and system data pending |
+
+These five workstreams operationalise the Collective Sovereignty programme without creating new canonical topic identifiers or asserting institutional implementation. They are linked to the existing programme's C-, D- and T-topic authorities.
+
+
+### SUDO SCIENCE — execution package · 30 December 2026
+
+| Instrument | Record | Maturity |
+|---|---|---|
+| Foundation teaching | [Teaching pack](SUDO-SCIENCE-FOUNDATION-TEACHING-PACK-2026-12-30.md) | Draft lesson sequences for CS-01–04, CS-09 and CS-11; subject/teaching review outstanding |
+| Resource rights | [Resource and licence register](SUDO-SCIENCE-RESOURCE-AND-LICENCE-REGISTER-2026-12-30.md) | Initial discovery; item-by-item rights and edition checks outstanding |
+| Assessment | [Competency and portfolio framework](SUDO-SCIENCE-ASSESSMENT-PORTFOLIO-AND-COMPETENCY-FRAMEWORK-2026-12-30.md) | Proposed internal rubric; no qualification authority |
+| Labs and safety | [Workshop safety baseline](SUDO-SCIENCE-LABORATORY-WORKSHOP-SAFETY-AND-EQUIPMENT-BASELINE-2026-12-30.md) | Planning baseline; no facility audit or site approval |
+| Delivery | [Operations and pilot playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md) | Proposed federated operating model; no pilot delivered |
+
+This package supplements the 24-unit curriculum. Delivery, funding, facilities, staffing, formal recognition and outcomes remain unverified.
