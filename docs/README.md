@@ -170,3 +170,18 @@ These programme records are proposals and research work packages. They do not as
 - [Implementation roadmap](research/KENYA-AFRICA-WORLD-IMPLEMENTATION-ROADMAP-2026-12-30.md)
 
 This programme extends the existing Kenya geopolitical atlas and World & Africa Today research. It does not create a competing master atlas or duplicate the existing source, claim, country and programme registers.
+
+
+## African Knowledge & Civilisation Programme
+
+**AFRICA WITHOUT INFERIORITY. THE WORLD WITHOUT IDEALISATION.** The continental umbrella course and research programme connects human origins, African civilisations, peoples, languages, intellectual traditions, geography, ecology, political economy, governance, science, technology, culture, diaspora, contemporary Africa and continental futures.
+
+- [Programme architecture](../programmes/african-knowledge-and-civilisation/README.md)
+- [Full curriculum and four-year progression](../programmes/african-knowledge-and-civilisation/CURRICULUM.md)
+- [Research doctrine and evidence protocol](../programmes/african-knowledge-and-civilisation/RESEARCH-DOCTRINE.md)
+- [Country dossier standard](../programmes/african-knowledge-and-civilisation/COUNTRY-DOSSIER-STANDARD.md)
+- [Regional and transregional framework](../programmes/african-knowledge-and-civilisation/REGIONAL-FRAMEWORK.md)
+- [Implementation roadmap](../programmes/african-knowledge-and-civilisation/IMPLEMENTATION-ROADMAP.md)
+- [Kenya National Knowledge Observatory interface](../programmes/african-knowledge-and-civilisation/KENYA-OBSERVATORY-INTERFACE.md)
+
+The continental programme links to existing specialist programmes and to Kenya's national knowledge work without copying or displacing their authoritative records. Course delivery, country dossiers, verification, community review and learner testing remain staged; no accreditation or formal partnership is implied.
