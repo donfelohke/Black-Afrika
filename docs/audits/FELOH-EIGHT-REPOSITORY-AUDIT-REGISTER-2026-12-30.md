@@ -50,7 +50,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1007 pending; PR link run #1008 in progress |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1007 pending; PR link run #1009 in progress |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
