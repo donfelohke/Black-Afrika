@@ -969,3 +969,50 @@ These claims are bounded to the sources and screening levels recorded below. The
 - **Limits:** National law, repertoire coverage, membership rules, mandates, tariffs, deductions, transparency and actual distributions must be examined before evaluating any particular CMO.
 
 These are bounded institutional and treaty-page claims, not a completed assessment of African mobility, reparations, creator income, nuclear policy or continental security outcomes.
+
+
+## Kenya / EAC mobility — bounded initial claims · 30 December 2026
+
+### CLM-MOB-20261230-001 — Kenyan citizens by birth do not lose citizenship by acquiring another nationality
+
+- **Claim:** Article 16 of the Constitution of Kenya provides that a citizen by birth does not lose Kenyan citizenship by acquiring another nationality.
+- **Sources:** SRC-MOB-20261230-001; SRC-MOB-20261230-002.
+- **Editorial status:** VERIFIED AT CONSTITUTIONAL / OFFICIAL IMMIGRATION SOURCE-PAGE LEVEL.
+- **Limits:** Individual citizenship status, documentation and any obligations under the other nationality's law require separate review.
+
+### CLM-MOB-20261230-002 — Kenya's Directorate publishes a three-month disclosure instruction for acquired dual citizenship
+
+- **Claim:** The Directorate of Immigration Services states that a Kenyan who acquires another nationality must disclose the other citizenship within three months.
+- **Source:** SRC-MOB-20261230-002.
+- **Editorial status:** VERIFIED AS CURRENT PUBLISHED ADMINISTRATIVE GUIDANCE.
+- **Limits:** Verify the statutory provision, applicable forms and current procedure before giving individual advice.
+
+### CLM-MOB-20261230-003 — Kenya publishes a permit and pass architecture for foreign nationals' work and residence
+
+- **Claim:** The Directorate of Immigration Services identifies permit and pass categories, including Classes A, B, C, D, F, G, I, K and M, and states that work permits and passes are regulated by the Kenya Citizenship and Immigration Act, 2011 and attendant regulations.
+- **Sources:** SRC-MOB-20261230-003; SRC-MOB-20261230-004.
+- **Editorial status:** VERIFIED AS OFFICIAL ADMINISTRATIVE DESCRIPTION.
+- **Limits:** Category summaries do not establish an individual's eligibility or cover every later amendment.
+
+### CLM-MOB-20261230-004 — EAC Common Market framework includes movement of persons and workers, residence and establishment
+
+- **Claim:** The EAC describes its Common Market as covering movement of persons, workers, services and capital, and rights of residence and establishment, including provisions under Articles 7 and 10.
+- **Source:** SRC-MOB-20261230-005.
+- **Editorial status:** VERIFIED AS EAC INSTITUTIONAL DESCRIPTION OF TREATY FRAMEWORK.
+- **Limits:** Rights are subject to treaty limitations and national procedures; the EAC acknowledges incomplete implementation against the original 2015 target.
+
+### CLM-MOB-20261230-005 — EAC guidance describes permit/pass procedures and a stated Kenya/Rwanda fee exemption for EAC nationals
+
+- **Claim:** EAC guidance says a worker with a contract longer than 90 days should apply for a work permit within 15 working days of entry, a worker employed for no more than 90 days should apply for a special pass, and Kenya and Rwanda abolished work-permit fees for EAC nationals.
+- **Source:** SRC-MOB-20261230-006.
+- **Editorial status:** VERIFIED AS PUBLISHED EAC GUIDANCE.
+- **Limits:** Verify current national implementation, amendments, exemptions and actual administrative practice before relying on the details for a particular case.
+
+### CLM-MOB-20261230-006 — The AU stated on 21 December 2026 that the continental Free Movement Protocol still lacked the 15 ratifications required to take legal effect
+
+- **Claim:** The AU's 21 December 2026 migration update states that the Protocol still lacked the 15 national ratifications required to take legal effect.
+- **Sources:** SRC-MOB-20261230-007; SRC-MOB-20261230-008.
+- **Editorial status:** VERIFIED AS DATE-BOUNDED AU STATEMENT.
+- **Limits:** Refresh the AU depositary status list before publication or legal use. This does not displace EAC and other regional instruments already in force.
+
+These claims establish a Kenya/EAC research baseline only. They do not amount to a 55-country legal comparison or legal advice for a particular traveller, creator, employer or diaspora claimant.
