@@ -9,6 +9,17 @@
 **Method:** Read-only source inspection, current-main commit identification, selected policy/document review, and GitHub Actions read-back.  
 **Change discipline:** Remediation must be delivered through focused, reviewable pull requests. Do not merge this register as evidence that its findings are resolved.
 
+
+> **Live reconciliation addendum — 30 December 2026, 17:50 UTC**
+>
+> This addendum supersedes the earlier snapshot where values differ. The eight default-branch trees were re-read at the exact SHAs in §2; all eight responses returned `truncated=false`. The current tracked-file inventory is **1,132 files** (Website 222; Founder profile 33; Black-Afrika 423; WARENA 159; GENJE 72; IKAI 109; NAKEBUSEN 76; Gallery 38). The previous 1,085-file total is superseded.
+>
+> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** is pending on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`; GitHub currently reports zero jobs materialized for that run, so no result is inferred. PR link-integrity run **#1011** passed local checkout/link/rendered-route checks on the audit branch, but its external URL audit was skipped. Neither result certifies external URL integrity on current main.
+>
+> Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
+>
+> PR **#317** remains draft and is **3 commits behind / 5 commits ahead** of current Black-Afrika main. It must be reconciled with current main before review; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
+
 ## 1. Purpose and interpretation
 
 This register makes audit work traceable to repository paths, observed commits, evidence, severity, dependencies, remediation and measurable acceptance criteria.
@@ -35,13 +46,13 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 | Repository | Responsibility | Observed main SHA |
 |---|---|---|
-| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | FELOH public website and audience routing | `7a79127e206e9feedf0617514b86ff41c5e2e0d7` |
+| [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | FELOH public website and audience routing | `806cd0e8c8b7eb69b60c6a98d7bccff517e02d4c` |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | F3L0H founder profile and portfolio orientation | `223b9c3bed477f1cda8fb62d5c22a583976d34f6` |
-| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | Research & Knowledge Preservation; shared FELOH Corpus governance | `4898a9c6775dac737d6fa9fcef2cc87fadd09139` |
-| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `519b2dc2c64b1b55c34de5976bd5715110544daf` |
+| [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | Research & Knowledge Preservation; shared FELOH Corpus governance | `1e0b0a563341d7bcca790a4d857d8e34baf8c52a` |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `3e081c5a07f032ac8ed06175a7c094db88a255ff` |
 | [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative Expression | `bd01f8e302a61e53a32685e0328ee1b3c42dde64` |
-| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research & Experimentation | `b5b291229b0fd562efc107aa8ad6162fd2f5f06a` |
-| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial & Cultural Expression; sole transaction authority | `c282b35b3a86638a9e70f7e8b61122f4167396df` |
+| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research & Experimentation | `bb62de96b3bdb83661f142a040de9e100674e2f8` |
+| [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial & Cultural Expression; sole transaction authority | `ecbdf0e2efd49e9a64a572ce6f884fae875bfbcb` |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent and publication approval | `d6daf80654a19c5cd05e34e84d6607ef770a8253` |
 
 ### 2.1 CI read-back on the observed commits
@@ -50,14 +61,14 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1007 pending; PR link run  #1009 passed local checks; external URL audit skipped on PR |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 pending; PR link run  #1009 passed local checks; external URL audit skipped on PR |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
 | NAKEBUSEN | Validate repository baseline: success |
 | Gallery | Validate Gallery governance baseline: success |
 
-**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #1007 on the snapshot SHA above was still pending. Do not transfer the older success to the newer commit.
+**Important:** Black-Afrika ecosystem link integrity run #951 completed successfully on earlier commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. It checked all eight repository checkouts, canonical identities, local Markdown/HTML/Org links, rendered IKAI routes and the advisory external URL audit. The newer run #1014 on the snapshot SHA above was still pending. Do not transfer the older success to the newer commit.
 
 ## 3. Findings register
 
@@ -65,11 +76,11 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** [Black-Afrika/.github/workflows/ecosystem-link-integrity.yml](https://github.com/donfelohke/Black-Afrika/blob/main/.github/workflows/ecosystem-link-integrity.yml); cross-repository target set is the eight repositories in §2.
 - **Class / severity:** Control gap / P1 release-evidence dependency.
-- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #1007 on current snapshot `4898a9c6775dac737d6fa9fcef2cc87fadd09139` was pending at read-back.
+- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #1014 on current snapshot `1e0b0a563341d7bcca790a4d857d8e34baf8c52a` was pending at read-back.
 - **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
 - **Dependency:** Workflow #1007 completion and log review.
 - **Remediation:** Read back #1007 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
-- **Acceptance:** Run #1007 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
+- **Acceptance:** Run #1014 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
 
 ### AUD-002 — Complete the semantic, provenance and source-claim audit
 
@@ -165,7 +176,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** [Website/docs/RELEASE-CHECKLIST.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/RELEASE-CHECKLIST.md); [Website/docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md); issues [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and [#391](https://github.com/donfelohke/donfelohke.github.io/issues/391).
 - **Class / severity:** Release gate / P1.
-- **Evidence:** Static site validation and GitHub Pages workflow passed on observed commit `7a79127e206e9feedf0617514b86ff41c5e2e0d7`. Issue #187 remains the real-browser/deployed-page acceptance gate; issue #391 records six secondary routes awaiting EN/SW parity and human Kiswahili review.
+- **Evidence:** Static site validation and GitHub Pages workflow passed on observed commit `806cd0e8c8b7eb69b60c6a98d7bccff517e02d4c`. Issue #187 remains the real-browser/deployed-page acceptance gate; issue #391 records six secondary routes awaiting EN/SW parity and human Kiswahili review.
 - **Finding:** Automated source/build/deploy evidence is positive. Browser/device/accessibility acceptance and full bilingual parity remain unverified/outstanding.
 - **Dependency:** Tranches A–D, current deployed SHA, real browser/device and human Kiswahili review.
 - **Remediation:** After A–D, execute the full #187 viewport, keyboard, screen-reader, focus, contrast, zoom, reduced-motion, CTA and live-route matrix; complete all six secondary translations and human editorial review under #391.
@@ -203,13 +214,13 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ## 4. Repository-by-repository coverage ledger
 
-A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,080 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
+A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
 
 | Repository | Tracked files | Workflow definitions | Test files / executable validation | Current disposition |
 |---|---:|---|---|---|
-| Website | 176 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
+| Website | 222 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
 | Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
-| Black-Afrika | 422 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1007 pending at read-back; PR run #1009 passed local checks, external URL audit skipped |
+| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 pending at read-back; PR run #1009 passed local checks, external URL audit skipped |
 | WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
 | IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 open; privacy implementation evidence open |
@@ -240,7 +251,7 @@ The **tracked-file inventory is complete for the eight default-branch tree snaps
 ## 5. Tranche plan and exit criteria
 
 ### Tranche A — Cross-repository integrity
-1. Complete current Black-Afrika run #1007 and review logs.
+1. Complete current Black-Afrika run #1014 and review logs.
 2. Confirm all eight canonical repository checkouts and local routes.
 3. Record external URL results and classify intentional archive/historical references.
 4. Fix only verified broken current destinations in focused PRs.
@@ -296,7 +307,7 @@ A finding may be closed only when the acceptance criteria are demonstrated on th
 
 **ACTIVE AUDIT — DO NOT CLOSE.**
 
-- Tranche A: previous link-integrity run #951 passed on an earlier commit; current run #1007 pending at snapshot read-back.
+- Tranche A: previous link-integrity run #951 passed on an earlier commit; current run #1014 pending at snapshot read-back.
 - Tranche B: incomplete; full tracked-file semantic review remains open.
 - Tranche C: policy baselines exist; artefact-level rights, security settings and implementation privacy checks remain incomplete.
 - Tranche D: baseline workflows pass; executable artefact and clean reproducibility review remains incomplete.
