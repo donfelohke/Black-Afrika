@@ -449,3 +449,12 @@ This package supplements the 24-unit curriculum. Delivery, funding, facilities, 
 **Existing canonical material retained:** [Kenya geopolitical atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md); [World & Africa Today research expansion](WORLD-AFRICA-GEOPOLITICS-AND-GLOBAL-AFRICA-RESEARCH-EXPANSION-2026-12-11.md); [integrated World/Africa atlas](world-africa-today/README.md); [Kenya and East Africa historical baseline](research/KENYA-EAST-AFRICA-HISTORICAL-AND-CONTEMPORARY-RESEARCH-BASELINE-2026-12-06.md).
 
 The new programme is an integrating architecture, not a claim that the existing country, treaty, county or claim registers are complete. Existing master registers remain authoritative and should be extended rather than duplicated.
+
+
+## Kenya, Africa and the World — KNO-PROG-002 · 30 December 2026
+
+| Programme | Canonical authority | Existing foundations | Current status / next evidence |
+|---|---|---|---|
+| Kenya, Africa and the World (KNO-PROG-002) | [Programme authority](programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md) | [Kenya geopolitical atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md); [World & Africa Today](world-africa-today/README.md); [Kenya/East Africa historical baseline](research/KENYA-EAST-AFRICA-HISTORICAL-AND-CONTEMPORARY-RESEARCH-BASELINE-2026-12-06.md); [CoK 2010 standard](research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md); [bilateral/G2G standard](research/KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md); [Africa with itself / world](research/AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md) | RESEARCH ARCHITECTURE / FIRST-PASS RECONCILIATION. County, country, constitutional, bilateral, AU/REC and public-edition research remains staged; see the [Tranche 0 reconciliation](research/KENYA-AFRICA-WORLD-TRANCHE-0-RECONCILIATION-2026-12-30.md) and [CoK source intake](research/CONSTITUTION-OF-KENYA-2010-SOURCE-INTAKE-2026-12-30.md). |
+
+**Topic routing:** KNO-PROG-002 uses existing T-13, T-14, T-15, T-16 and T-17 records and other relevant existing topics. It creates no new topic or dossier identifiers. The 47-county Kenya intake, 54-state UN African country series, 55-member AU roster, AU-member implementation tracker, Corpus-wide source/claim registers and WATA annotated bibliography retain their distinct scopes and authorities.
