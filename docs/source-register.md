@@ -1003,3 +1003,22 @@ These records support the initial D-60 synthesis [Epistemic Sovereignty: Colonia
 - **Use:** General Assembly recommendation-making power and caution that the legal effect of a resolution depends on its nature.
 - **Limitations:** Article 10 and general guidance do not resolve every question about the legal effects of a particular resolution or customary international law.
 - **Review status:** Official Charter provision and UN Secretariat guidance screened.
+
+
+## Collective Sovereignty source intake · 30 December 2026
+
+The following institutional pages were screened as initial source anchors. “Screened” means the source page or displayed treaty text was inspected at source-page level; it does not imply full legal analysis, complete document extraction or independent corroboration. Re-check treaty status and national implementation before policy use.
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-CSOV-20261230-001 | African Union, Treaty of Pelindaba, https://au.int/en/treaties/african-nuclear-weapon-free-zone-treaty-pelindaba-treaty | Official treaty/depositary page; adoption, entry into force and treaty text access | Refresh state-party and protocol status; inspect full treaty and protocols |
+| SRC-CSOV-20261230-002 | ULII, African Nuclear-Weapon-Free Zone Treaty (Pelindaba), https://ulii.org/en/akn/aa-au/act/treaty/1996/nuclear-weapon-free-zone/eng%401996-04-11 | Accessible treaty text; Articles 3 and 8–10 relevant to prohibitions, peaceful uses, safeguards and physical protection | Cross-check against AU depositary text; legal interpretation requires counsel |
+| SRC-CSOV-20261230-003 | AU AUCER/AULER, Fourth Joint Meeting, 10 December 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Official institutional update on reparations machinery and Common African Position process | Meeting page does not establish a final adopted position, legal award or remedy delivery |
+| SRC-CSOV-20261230-004 | ACHPR Resolution 653 (2025), https://achpr.au.int/index.php/sw/node/4504 | Official human-rights commission resolution on reparatory justice | Its 2026–2036 Decade wording differs from AU AUCER/AULER page's 2026–2035 wording; obtain controlling decision |
+| SRC-CSOV-20261230-005 | AU, African Union Member States Urged to Turn Migration Pledges into Reality, 21 December 2026, https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality | Official update reporting status of continental Free Movement Protocol ratification | Confirm current depositary status and national implementation; news report is not treaty register |
+| SRC-CSOV-20261230-006 | AU Treaty Register, Treaties on Migration & Employment, https://www.au.int/en/treaties/1162 | Official treaty index for Free Movement Protocol and related instruments | Re-check live status list and country ratifications at publication date |
+| SRC-CSOV-20261230-007 | East African Community, Common Market, https://www.eac.int/common-market | Regional institutional explanation of movement, residence, establishment, work, services and capital | Compare treaty text, national laws, restrictions and actual administrative practice |
+| SRC-CSOV-20261230-008 | African Union, Diaspora Division, https://au.int/en/diaspora-division | Official diaspora definition and institutional engagement mandate | AU engagement definition does not itself create immigration, residence or citizenship rights |
+| SRC-CSOV-20261230-009 | WIPO, Collective Management of Copyright and Related Rights, https://www.wipo.int/en/web/copyright/collective-management | Institutional guidance on collective rights administration and remuneration | Compare national law, specific CMO mandates, transparency, deductions and creator experience |
+
+Review status: SOURCE-PAGE SCREENED / FULL INSTRUMENT AND CLAIM REVIEW PENDING, except where an existing dossier records deeper review. Do not upgrade source maturity by copying this table into another document.
