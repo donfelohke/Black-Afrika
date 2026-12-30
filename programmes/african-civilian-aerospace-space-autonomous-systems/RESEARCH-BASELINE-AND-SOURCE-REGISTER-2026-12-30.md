@@ -212,6 +212,7 @@ A source grade does not automatically validate every statement inside it. A gove
 | AERO-BASE-010 | Map aviation, MRO and UAS institutions | National regulator, licences, operator and safety records | NOT STARTED |
 | AERO-BASE-011 | Map university and workforce capacity | Curricula, labs, staff, grants, completions and outcomes | NOT STARTED |
 | AERO-BASE-012 | Complete Kenya baseline | Annual reports, budget, law, procurement, mission and industry evidence | IN PROGRESS |
+| AERO-BASE-013 | Map existing AfSA/AU/AESPP programmes and prevent duplication | Programme owners, budgets, delivery status, country coverage, data rights, assets and measured outcomes; see [AfSA programme audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) | IN PROGRESS |
 
 ## 8. Source register
 
@@ -287,3 +288,8 @@ Before publishing a continental capability map:
 ## 11. Supplementary country and governance record
 
 See [Supplementary Country Profiles and Governance Findings](SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md) for Ethiopia, Ghana, Zimbabwe, Tunisia and Morocco. It records primary legal sources, the proposed Ghana Space Agency's not-yet-enacted status, ZINGSA's time-bounded Auditor-General finding, and institution-type distinctions.
+
+
+## 12. Existing continental programme duplication gate
+
+The [AfSA institutional and continental report audit](AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md) now maps AESPP, SatNav Africa JPO, SEWA, Continental Innovation, ABIL, AEOC, the Online Business Registry, GMES & Africa and the EO Africa Initiative. New programme proposals must complete the documented duplication gate before recommending new infrastructure, registries, incubators, training or EO/early-warning services.
