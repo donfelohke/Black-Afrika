@@ -143,8 +143,11 @@ The following initial institution profiles are not yet supported here by a fully
 
 | Country | Institution/profile | Legal evidence status | Next step |
 |---|---|---|---|
-| Ethiopia | Space Science and Geospatial Institute (SSGI) | Establishing instrument not yet retrieved | Locate founding proclamation/regulation and current amendments |
-| Ghana | Ghana Space Science and Technology Institute (GSSTI) | GAEC relationship described by institute; institute's own legal status not yet established | Retrieve GAEC Act, administrative establishment instrument and current organisational chart |
+| Ethiopia | Space Science and Geospatial Institute (SSGI) | Proclamation No. 1263/2021, Article 57; Council of Ministers Regulation No. 511/2022 (in force); MoJ-indexed Directives 573/2013 and 571/2013 | Full texts and implementation records still require article-by-article review |
+| Ghana | GSSTI / proposed Ghana Space Agency | GSSTI is a constituent institute under GAEC; 2022 Cabinet-approved Space Policy; Cabinet approved proposed Agency Bill in 2026, with legislation in process | Obtain GAEC legal framework, GSSTI administrative instrument, bill text, parliamentary progress, assent and Gazette commencement |
+| Zimbabwe | ZINGSA | Research Act [Chapter 10:22] and General Notice 483/2019; General Notice 611/2023 recognises ZINGSA as a surveying entity | Retrieve full ZINGSA Constitution, current space policy and any dedicated space-activity regulation |
+| Tunisia | National Centre for Cartography and Remote Sensing (CNCT) | Law No. 88-83 of 1988, as amended by Law No. 2009-24 and Law No. 2024-14 | Obtain official Arabic texts and current organisation instrument; do not classify as a national space agency |
+| Morocco | Royal Centre for Remote Sensing (CRTS) | Government institutional status and mandate described by CRTS; founding legal instrument not yet retrieved | Locate establishing decree and current administrative instrument |
 | Any other AU Member State | Not assessed in this tranche | UNKNOWN, not absent | Search official gazettes, ministry portals, regulators and treaty records |
 
 This is a retrieval status, not a claim that no law exists.
@@ -221,3 +224,8 @@ Two important quality controls have emerged:
 - South Africa's 2026 Space Industry Regulatory Draft Bill must remain classified as a draft until an enacted law and commencement are verified.
 
 These findings demonstrate why the programme must maintain source-level legal records rather than copy agency summaries or third-party country tables. The register remains incomplete and must not be treated as a ranking or continent-wide statement of legal readiness.
+
+
+## 9. Supplementary country legal updates
+
+The initial country sample has been expanded in [Supplementary Country Profiles and Governance Findings](SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md). This adds Ethiopia's Proclamation No. 1263/2021 and Regulation No. 511/2022; Ghana's 2022 Space Policy and 2026 proposed-agency legislative status; Zimbabwe's GN 483/2019 and GN 611/2023 plus a time-bounded Auditor-General finding; Tunisia's CNCT legal chain; and Morocco's CRTS institutional mandate. These are not complete legal opinions or country capability assessments.
