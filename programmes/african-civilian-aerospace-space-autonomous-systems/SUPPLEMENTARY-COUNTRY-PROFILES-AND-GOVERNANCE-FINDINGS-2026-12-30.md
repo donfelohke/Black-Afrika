@@ -103,7 +103,6 @@ ZINGSA has a formal establishment notice, a government ownership claim from the 
 **Sources**
 - [JORT — Law No. 2024-14 of 22 February 2024](https://jort.tn/view/journal-officiel/fr/2024/029/loi-2024-14/).
 - [JORT — Law No. 88-83 of 11 July 1988 (secondary legal database transcription)](https://legislation-securite.tn/latest-laws/loi-n-88-83-du-11-juillet-1988-portant-creation-du-centre-national-de-teledetection/).
-- [CNCT — official website](https://www.otc.nat.tn/).
 
 **Assessment**
 CNCT is a national cartography and remote-sensing institution, not automatically a national space agency or satellite operator. Its legal role concerns mapping, remote sensing and related data products. Obtain the official Arabic texts of the 1988, 2009 and 2024 laws, current organisation decree, budget, service catalogue, data-access rules and operational reports.
