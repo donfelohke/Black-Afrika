@@ -1089,3 +1089,16 @@ Review status: INITIAL SOURCE-PAGE SCREENED / COUNTRY LAW AND IMPLEMENTATION REV
 | SRC-CSOV-20261230-020 | AU — Treaty of Pelindaba, https://au.int/en/treaties/african-nuclear-weapon-free-zone-treaty-pelindaba-treaty | African Nuclear-Weapon-Free Zone treaty status and text | Country party status, protocols and compliance require separate review |
 | SRC-CSOV-20261230-021 | IAEA — Safeguards, https://www.iaea.org/topics/safeguards | Safeguards context for peaceful nuclear activities | Country-specific safeguards agreements and implementation require review |
 | SRC-CSOV-20261230-022 | Open Source Initiative — Open Source Definition (OSD), https://opensource.org/osd | Licence criteria and distinction from source-available claims | Version and licence compatibility must be checked at use time |
+
+
+## SUDO SCIENCE — education, open resources and research governance · 30 December 2026
+
+| Source ID | Source | Use | Verification boundary |
+|---|---|---|---|
+| SRC-SUDO-20261230-001 | UNESCO — Open Educational Resources, https://www.unesco.org/en/open-educational-resources | Definition and permissions associated with OER | The general definition does not grant rights over third-party items; check each resource licence |
+| SRC-SUDO-20261230-002 | UNESCO — Recommendation on Open Science, https://www.unesco.org/en/legal-affairs/recommendation-open-science | Open science principles, infrastructure, knowledge access and justified restrictions | Normative framework; implementation and national policy require separate assessment |
+| SRC-SUDO-20261230-003 | TVETA — TVET Standards, https://tveta.go.ke/tvet-standards/ | Kenyan CBETA and Recognition of Prior Learning standards catalogue | Confirm current edition, legal applicability, regulator requirements and institutional approvals |
+| SRC-SUDO-20261230-004 | TVET CDACC — FAQ, https://tvetcdacc.go.ke/faq-page/ | Official description of CDACC mandate and CBET curriculum development sequence | Institutional description; current mandates and specific awarding arrangements require direct confirmation |
+| SRC-SUDO-20261230-005 | MIT OpenCourseWare, https://ocw.mit.edu/ | Candidate course materials for mathematics, science, computing and engineering | Course-specific terms and embedded third-party rights must be checked individually |
+
+Review status: OFFICIAL SOURCE-PAGE SCREENED / RESOURCE-BY-RESOURCE EDITION, LICENCE AND PEDAGOGICAL REVIEW PENDING.
