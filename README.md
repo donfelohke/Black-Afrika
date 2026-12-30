@@ -80,6 +80,10 @@ Reading without doing is insufficient. Doing without understanding is fragile. S
 
 No FELOH-issued beauty credentials or institutions are claimed. Medical aesthetics remain outside scope.
 
+## Knowledge freedom & African digital sovereignty · 30 December 2026
+
+The [FELOH Knowledge Freedom & Independent Works Programme](docs/FELOH-KNOWLEDGE-FREEDOM-AND-INDEPENDENT-WORKS-PROGRAMME-2026-12-30.md) connects freedom, ownership, remuneration, sovereignty, preservation and collective prosperity. Its [GNU Philosophy & African Digital Sovereignty Research Dossier](docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md) deepens the existing free-software, free-culture and African technology-sovereignty research. These records extend—not replace—the [Free Software, Free Culture and Libre Infrastructure Research Programme](docs/FELOH-FREE-SOFTWARE-FREE-CULTURE-AND-LIBRE-INFRASTRUCTURE-RESEARCH-PROGRAMME-2026-12-24.md) and the [African Technology Sovereignty & Industrial Capacity Programme](docs/AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md). Research and proposed learning pathways are not claims of deployment, certification or legal institutional status.
+
 ## Public platform
 
 [FELOH public website](https://donfelohke.github.io/) is the primary audience-facing front door. This Corpus remains the shared source of record for identity, terminology, governance, evidence and cross-project navigation.
