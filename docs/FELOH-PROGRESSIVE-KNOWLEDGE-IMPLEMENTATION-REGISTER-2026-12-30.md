@@ -107,33 +107,45 @@ Non-negotiable principles (five-repository architecture, specialist authority, n
 **AI suggests. The human decides.**
 
 
-## 8. Public progression tranche — PR prepared 30 December 2026
+## 8. Public progression and specialist implementation · 30 December 2026
 
-**Implementation candidate:** [donfelohke.github.io PR #417 — Add progressive knowledge entry points and MAVERIK pathway](https://github.com/donfelohke/donfelohke.github.io/pull/417). The PR is open and unmerged; its work is therefore recorded as proposed for review, not as deployed or accepted completion.
+**Public implementation:** [Website PR #417](https://github.com/donfelohke/donfelohke.github.io/pull/417) is MERGED at `9344727118f4e180d1c0bdc2d97fc81d6bbdeb2d`. The main-branch Site checks, Static site validation and GitHub Pages workflows completed successfully. Automated deployment is evidenced; independent browser/device and accessibility review remains open.
 
-| Surface | Proposed change | Evidence / review state |
+### Public pathway → specialist source
+
+| Public subject | Specialist source of truth | Maintained materials and practice |
 |---|---|---|
-| Homepage | Add a direct entry from FELOH orientation to guided subject pathways | PR #417; NAKEBUSEN commercial content unchanged |
-| Practices | Add a progression section linking to the pathway index and canonical architecture | PR #417; human review pending |
-| Research Atlas | Expose the canonical Progressive Knowledge Architecture alongside guided pathways | PR #417; human review pending |
-| Work | Add a WARENA GNU/MAVERIK archive metadata auditor pathway | PR #417; grounded in existing tool, case study and synthetic-fixture tests |
+| The Land Before Kenya | [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | [Source-to-Claim Research Practicum](subjects/SOURCE-TO-CLAIM-RESEARCH-PRACTICUM-2026-12-30.md): source ledger, claim/evidence matrix, uncertainty log, research note and peer review. |
+| Movement + Compute | [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) | [Movement + Compute Practicum](https://github.com/donfelohke/GENJE-Digital-Natives/blob/main/docs/learning/MOVEMENT-AND-COMPUTE-PRACTICUM-2026-12-30.md): phrase annotation, notation comparison, editable response, critique and revision. |
+| Reflective Computing · Compute Mirror | [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) | [Compute Mirror Research Practicum](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/learning/COMPUTE-MIRROR-RESEARCH-PRACTICUM-2026-12-30.md): paper-first architecture, power/data tracing, pre-registration and privacy review. |
+| GNU/MAVERIK archive metadata auditor | [WARENA](https://github.com/donfelohke/WARENA-Digital) | [Local-First Reproducible Systems Practicum](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/learning/LOCAL-FIRST-REPRODUCIBLE-SYSTEMS-PRACTICUM-2026-12-30.md): provenance, clean reproduction, offline/recovery tests and handover. |
 
-### MAVERIK pathway acceptance boundary
+The website remains a navigation/publication layer. Subject content, methods, tools, review and evidence are maintained by the relevant specialist repository.
 
-The proposed pathway explicitly distinguishes metadata inventory from extraction, malware scanning, source authentication and build validation. Its first practice task runs the existing synthetic regression suite; it does not require acquiring or processing an original historical archive. The original GNU/MAVERIK source remains unauthenticated, unextracted and unbuilt.
+### Additional specialist learning structures
 
-### Validation recorded
+| Repository | Maintained structure | Status and boundary |
+|---|---|---|
+| [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | [Loc-Care Craft and Service Quality Practicum](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/learning/LOC-CARE-CRAFT-AND-SERVICE-QUALITY-PRACTICUM-2026-12-30.md) | Owner-review draft. Practitioner approval required for procedures, tools/materials, hygiene, aftercare and assessment before operational use. No public training offer or service change. |
+| [Gallery](https://github.com/donfelohke/Gallery) | [Asset Rights and Publication Review Practicum](https://github.com/donfelohke/Gallery/blob/main/docs/learning/ASSET-RIGHTS-AND-PUBLICATION-REVIEW-PRACTICUM-2026-12-30.md) | Synthetic-case-first reviewer learning. Does not delegate publication approval or replace the canonical asset-state model. |
 
-- Four edited HTML files were fetched from the PR branch and checked for balanced `section` and `article` elements.
-- Homepage, practices and Research Atlas entry links to `work.html#pathways` were confirmed in the branch content.
-- The MAVERIK pathway and its source links were confirmed in `work.html`.
-- No new public route was added, so the sitemap was not changed.
-- Full CI, browser rendering, mobile review, accessibility review and merge/deployment verification remain open.
+### Validation and maturity
 
-### Register status
+- Black-Afrika PR #290 merged. Corpus documentation validation passed; ecosystem link-integrity workflow remains pending at the time of this register update.
+- WARENA PR #144, GENJE PR #104, IKAI PR #109, NAKEBUSEN PR #105 and Gallery PR #73 merged. Their PR-branch baseline/validation workflows passed; IKAI validate/build passed and deployment was correctly skipped for the PR context.
+- Website PR #417 merged. Main-branch site checks, static validation and GitHub Pages deployment passed.
+- All six practicum documents are present on their repositories' `main` branches and linked from the local documentation indexes.
+- No learner cohort, pilot output, independent competence assessment, accreditation or institutional operating capacity is claimed merely because a practicum document exists.
 
-- [ ] Public-site structural revision accepted and deployed.
-- [ ] MAVERIK priority pathway accepted and deployed.
-- [ ] Full validation and accessibility gates passed.
+### Acceptance and maintenance gates
 
-Do not close these criteria on the basis of an open pull request. Update this register after review, merge and deployment evidence are available.
+- [x] Public pathways link to specialist-maintained materials and exercises.
+- [x] Each specialist record includes concepts, materials, tools, guided practice, assessment/review, application and further references.
+- [x] Repository-specific authority, rights and commercial boundaries are preserved.
+- [ ] Run and review a pilot for the Black-Afrika, WARENA, GENJE and IKAI learning designs; record actual outputs, reviewer findings and revisions.
+- [ ] NAKEBUSEN practitioner approves all service-specific procedures, hygiene controls, materials, rubric and supervision rules before operational use.
+- [ ] Gallery completes reviewer calibration using synthetic cases and reconciles any policy gaps.
+- [ ] Complete independent browser, mobile and accessibility review of the public pathways.
+- [ ] Assign maintainers and confirm a recurring review date for each programme.
+
+A link, document or successful CI run is not proof of learner competence, operational qualification or institutional readiness. Update this register only when corresponding evidence exists. **ONLY NAKEBUSEN TRANSACTS.**
