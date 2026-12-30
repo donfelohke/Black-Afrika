@@ -1102,3 +1102,14 @@ Review status: INITIAL SOURCE-PAGE SCREENED / COUNTRY LAW AND IMPLEMENTATION REV
 | SRC-SUDO-20261230-005 | MIT OpenCourseWare, https://ocw.mit.edu/ | Candidate course materials for mathematics, science, computing and engineering | Course-specific terms and embedded third-party rights must be checked individually |
 
 Review status: OFFICIAL SOURCE-PAGE SCREENED / RESOURCE-BY-RESOURCE EDITION, LICENCE AND PEDAGOGICAL REVIEW PENDING.
+
+
+## Constitution of Kenya, 2010 — source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Verification boundary |
+|---|---|---|---|
+| SRC-KNO-20261230-001 | Kenya Presidential Library and Archiving, *Constitution of Kenya, 2010*, catalogue KPL-DOC-194, https://presidentiallibrary.go.ke/documents/constitution-kenya-2010 ; linked PDF https://presidentiallibrary.go.ke/sites/default/files/2026-06/The%20Constitution%20of%20Kenya%202010_0.pdf | Archival candidate for the promulgated 2010 text; catalogue identifies Government of Kenya / Constitutional Review Commission, delivery on 27 August 2010 and National Archives archival location | Catalogue reports 290 pages while linked PDF is exposed as 137 PDF pages; inspect actual file, resolve pagination and authenticity, capture binary and SHA-256 before transcription |
+| SRC-KNO-20261230-002 | Parliament of Kenya, *The Constitution of Kenya, 2010* (Rev. 2010), published by the National Council for Law Reporting with the authority of the Attorney-General, https://parliament.go.ke/sites/default/files/2025-04/The_Constitution_of_Kenya_2010.pdf | Official Parliament-hosted NCLR reprint; comparison witness for text, articles and schedules | Distinguish reprint/consolidation from promulgated archival edition; inspect complete PDF, notes and appended subsidiary material; binary checksum not yet captured |
+| SRC-KNO-20261230-003 | Kenya Law / National Council for Law Reporting, Constitution of Kenya, 2010 online source route, https://new.kenyalaw.org/akn/ke/act/2010/constitution/eng@2010-09-03/source | Official legal-information route for versioned text and later legal developments | Anti-bot / JavaScript verification prevented content inspection during this review; exact version and amendment history remain unverified |
+
+Review status: OFFICIAL SOURCE CANDIDATES LOCATED / SOURCE-METADATA SCREENED / BINARY PRESERVATION, VERSION COMPARISON AND VERBATIM TRANSCRIPTION PENDING.
