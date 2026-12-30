@@ -183,6 +183,7 @@ Governing directive: **EVERYTHING. CONNECTED. DOCUMENTED.** No claim that resear
 ## African technology sovereignty and industrial capacity · 12 December 2026
 
 - [African Technology Sovereignty & Industrial Capacity Research Programme](AFRICAN-TECHNOLOGY-SOVEREIGNTY-AND-INDUSTRIAL-CAPACITY-PROGRAMME-2026-12-12.md) — country-by-country and sector-by-sector research on local design, manufacturing, software, AI, electronics, communications, robotics, energy, industrial value chains and regional capability. Kenya OSPO, KenStack and Konza are initial case studies. RESEARCH / PROGRAMME ARCHITECTURE.
+- [SUDO SCIENCE — Federated Science, Engineering & Capability Programme](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) — cross-cutting curriculum and applied-capability architecture connecting fundamental science, computing, engineering, industrial practice, energy, governance and creative technology. Programme architecture only; curriculum benchmarking, laboratories and pilots remain outstanding.
 
 ## 0B. Turkana lexical records and NAKEBUSEN naming evidence · 12 December 2026
 
