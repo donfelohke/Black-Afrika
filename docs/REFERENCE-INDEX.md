@@ -2,6 +2,13 @@
 
 This is the comprehensive inventory of research, governance and specialist records. For the concise current entry point, use [Documentation Start](README.md). This index is navigational, not a second canonical source.
 
+## New programme addition · 30 December 2026
+
+- [African Spiritual & Intellectual Inheritance Programme](../programmes/african-spiritual-intellectual-inheritance/README.md) — eight-school programme architecture spanning African spiritual traditions, ancient wisdom, indigenous cosmologies, African Christianity and Islam, sages and thinkers, institutions, historical transformation and intellectual renewal.
+- [Eight-school curriculum](../programmes/african-spiritual-intellectual-inheritance/CURRICULUM.md) — units, learning outcomes, practice and assessment evidence.
+- [Research and community-ethics protocol](../programmes/african-spiritual-intellectual-inheritance/RESEARCH-PROTOCOL.md) — evidence status, source evaluation, oral-history ethics, sacred knowledge restrictions and publication gates.
+- [Pilot course specifications](../programmes/african-spiritual-intellectual-inheritance/PILOT-COURSES.md) — Ptahhotep/Ma'at; Ifá/Orunmila; African Christianity and Islam. Specifications only, not completed courses.
+
 ## Current entry points and December research additions · 12 December 2026
 
 - [FELOH Documentation Register](FELOH-DOCUMENTATION-REGISTER-2026-12-03.md) — ten-repository inventory baseline and dated 12 December audit update.
