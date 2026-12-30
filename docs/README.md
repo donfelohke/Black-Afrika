@@ -14,6 +14,10 @@ Start with the [FELOH Canonical Authority & Supersession Register](FELOH-CANONIC
 
 **Application records:** [Portfolio Application & Completeness Audit](FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) · [Subject Review Record Template](FELOH-SUBJECT-REVIEW-RECORD-TEMPLATE-2026-12-30.md) · [Source-to-Claim Research Practicum](subjects/SOURCE-TO-CLAIM-RESEARCH-PRACTICUM-2026-12-30.md).
 
+## Beauty · Technology · Expression · 30 December 2026
+
+- [FELOH Beauty · Technology · Expression — Integration Architecture](FELOH-BEAUTY-TECHNOLOGY-EXPRESSION-INTEGRATION-2026-12-30.md) — three-dimensional framework connecting beauty knowledge and care, tools and engineering, craft and creative expression; includes the existing twelve-division crosswalk, repository responsibilities, labs as design targets, competency progression, safety and implementation sequence. Companion to the Complete Beauty Programme, not a replacement.
+
 ## Canonical identity
 
 - [FELOH Identity Consolidation — 29 December 2026](FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md) — F3L0H as the single public founder identity; handle, signature, retired aliases and historical-preservation rules.
