@@ -1104,3 +1104,36 @@ These claims establish a Kenya/EAC research baseline only. They do not amount to
 - **Source:** SRC-CSOV-20261230-020.
 - **Editorial status:** VERIFIED AT OFFICIAL AU TREATY-PAGE LEVEL.
 - **Limits:** Party status, protocols, safeguards and national compliance require separate verification.
+
+
+## SUDO SCIENCE — education, open resources and research governance · 30 December 2026
+
+### CLM-SUDO-20261230-001 — UNESCO defines OER by public-domain status or an open licence that permits reuse and adaptation
+- **Claim:** UNESCO describes Open Educational Resources as learning, teaching and research materials in any format that are in the public domain or under an open licence permitting no-cost access, reuse, repurposing, adaptation and redistribution.
+- **Source:** SRC-SUDO-20261230-001.
+- **Editorial status:** VERIFIED AT UNESCO SOURCE-PAGE LEVEL.
+- **Limits:** This definition does not grant permission to reuse a particular linked resource; verify the specific work, licence and embedded third-party content.
+
+### CLM-SUDO-20261230-002 — UNESCO's Open Science Recommendation recognises justified restrictions on openness
+- **Claim:** UNESCO's Recommendation describes open science as inclusive and equitable, while recognising that access may need to be restricted for privacy, human rights, confidentiality, intellectual property and sacred or secret Indigenous knowledge among other grounds.
+- **Source:** SRC-SUDO-20261230-002.
+- **Editorial status:** VERIFIED AGAINST UNESCO RECOMMENDATION TEXT.
+- **Limits:** Apply restrictions proportionately; this is not a blanket basis for withholding public-interest information.
+
+### CLM-SUDO-20261230-003 — TVETA publishes Kenyan TVET standards including CBETA and RPL
+- **Claim:** TVETA's published standards catalogue identifies a Competency-Based Education, Training and Assessment standard (TVETS 01:2023, second edition) and a Recognition of Prior Learning standard (TVETS 08:2023).
+- **Source:** SRC-SUDO-20261230-003.
+- **Editorial status:** VERIFIED AT TVETA CATALOGUE PAGE LEVEL.
+- **Limits:** This does not establish that SUDO SCIENCE is approved, accredited, registered or authorised to assess/certify learners.
+
+### CLM-SUDO-20261230-004 — TVET CDACC describes its role in curriculum development, examinations, competence assessment and certification
+- **Claim:** TVET CDACC's published FAQ describes its mandate to design/develop curricula, conduct examinations, assess competence and certify in TVET, and outlines a CBET curriculum development sequence.
+- **Source:** SRC-SUDO-20261230-004.
+- **Editorial status:** VERIFIED AT CDACC FAQ SOURCE-PAGE LEVEL.
+- **Limits:** The FAQ is an institutional summary; confirm current procedures and awarding authority for any actual programme.
+
+### CLM-SUDO-20261230-005 — MIT OpenCourseWare publishes free online course materials
+- **Claim:** MIT OpenCourseWare states that it publishes materials from more than 2,500 MIT courses for learners and educators.
+- **Source:** SRC-SUDO-20261230-005.
+- **Editorial status:** VERIFIED AT OCW LANDING-PAGE LEVEL.
+- **Limits:** Availability does not imply that all course materials have identical licences or that all third-party content can be redistributed.
