@@ -1051,3 +1051,22 @@ Review status: SOURCE-PAGE SCREENED / FULL TEXT AND CRITICAL LITERATURE REVIEW P
 | SRC-MOB-20261230-009 | AU — AUCER/AULER Fourth Joint Meeting, 10 December 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Reparations machinery and 2026–2035 Decade wording | Does not resolve separate ACHPR 2026–2036 discrepancy |
 
 Review status: OFFICIAL SOURCE-PAGE SCREENED / FULL STATUTE, TREATY ANNEX AND COUNTRY IMPLEMENTATION REVIEW PENDING.
+
+
+## EAC country-level mobility source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-MOB-20261230-010 | Burundi, Law No. 1/25 of 5 November 2021 on regulation of migration, https://rimap.unhcr.org/node/40328 | Legal text record; scope and migration authority | Obtain official Gazette copy and implementing regulations |
+| SRC-MOB-20261230-011 | DRC Journal Officiel, Ministerial Order No. 030/CAB/MINETAT/FMM/JTN/10/2025 of 15 October 2025, https://annuairetravail.gouv.cd/admin/pdf_storage/arr-t-ministerminist-riel-n-030-cab-minetat-fmm-jtn-10-2025-du-15-octobre-2025-fixant-les-pourcentages-maxima-autoris-s-des-travailleurs-etrangers-au-sein-des-entreprises-1_695833b67a79a.pdf | Official Gazette provisions on foreign-worker cards, national priority and quotas | Confirm full Gazette issue, authority, commencement and amendments |
+| SRC-MOB-20261230-012 | Rwanda Directorate General of Immigration and Emigration — Employment Permits, https://www.migration.gov.rw/our-services/permit/employment | Official permit classes including C2 artist/player and H4 regional artisan | Confirm current fees, short-term activity and self-employment scope |
+| SRC-MOB-20261230-013 | Federal Government of Somalia — Work Permit, https://www.somalia.gov.so/services/work-permit | Official service description and responsible Ministry | Obtain current regulations and verify federal/member-state territorial application |
+| SRC-MOB-20261230-014 | ILO NATLEX — Somali Immigration Law 2023, https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=118290 | National immigration law record, date and scope | Retrieve original Somali-language law and authoritative translation |
+| SRC-MOB-20261230-015 | South Sudan Ministry of Labour — Work Permit Applications, https://mol.gov.ss/page/work-permit-applications | Official work-permit procedure and documentary requirements | Confirm current procedure, fees and consolidated law |
+| SRC-MOB-20261230-016 | South Sudan Ministry of Foreign Affairs — Passports and Immigration Act 2011, https://mofaic.gov.ss/wp-content/uploads/2023/03/Passport-and-Immigration-Act-2011.pdf | Officially hosted immigration statute, including residence provisions | Check amendments, regulations and EAC implementation |
+| SRC-MOB-20261230-017 | Tanzania e-permit — Work Permit Guidelines, https://epermit.kazi.go.tz/main/guidelines | Official work-permit classes, fees and duration | Check current date, legal basis and fee updates |
+| SRC-MOB-20261230-018 | Tanzania Immigration Department — Residence Permits, https://www.immigration.go.tz/websiteportal/uploads/information_links/info_link_20260730_195800_61c7c7338a.pdf | Official residence class and process summary | Confirm current portal content and 2024 statutory amendments |
+| SRC-MOB-20261230-019 | Uganda Directorate of Citizenship and Immigration Control — Entry Permit, https://www.immigration.go.ug/index.php/permit/entry-permit | Official permit categories and published EAC fee treatment | Verify current fee schedule and legal basis |
+| SRC-MOB-20261230-020 | Uganda Citizenship and Immigration Control Act, consolidated to 31 December 2023, ULII, https://ulii.org/en/akn/ug/act/1999/3/eng%402023-12-31 | Accessible consolidated statute | Cross-check against Uganda Gazette and later amendments |
+
+Review status: INITIAL SOURCE-PAGE SCREENED / COUNTRY LAW AND IMPLEMENTATION REVIEW PENDING.
