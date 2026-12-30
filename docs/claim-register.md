@@ -1047,3 +1047,60 @@ These claims establish a Kenya/EAC research baseline only. They do not amount to
 - **Source:** SRC-MOB-20261230-015.
 - **Editorial status:** VERIFIED AS PUBLISHED GOVERNMENT SERVICE GUIDANCE.
 - **Limits:** Current fees, statutory authority, exemptions and practical implementation require confirmation.
+
+
+## Collective Sovereignty execution frameworks — bounded claims · 30 December 2026
+
+### CLM-CSOV-20261230-007 — The AU recognises 55 Member States
+- **Claim:** The AU's official Member States page lists 55 Member States.
+- **Source:** SRC-CSOV-20261230-010.
+- **Editorial status:** VERIFIED AT OFFICIAL AU MEMBER-STATE PAGE LEVEL.
+- **Limits:** This establishes the register's coverage universe, not uniform continental law or REC membership.
+
+### CLM-CSOV-20261230-008 — The continental Free Movement Protocol remained below its entry-into-force ratification threshold in the AU's 21 December 2026 update
+- **Claim:** The AU stated that the Protocol still lacked the 15 national ratifications required to take legal effect.
+- **Source:** SRC-CSOV-20261230-011.
+- **Editorial status:** VERIFIED AS DATE-BOUNDED AU STATEMENT.
+- **Limits:** Refresh the AU depositary status before publication; do not infer that regional instruments are inoperative.
+
+### CLM-CSOV-20261230-009 — The ICA defines cooperatives through voluntary association, joint ownership and democratic control
+- **Claim:** The ICA's Statement on the Cooperative Identity defines a cooperative as an autonomous voluntary association meeting members' shared needs through a jointly owned and democratically controlled enterprise.
+- **Source:** SRC-CSOV-20261230-012.
+- **Editorial status:** VERIFIED AS ICA NORMATIVE DEFINITION.
+- **Limits:** Actual national legal forms, member rights and implementation vary.
+
+### CLM-CSOV-20261230-010 — ILO Recommendation 193 is an international recommendation concerning cooperative promotion
+- **Claim:** ILO Recommendation 193 addresses cooperative promotion and recognises cooperatives' potential contribution to employment, resource mobilisation, investment and participation.
+- **Source:** SRC-CSOV-20261230-013.
+- **Editorial status:** VERIFIED AT ILO NORMLEX SOURCE LEVEL.
+- **Limits:** It is a Recommendation, not a binding convention; national adoption and law must be assessed.
+
+### CLM-CSOV-20261230-011 — Ostrom's commons principles are analytical design principles, not a universal institutional template
+- **Claim:** Ostrom's Nobel Prize lecture describes design principles associated with long-enduring common-pool resource institutions, including boundaries, locally congruent rules, collective choice, monitoring, graduated sanctions, conflict resolution, recognition of local rule-making and nested enterprises.
+- **Source:** SRC-CSOV-20261230-014.
+- **Editorial status:** VERIFIED AS ATTRIBUTED SCHOLARLY FRAMEWORK.
+- **Limits:** Adaptation to digital, cultural, urban or other commons requires separate analysis.
+
+### CLM-CSOV-20261230-012 — Free Software and Open Source have distinct published definitions and emphases
+- **Claim:** GNU describes Free Software in terms of four user freedoms, while the OSI's Open Source Definition sets licence criteria including source code, derived works and non-discrimination.
+- **Sources:** SRC-CSOV-20261230-016; SRC-CSOV-20261230-017.
+- **Editorial status:** VERIFIED AT RESPECTIVE ORGANISATION'S DEFINITION LEVEL.
+- **Limits:** Neither definition by itself determines company ownership, data control, platform governance or revenue distribution.
+
+### CLM-CSOV-20261230-013 — UN General Assembly adopted resolution A/RES/80/250 on 25 March 2026
+- **Claim:** The UN Digital Library records the adoption of A/RES/80/250 on 25 March 2026.
+- **Source:** SRC-CSOV-20261230-018.
+- **Editorial status:** VERIFIED AGAINST UN DIGITAL LIBRARY RECORD.
+- **Limits:** Do not treat the resolution alone as a judicial determination of a specific respondent's liability or an automatic individual compensation award.
+
+### CLM-CSOV-20261230-014 — AU materials describe a 2026–2035 reparations decade and a Common African Position process
+- **Claim:** The AU's 10 December 2026 AUCER/AULER meeting page describes a 2026–2035 Decade of Justice through Reparations and work on a Common African Position and Programme of Action.
+- **Source:** SRC-CSOV-20261230-019.
+- **Editorial status:** VERIFIED AS AU MEETING-PAGE DESCRIPTION.
+- **Limits:** A previously identified ACHPR source gives a different end-year; discrepancy remains unresolved and must not be silently harmonised.
+
+### CLM-CSOV-20261230-015 — The Treaty of Pelindaba entered into force on 15 July 2009
+- **Claim:** The AU treaty page records adoption on 11 April 1996 and entry into force on 15 July 2009.
+- **Source:** SRC-CSOV-20261230-020.
+- **Editorial status:** VERIFIED AT OFFICIAL AU TREATY-PAGE LEVEL.
+- **Limits:** Party status, protocols, safeguards and national compliance require separate verification.
