@@ -38,9 +38,9 @@ The following are the latest default-branch commits returned by GitHub commit se
 | [donfelohke.github.io](https://github.com/donfelohke/donfelohke.github.io) | FELOH public website and audience routing | `7a79127e206e9feedf0617514b86ff41c5e2e0d7` |
 | [donfelohke](https://github.com/donfelohke/donfelohke) | F3L0H founder profile and portfolio orientation | `223b9c3bed477f1cda8fb62d5c22a583976d34f6` |
 | [Black-Afrika](https://github.com/donfelohke/Black-Afrika) | Research & Knowledge Preservation; shared FELOH Corpus governance | `b8ce19afe19b24276a32994b5dd41fd31f392778` |
-| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `590ff3ff78c10406849076f4ce8fc7138bc2f3f8` |
-| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative Expression | `06a0111107fee52dcd8d674b4b59fa01dffc9ec4` |
-| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research & Experimentation | `053aa20625adbc65fbc95fcac50ff6dbd84295ce` |
+| [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) | Engineering & Technology | `cd739290d859cc03a66808ad6ee5db4c1449cfbd` |
+| [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) | Creative Expression | `5eab1f60903bd12cf923d1531a52115ae0031e11` |
+| [IKAI-Reflective-Computing](https://github.com/donfelohke/IKAI-Reflective-Computing) | Research & Experimentation | `381c004c35cfa17511b45970a3d6963639a22675` |
 | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) | Commercial & Cultural Expression; sole transaction authority | `c282b35b3a86638a9e70f7e8b61122f4167396df` |
 | [Gallery](https://github.com/donfelohke/Gallery) | Asset provenance, rights, consent and publication approval | `d6daf80654a19c5cd05e34e84d6607ef770a8253` |
 
@@ -63,7 +63,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ### AUD-001 — Refresh current cross-repository link-integrity evidence
 
-- **Repository/path:** Black-Afrika workflow run #951 / #975 (workflow definition path not yet confirmed from the tracked-file inventory); cross-repository target set is the eight repositories in §2.
+- **Repository/path:** [Black-Afrika/.github/workflows/ecosystem-link-integrity.yml](https://github.com/donfelohke/Black-Afrika/blob/main/.github/workflows/ecosystem-link-integrity.yml); cross-repository target set is the eight repositories in §2.
 - **Class / severity:** Control gap / P1 release-evidence dependency.
 - **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #975 on current snapshot `b8ce19afe19b24276a32994b5dd41fd31f392778` was pending at read-back.
 - **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
@@ -105,9 +105,9 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** [IKAI/docs/privacy-model.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/docs/privacy-model.md); [IKAI/SECURITY.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/SECURITY.md); [IKAI/GOVERNANCE.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/GOVERNANCE.md).
 - **Class / severity:** Control gap / P1 before any participant-data study or deployment.
-- **Evidence:** The privacy model requires purpose, authority, data inventory, processing location, access, persistence, export/correction and deletion records. It explicitly states that a policy document alone is not an implementation audit. Security guidance says the repository does not assert automated scanning or branch protection.
+- **Evidence:** The privacy model requires purpose, authority, data inventory, processing location, access, persistence, export/correction and deletion records. It explicitly states that a policy document alone is not an implementation audit. The current tree contains `.github/workflows/validate.yml` and a static Jekyll portal build, but no dedicated functional test suite for prototype data flows. Security guidance says the repository does not assert automated scanning or branch protection.
 - **Finding:** Privacy principles and required controls are documented; operational data-flow and test evidence for each actual prototype/study has not been established by this audit.
-- **Dependency:** Inventory of implemented prototypes, hardware/software revisions and any real data flows. Use synthetic data for validation where possible.
+- **Dependency:** Inventory of implemented prototypes and their hardware/software revisions; `docs/privacy-model.md`; `docs/IKAI-COMPUTE-MIRROR-MK1-SPECIFICATION-2026-12-26.md`; any real data flows. Use synthetic data for validation where possible.
 - **Remediation:** For each prototype, produce a data-flow diagram and threat model; test consent/withdrawal, capture-off, local-only operation, access, retention, export and deletion; document logs and failure states. Do not collect participant data until the relevant safeguards are approved and tested.
 - **Acceptance:** Every active prototype has a named version, test report and data-flow record; tests demonstrate the declared controls; no diagnostic, scoring, face-identification, covert-monitoring or undisclosed cloud behaviour is introduced.
 
@@ -126,8 +126,8 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Repository/path:** [WARENA/README.md](https://github.com/donfelohke/WARENA-Digital/blob/main/README.md); [WARENA/docs/PROJECT-OVERVIEW-2026-12-29.md](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/PROJECT-OVERVIEW-2026-12-29.md); [WARENA/CONTRIBUTING.md](https://github.com/donfelohke/WARENA-Digital/blob/main/CONTRIBUTING.md); [WARENA/GOVERNANCE.md](https://github.com/donfelohke/WARENA-Digital/blob/main/GOVERNANCE.md).
 - **Class / severity:** Control gap / P2.
 - **Evidence:** WARENA governance and contribution guidance require exact assumptions, commands, observed results, rollback/recovery and reproducibility evidence. The observed current workflow is named `Validate repository baseline` and passed; the workflow name/result alone does not establish a reproducible system build or operational deployment.
-- **Finding:** Repository documentation and baseline CI pass. The audit has not yet tied each material operational/reproducibility claim to a clean-build record, pinned inputs, command transcript and independent rerun.
-- **Dependency:** Full WARENA tracked-file and executable-artefact inventory; declared Guix/Nix manifests, scripts, hardware assumptions and test targets where present.
+- **Finding:** The repository has a reproducibility plan, a proposal-stage environment runbook, and a passing test for one read-only historical archive-audit utility. The audit has not yet tied any claimed deployed host/system environment to a clean-build record, pinned inputs, command transcript and independent rerun.
+- **Dependency:** Full WARENA tracked-file inventory; `docs/reproducibility-plan.md`; `docs/reproducible-environment-runbook.md`; `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py`; declared Guix/Nix manifests, scripts and hardware assumptions where present.
 - **Remediation:** Create or refresh reproducibility records for each executable artefact; pin upstream inputs and tool versions; document hardware and network assumptions; perform clean build/rebuild or explicitly classify the item as research/design only.
 - **Acceptance:** Each claimed reproducible artefact has a commit-pinned recipe, dependency closure, environment, commands, exit status, output hashes where useful, and a second clean run or documented reason it cannot be reproduced.
 
@@ -171,20 +171,51 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** After A–D, execute the full #187 viewport, keyboard, screen-reader, focus, contrast, zoom, reduced-motion, CTA and live-route matrix; complete all six secondary translations and human editorial review under #391.
 - **Acceptance:** Browser report identifies deployed SHA, routes, devices, viewport sizes, assistive technologies, results and defects; Kiswahili review is signed off; all critical and high defects are fixed and re-tested before closing the release gate.
 
+### AUD-012 — Establish enforceable main-branch review and status-check controls
+
+- **Repository/path:** `main` branch settings and repository rulesets for all eight repositories; current visible rulesets are [Website protect-main](https://github.com/donfelohke/donfelohke.github.io/rules/25816590) and [Black-Afrika protect-main](https://github.com/donfelohke/Black-Afrika/rules/25816591).
+- **Class / severity:** Governance/security control gap / P1 for repositories publishing production-facing or rights-sensitive changes; P2 for the remaining documentation-only repositories.
+- **Evidence:** GitHub branch metadata reports `protected=true` only for Website and Black-Afrika. Founder profile, WARENA, GENJE, IKAI, NAKEBUSEN and Gallery report `protected=false`; their repository rulesets endpoint returned an empty list. The two active rulesets enforce only `deletion` and `non_fast_forward`, and both grant repository-role bypass mode `always`. No required PR review or status-check rule appears in the visible ruleset definitions. The branch-protection detail endpoint returned HTTP 403 for Website and Black-Afrika, so legacy protection details could not be independently verified.
+- **Finding:** Six default branches have no visible active repository ruleset; the two existing rulesets protect against deletion and force-push but do not enforce the review/CI gates described in repository contribution guidance.
+- **Dependency:** Owner/admin decision on required review count, status checks, emergency bypass policy and treatment of repositories where the workflow is documentation-only. The connected integration did not provide branch-protection administration access.
+- **Remediation:** Design one consistent main-branch protection baseline. Require pull requests for substantive changes; require the repository's relevant validation workflows; block force-push and deletion; restrict bypass to a documented emergency role/process; record any justified repository-specific exception. Do not enable required checks until their exact check names and successful branch runs are verified.
+- **Acceptance:** All eight main branches have an active, readable ruleset or an explicitly approved exception; rules require PR review and the correct passing checks; bypass is restricted and documented; a test PR demonstrates that direct push or missing checks cannot bypass the intended gate; settings are re-read after application.
+
 ## 4. Repository-by-repository coverage ledger
 
-| Repository | Files inspected in this baseline | Current disposition |
-|---|---|---|
-| Website | `README.md`, `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md`, `GOVERNANCE.md`, `docs/RELEASE-CHECKLIST.md`, `docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md` | CI/deployment passed on snapshot; browser and bilingual release gates open |
-| Founder profile | `README.md`, `LICENSE`, `SECURITY.md`, `CONTRIBUTING.md` | Documentation link validation passed; account-level metadata not inspected |
-| Black-Afrika | `README.md`, `LICENSE`, `LICENSING.md`, `SECURITY.md`, `CONTRIBUTING.md`, `GOVERNANCE.md`, `docs/README.md`, authority register, identity policy, licensing matrix and copyleft policy | Knowledge-base validation passed; current ecosystem link run pending at read-back; semantic audit open |
-| WARENA | `README.md`, `docs/PROJECT-OVERVIEW-2026-12-29.md`, `LICENSE`, `LICENSING.md`, `SECURITY.md`, `CONTRIBUTING.md`, `GOVERNANCE.md` | Baseline validation passed; reproducibility/runtime evidence not yet audited end-to-end |
-| GENJE | `README.md`, `docs/PROJECT-OVERVIEW-2026-12-29.md`, `LICENSE`, `LICENSING.md`, `SECURITY.md`, `CONTRIBUTING.md`, `GOVERNANCE.md` | Baseline validation passed; per-work rights/release ledger review open |
-| IKAI | `README.md`, `docs/PROJECT-OVERVIEW-2026-12-29.md`, `LICENSE`, `LICENSING.md`, `SECURITY.md`, `CONTRIBUTING.md`, `GOVERNANCE.md`, `docs/privacy-model.md`, `AI-ASSISTED-DEVELOPMENT.md` | Portal build passed; licensing wording reconciliation and implementation-level privacy evidence open |
-| NAKEBUSEN | `README.md`, `docs/PROJECT-OVERVIEW-2026-12-29.md`, `LICENSE`, `LICENSING.md`, `SECURITY.md`, `CONTRIBUTING.md`, `GOVERNANCE.md`, `docs/service-catalogue.md` | Baseline validation passed; public facts reconciliation still required |
-| Gallery | `README.md`, `ASSET-MANIFEST.md`, `CURATION-QUEUE.md`, `ASSET-APPROVAL-WORKFLOW.md`, `SECURITY.md`, `CONTRIBUTING.md` | Governance baseline passed; intake refresh and operational approval-state review open |
+A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,080 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
 
-**Coverage limitation:** This is a focused baseline over identity, governance, security, licensing, contribution, service, privacy, asset and workflow control files. It is not yet a complete inspection of every tracked file, dependency, code path, workflow definition, release artifact or repository setting. The table above is an inspected-file list, not a claim of exhaustive inventory.
+| Repository | Tracked files | Workflow definitions | Test files / executable validation | Current disposition |
+|---|---:|---|---|---|
+| Website | 176 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
+| Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
+| Black-Afrika | 417 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #975 pending at read-back; PR run #978 passed local checks, external URL audit skipped |
+| WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
+| GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
+| IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 open; privacy implementation evidence open |
+| NAKEBUSEN | 76 | `.github/workflows/validate.yml` | Service-catalogue, price, payment-boundary and required-document assertions; no separate test directory | Baseline validation passed; public facts reconciliation still required |
+| Gallery | 38 | `.github/workflows/validate.yml` | Asset-manifest and governance assertions; no separate test directory | Governance baseline passed; intake refresh and operational approval-state review open |
+
+### 4.1 Main-branch protection read-back
+
+GitHub branch metadata and repository rulesets were inspected for all eight repositories.
+
+| Repository | `main` protected flag | Active repository ruleset |
+|---|---|---|
+| Website | true | `protect-main` — active |
+| Founder profile | false | None returned |
+| Black-Afrika | true | `protect-main` — active |
+| WARENA | false | None returned |
+| GENJE | false | None returned |
+| IKAI | false | None returned |
+| NAKEBUSEN | false | None returned |
+| Gallery | false | None returned |
+
+The two visible rulesets (Website and Black-Afrika) enforce only branch deletion and non-fast-forward prevention. Both allow repository-role bypass with mode `always`. No required pull-request review or required status-check rule was present in the returned ruleset definitions. The branch-protection detail endpoint returned HTTP 403 for the protected branches, so any additional legacy protection settings could not be independently read through this connection.
+
+### 4.2 Coverage limitation
+
+The **tracked-file inventory is complete for the eight default-branch tree snapshots** (1,080 files; no tree response was truncated). The semantic review is not complete: not every Markdown claim, code path, workflow step, dependency, binary/asset right, generated artifact, external source or repository setting has been examined. The inventory establishes the file universe; it does not certify the contents. The account-level settings and protected-branch detail endpoints remain partially inaccessible.
 
 ## 5. Tranche plan and exit criteria
 
