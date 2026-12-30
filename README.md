@@ -75,11 +75,15 @@ These are the canonical domain definitions for the four specialist practice repo
 - [FELOH Public Copy & Editorial Standard](docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — historical public editorial baseline, retained for provenance.
 - [Technical Documentation & Evidence-Led Case Study Standard](docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — detailed Diátaxis-informed technical writing, reproducible examples and case-study guidance; proposal status retained.
 
-## Subject design & knowledge progression · 30 December 2026
+## Progressive Knowledge Architecture · 30 December 2026
 
-**Owner-directed working standard.** Every subject must connect concepts, materials, tools, practice, assessment, real-world application and further references. The objective is not a large reading list; it is a system that enables progression from curiosity to competence, from competence to independent work, and from independent work to institutions that sustain knowledge and productive capability. Reading without doing is insufficient; doing without understanding is fragile.
+**Formal design requirement.** The programme moves from a collection of repositories and discovery pages to an integrated system of knowledge, practice, competence, independent production and institutional continuity.
 
-- [**FELOH Subject Design & Knowledge Progression Standard**](docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — full design rule, progression architecture and application guidance.
+- [**FELOH Progressive Knowledge Architecture**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md) — six workstreams, non-negotiable principles, implementation sequence.
+- [**Implementation Register**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md) — audit baseline, workstream status, acceptance criteria.
+- [**Subject Design & Knowledge Progression Standard**](docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — seven elements and four-stage progression.
+
+Reading without doing is insufficient. Doing without understanding is fragile. Specialist authority and the commercial boundary (ONLY NAKEBUSEN TRANSACTS) are unchanged.
 
 ## Public platform
 
@@ -87,14 +91,11 @@ These are the canonical domain definitions for the four specialist practice repo
 
 ## Start here
 
-- [**FELOH Subject Design & Knowledge Progression Standard · 30 December 2026**](docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — structural design rule for subjects and programmes across the portfolio.
+- [**FELOH Progressive Knowledge Architecture · 30 December 2026**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md) — formal design requirement for the integrated system of knowledge, practice, competence, independent production and institutional continuity.
+- [**Implementation Register**](docs/FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md) — audit baseline, workstream status and acceptance criteria.
+- [**Subject Design & Knowledge Progression Standard**](docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — seven elements and four-stage progression.
 - [FELOH Canonical Authority & Supersession Register · 30 December 2026](docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) — current identity, ownership and status vocabulary.
-- [FELOH Portfolio Documentation Reconciliation · 29 December 2026](docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md) — live eight-repository README review, canonical ownership boundaries, validation limits, outstanding workstreams and completion acceptance criteria. **PARTIALLY VERIFIED; not a completion certificate.**
-- [FELOH 347-Question Architecture Consolidation](docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — dated synthesis of the completed discovery interview and the shared ecosystem, research, technical, governance and transformation baseline. **Working discovery record; not a ratified institutional Charter or implementation claim.**
-- [GitHub Ecosystem Transformation Execution Record · 27 December 2026](docs/FELOH-GITHUB-TRANSFORMATION-EXECUTION-2026-12-27.md) — read-only inventory conclusion and first authorised implementation tranche.
-- [SHOW, DON'T TELL implementation record · 29 December 2026](docs/FELOH-SHOW-DONT-TELL-IMPLEMENTATION-RECORD-2026-12-29.md) — commits, changed surfaces, acceptance criteria and explicit release boundaries.
-- [FELOH Repository Metadata Standard · 29 December 2026](docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — canonical descriptions and topic proposals.
-- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+- [FELOH Portfolio Documentation Reconciliation · 29 December 2026](docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md) — live eight-repository README review. **PARTIALLY VERIFIED; not a completion certificate.**
 - [Documentation index](docs/README.md) — detailed navigation, current workstreams and specialist destinations.
 
 ## Practice architecture
