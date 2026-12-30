@@ -463,3 +463,10 @@ The programme is ready for substantive research only when:
 - Richard Stallman / GNU Project, “Why Open Source Misses the Point of Free Software”: https://www.gnu.org/philosophy/open-source-misses-the-point.html — Free Software's user-freedom framing; an attributed movement position, not a neutral definition of every Open Source advocate's views.
 - Yochai Benkler, *The Wealth of Networks: How Social Production Transforms Markets and Freedom* (Yale University Press, 2006; publisher page): https://yalebooks.yale.edu/book/9780300127232/the-wealth-of-networks/ — networked information economy and social production; read alongside critical scholarship.
 - Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009): https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf — design principles and polycentric governance; not a claim that all commons arrangements succeed.
+
+
+## 20. First implementation baseline — Kenya and EAC
+
+The [Kenya & EAC Mobility, Diaspora and Independent-Works Legal Baseline](research/KENYA-EAC-DIASPORA-MOBILITY-INDEPENDENT-CREATORS-BASELINE-2026-12-30.md) begins country-level execution for diaspora mobility and independent creators. It establishes a Kenya-first official-source baseline, an eight-Partner-State EAC comparison register, creator activity/legal-regime matrix and a repeatable evidence schema for all 55 AU member states.
+
+The EAC Common Market framework is distinct from the continental AU Free Movement Protocol. Kenya's constitutional dual-citizenship provisions and published immigration permit categories are recorded as an initial baseline, not personalised legal advice. Country-level status for the other seven EAC Partner States remains explicitly NOT YET VERIFIED IN THIS REGISTER; that is an evidence gap, not a conclusion about their laws or compliance.
