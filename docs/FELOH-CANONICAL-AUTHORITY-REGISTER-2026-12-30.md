@@ -28,6 +28,7 @@ A document's use of *canonical*, *constitution*, *current* or *master* does not 
 |---|---|
 | Shared identity, pillar mapping, ecosystem relationships | This register + Brand Constitution |
 | Institutional governance, evidence, editorial standards, provenance | Black-Afrika |
+| Subject design, knowledge progression and pedagogical structure of programmes | [FELOH Subject Design & Knowledge Progression Standard](FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) |
 | NAKEBUSEN service scope, prices, customer operations, payment and location facts | NAKEBUSEN-The-Black-Pearl |
 | WARENA architecture, build instructions, system status and operational evidence | WARENA-Digital |
 | IKAI protocols, experiments, limitations and research status | IKAI-Reflective-Computing |
@@ -78,6 +79,7 @@ A merged policy is not proof of execution. Passing CI is not proof of browser be
 - Prefer local-first, offline-first, reproducible and libre systems; reuse upstream work rather than recreating functioning wheels.
 - Preserve privacy, human agency, consent, cultural provenance and asset rights.
 - No asset is approved merely because it exists in a repository; Gallery approval remains a separate publication gate.
+- **Subject design:** every subject should connect concepts, materials, tools, practice, assessment, real-world application and further references, supporting progression from curiosity to competence, independent work and institutions that sustain knowledge and productive capability. See the [Subject Design & Knowledge Progression Standard](FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md).
 
 ## 8. Reconciliation queue
 - `BRAND-CONSTITUTION.md` — align pillar mapping and commercial boundary.
