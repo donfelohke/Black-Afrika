@@ -17,29 +17,15 @@ Non-negotiable principles (five-repository architecture, specialist authority, n
 ## 2. Audit baseline (pre-modification)
 
 ### Public platform (`donfelohke.github.io`)
-- Seven-route static site: index, about, practices, research, work, nakebusen, visit.
-- Strong NAKEBUSEN conversion path (services, prices, enquiry, payment verification, location).
-- Research Atlas already contains lifecycle stages, evidence classes and contribution steps — closest existing public surface to the progression model.
-- Secondary journeys remain primarily orientational; seven-element subject pathways and explicit competence/independent-work stages are largely absent.
-- Language parity incomplete on secondary routes; accessibility and deployment gates remain open as previously recorded.
+- Seven-route static site with strong NAKEBUSEN conversion path.
+- Research Atlas contains lifecycle stages and contribution steps.
+- Secondary journeys primarily orientational at audit time.
 
-### Black-Afrika / FELOH Corpus
-- Subject Design & Knowledge Progression Standard present (30 Dec 2026).
-- Dense research programmes, evidence standards, governance and institutional proposals.
-- Progression surfaces and seven-element mapping not yet systematically applied to individual research programmes at audit time.
+### Specialist repositories
+- Substantial established research, engineering, craft and creative records.
+- Progression surfaces added in the first implementation tranche.
 
-### WARENA-Digital
-- Engineering principles, Technology Constitution, case studies, research programmes and one verified read-only tool (MAVERIK auditor).
-- Progression path not yet explicit on the public README surface at audit time.
-
-### NAKEBUSEN-The-Black-Pearl
-- Service catalogue, brand standards, operating knowledge, customer journey and local access records.
-- Strong real-world application and practice elements.
-
-### GENJE-Digital-Natives / IKAI-Reflective-Computing
-- Creative and reflective-computing records present; public progression surfaces minimal at audit time.
-
-**Audit conclusion:** Established work is substantial. Implementation must extend and cross-link rather than rewrite. Gaps are structural (missing progression and seven-element mapping), not absence of underlying material.
+**Audit conclusion:** Established work is substantial. Implementation extends and cross-links rather than rewrites.
 
 ---
 
@@ -47,59 +33,69 @@ Non-negotiable principles (five-repository architecture, specialist authority, n
 
 | Workstream | Status | Evidence |
 |---|---|---|
-| 1. Public Platform Architecture | Foundation complete | Architecture document in Corpus; public-platform requirement document in `donfelohke.github.io` |
-| 2. Subject Pathways | Foundation + specialist surfaces | Seven-element mapping surfaces added in WARENA, NAKEBUSEN, GENJE, IKAI |
-| 3. Progression Framework | Foundation + specialist surfaces | Four-stage mapping recorded on specialist progression surfaces |
-| 4. Repository Integration | In progress | Specialist progression documents committed; Corpus authority surfaces updated |
-| 5. Assessment & Evidence | Not started | Requires grounded criteria only; no generic claims |
-| 6. Institutional Continuity | Linked | Existing proposed instruments referenced; no premature ratification |
+| 1. Public Platform Architecture | Foundation complete | Architecture + public-platform requirement documents |
+| 2. Subject Pathways | Foundation + first priority domain | Specialist progression surfaces; **Beauty Programme Complete Subject Architecture** added |
+| 3. Progression Framework | Foundation + specialist surfaces | Four-stage mapping on specialist surfaces |
+| 4. Repository Integration | In progress | Specialist progression documents; Beauty Programme case-study pointer in NAKEBUSEN |
+| 5. Assessment & Evidence | Not started | Grounded criteria only |
+| 6. Institutional Continuity | Linked | Proposed instruments referenced; no premature ratification |
 
 ---
 
-## 4. Commits and surfaces (this tranche)
+## 4. Priority subject domain — Beauty Programme
+
+| Document | Repository | Role |
+|---|---|---|
+| [FELOH Beauty Programme — Complete Subject Architecture](FELOH-BEAUTY-PROGRAMME-COMPLETE-SUBJECT-ARCHITECTURE-2026-12-30.md) | Black-Afrika | Programme architecture: 12 divisions, 8 portfolios, value chain, success measures, FELOH positioning |
+| [NAKEBUSEN case-study pointer](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/FELOH-BEAUTY-PROGRAMME-NAKEBUSEN-CASE-STUDY-POINTER-2026-12-30.md) | NAKEBUSEN-The-Black-Pearl | Practical commercial case study; commercial facts unchanged |
+
+Beauty is positioned as a professional education, enterprise and industry-development programme. NAKEBUSEN remains the sole commercial transaction authority and the practical loc-care case study. No FELOH-issued credentials or institutions are claimed.
+
+---
+
+## 5. Commits and surfaces (this and prior tranche)
 
 | Repository | Surface | Purpose |
 |---|---|---|
-| Black-Afrika | `docs/FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md` | Formal design requirement |
-| Black-Afrika | `docs/FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md` | This register |
-| Black-Afrika | Authority register update | Source ownership and editorial requirements |
-| WARENA-Digital | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Engineering progression surface |
-| NAKEBUSEN-The-Black-Pearl | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Craft/service progression surface |
-| GENJE-Digital-Natives | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Creative progression surface |
-| IKAI-Reflective-Computing | `docs/PROGRESSION-PATH-AND-SUBJECT-STRUCTURE-2026-12-30.md` | Research progression surface |
-| donfelohke.github.io | `docs/FELOH-PROGRESSIVE-KNOWLEDGE-PUBLIC-PLATFORM-REQUIREMENT-2026-12-30.md` | Public-platform requirement |
+| Black-Afrika | Progressive Knowledge Architecture + Implementation Register | Formal design requirement |
+| Black-Afrika | Subject Design Standard | Seven elements + four stages |
+| Black-Afrika | **Beauty Programme Complete Subject Architecture** | Priority domain programme design |
+| WARENA / NAKEBUSEN / GENJE / IKAI | Progression path documents | Specialist seven-element mapping |
+| NAKEBUSEN | Beauty Programme case-study pointer | Practical case study linkage |
+| donfelohke.github.io | Public-platform requirement | Conversion-preserving progression obligation |
 
 ---
 
-## 5. Acceptance criteria (programme level)
+## 6. Acceptance criteria (programme level)
 
-- [x] Progressive Knowledge Architecture document present and linked from Corpus authority surfaces.
-- [x] Subject Design Standard remains controlling for structure.
-- [x] Each specialist practice repository has an explicit progression or subject-structure surface that respects specialist authority.
-- [ ] Public platform preserves NAKEBUSEN conversion strength while offering progressive secondary journeys (requirement recorded; structural page revision still open).
-- [ ] At least one priority subject pathway documents the seven elements with explicit gaps where material is incomplete (WARENA MAVERIK unit and NAKEBUSEN service practice are partial reference implementations).
-- [x] No fabricated maturity, certification, deployment or competence claims introduced.
-- [x] Commercial boundary (ONLY NAKEBUSEN TRANSACTS) preserved.
-- [x] Established research, engineering and service records remain the authoritative sources; public and progression surfaces link rather than duplicate.
-
----
-
-## 6. Next ordered steps
-
-1. Public-site structural revision that strengthens progressive secondary journeys without touching conversion strength.
-2. One fully documented priority subject pathway (recommended: WARENA MAVERIK auditor as engineering reference; NAKEBUSEN service practice as commercial/craft reference).
-3. Grounded assessment criteria only where existing practice supports them.
-4. Continued institutional continuity linkage without ratification claims.
-5. Validation pass: link integrity, maturity honesty, commercial boundary, accessibility baseline.
+- [x] Progressive Knowledge Architecture document present and linked.
+- [x] Subject Design Standard controlling for structure.
+- [x] Specialist practice repositories have explicit progression surfaces.
+- [x] Priority Beauty Programme architecture documented with clear commercial and medical boundaries.
+- [x] NAKEBUSEN positioned as practical case study without altering service facts.
+- [ ] Public platform progressive secondary journeys strengthened (requirement recorded).
+- [ ] Full curriculum decomposition (subjects → units → topics → lessons → practicals → tools → assessments) for priority pathways.
+- [x] No fabricated maturity, certification, deployment or competence claims.
+- [x] ONLY NAKEBUSEN TRANSACTS preserved.
 
 ---
 
-## 7. Change log
+## 7. Next ordered steps
+
+1. Public-site structural revision (progressive secondary journeys; conversion intact).  
+2. Curriculum decomposition for priority Beauty pathways grounded in existing NAKEBUSEN craft knowledge.  
+3. Grounded assessment criteria only where practice supports them.  
+4. Continued institutional continuity linkage without ratification claims.  
+5. Validation pass.
+
+---
+
+## 8. Change log
 
 | Date | Change |
 |---|---|
-| 2026-12-30 | Register created. Architecture document committed. Pre-modification audit baseline recorded. Implementation authorised. |
-| 2026-12-30 | Specialist progression surfaces committed (WARENA, NAKEBUSEN, GENJE, IKAI). Public-platform requirement committed. Authority register updated. Acceptance criteria partially closed. |
+| 2026-12-30 | Register created; Architecture authorised; specialist progression surfaces; public-platform requirement. |
+| 2026-12-30 | **Beauty Programme Complete Subject Architecture** committed. NAKEBUSEN case-study pointer committed. Priority domain registered under Subject Pathways workstream. |
 
 ---
 
