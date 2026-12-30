@@ -506,3 +506,9 @@ The files above port the unique substantive additions from the earlier Before Af
 **Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
 
 This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
+
+
+## Licensing and copyleft
+
+- [FELOH Libre-Source and Copyleft Policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md) — GPL-3.0-only software baseline, GFDL-1.3-or-later documentation baseline, rights-holder authority, provenance, exclusions and migration controls.
+- [Repository licensing guidance](../LICENSING.md) — local contributor and artefact-level summary.
