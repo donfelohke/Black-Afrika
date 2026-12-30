@@ -115,6 +115,18 @@ Use FELOH evidence classes and maturity labels consistently. Separate primary ev
 - **Gallery** governs asset provenance, rights, consent, attribution, restrictions and publication approval.
 - The public website is a text-first discovery layer; specialist repositories retain source authority.
 
+
+## Research laboratories · first source-backed tranche
+
+The following laboratories provide initial research briefs, exercises and bounded source bases. Their existence does not imply complete regional coverage or community validation.
+
+- [African intellectual inheritance and comparative traditions](research/FOUNDATIONS-AND-COMPARATIVE-INTELLECTUAL-TRADITIONS.md)
+- [Kenya multilingualism, Sheng and Engsh](research/KENYA-MULTILINGUALISM-SHENG-AND-ENGSH-LAB.md)
+- [Folklore, oral history and living culture](research/FOLKLORE-ORAL-HISTORY-AND-LIVING-CULTURE-LAB.md)
+- [Nganya, matatu and urban culture](research/NGANYA-MATATU-URBAN-CULTURE-LAB.md)
+- [African futurisms and future-making](research/AFRICAN-FUTURISMS-AND-FUTURE-MAKING-LAB.md)
+- [Initial source register and research gaps](research/INITIAL-SOURCE-REGISTER-AND-RESEARCH-GAPS.md)
+
 ## Start here
 
 - [Curriculum and progression](CURRICULUM-AND-PROGRESSION.md)
