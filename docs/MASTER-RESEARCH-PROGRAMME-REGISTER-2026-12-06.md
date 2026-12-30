@@ -405,3 +405,16 @@ The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDG
 | SUDO SCIENCE — federated science, engineering, technical education and applied capability | [Programme architecture](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) | PROPOSED PROGRAMME ARCHITECTURE; curriculum and laboratory baselines outstanding | T-04, T-18, T-22–T-28 and specialist WARENA, IKAI, GENJE authorities |
 
 This is a cross-cutting integration layer, not a new research domain or identifier. Existing dossiers and specialist authorities remain controlling for their subjects.
+
+
+### Five connected execution frameworks — 30 December 2026
+
+| Workstream | Canonical research record | Current maturity |
+|---|---|---|
+| Continental mobility, citizenship and diaspora | [AU 55-State Register](research/AU-55-STATE-MOBILITY-AND-DIASPORA-REGISTER-2026-12-30.md) | 55/55 states represented; 0/55 complete legal assessments; eight EAC states initially source-screened |
+| Independent works and creator sovereignty | [Independent Works Framework](research/INDEPENDENT-WORKS-CREATOR-SOVEREIGNTY-FRAMEWORK-2026-12-30.md) | Rights, licensing, cooperative production, collective management and touring architecture; country-law verification pending |
+| Reparations and reparatory justice | [Reparations Framework](research/REPARATIONS-REPARATORY-JUSTICE-FRAMEWORK-2026-12-30.md) | Remedy and institutional architecture; jurisdiction-specific responsibility and claim assessment pending |
+| Collective economy, ownership and commons | [Collective Economy Framework](research/COLLECTIVE-ECONOMY-OWNERSHIP-COMMONS-FRAMEWORK-2026-12-30.md) | Comparative political-economy architecture; African country and sector evidence pending |
+| Strategic sovereignty, peace, energy and security | [Strategic Sovereignty Framework](research/STRATEGIC-SOVEREIGNTY-PEACE-ENERGY-AND-SECURITY-FRAMEWORK-2026-12-30.md) | Policy research architecture; country capability, treaty implementation and system data pending |
+
+These five workstreams operationalise the Collective Sovereignty programme without creating new canonical topic identifiers or asserting institutional implementation. They are linked to the existing programme's C-, D- and T-topic authorities.
