@@ -1016,3 +1016,34 @@ These are bounded institutional and treaty-page claims, not a completed assessme
 - **Limits:** Refresh the AU depositary status list before publication or legal use. This does not displace EAC and other regional instruments already in force.
 
 These claims establish a Kenya/EAC research baseline only. They do not amount to a 55-country legal comparison or legal advice for a particular traveller, creator, employer or diaspora claimant.
+
+
+## EAC country comparison — bounded source-page claims · 30 December 2026
+
+### CLM-MOB-20261230-007 — Rwanda publishes a professional player or artist employment-permit category
+
+- **Claim:** Rwanda's Directorate General of Immigration and Emigration lists employment permit category C2 for a professional player or artist, with an employment-contract and supporting-document process.
+- **Source:** SRC-MOB-20261230-012.
+- **Editorial status:** VERIFIED AS PUBLISHED OFFICIAL ADMINISTRATIVE GUIDANCE.
+- **Limits:** The page does not establish a universal artist visa, automatic eligibility for independent/self-employed creators, or an exemption for short-term performances. Confirm current fees and scope.
+
+### CLM-MOB-20261230-008 — DRC's 15 October 2025 Gazette order requires a foreign-worker work card for employment under contract
+
+- **Claim:** The identified DRC ministerial order states that a foreigner may not occupy employment under a work contract without first obtaining a foreign-worker work card and places duties on employers.
+- **Source:** SRC-MOB-20261230-011.
+- **Editorial status:** VERIFIED AT THE IDENTIFIED OFFICIAL-GAZETTE DOCUMENT LEVEL.
+- **Limits:** The cited provisions concern employment contracts; do not extrapolate to all independent, short-term or self-employed creative activity. Verify subsequent amendments and full Gazette issue.
+
+### CLM-MOB-20261230-009 — Uganda publishes fee treatment for some EAC nationals while retaining a permit application requirement
+
+- **Claim:** Uganda's Directorate states that Kenyan and Rwandan nationals are exempt from immigration fees but must still apply for and obtain a work permit.
+- **Source:** SRC-MOB-20261230-019.
+- **Editorial status:** VERIFIED AS PUBLISHED OFFICIAL ADMINISTRATIVE GUIDANCE.
+- **Limits:** Reconfirm the current fee schedule and legal basis; this is not a general permit exemption for all EAC nationals.
+
+### CLM-MOB-20261230-010 — South Sudan publishes a separate work-permit procedure through its Ministry of Labour
+
+- **Claim:** South Sudan's Ministry of Labour publishes a work-permit procedure for foreign nationals and lists required supporting documentation.
+- **Source:** SRC-MOB-20261230-015.
+- **Editorial status:** VERIFIED AS PUBLISHED GOVERNMENT SERVICE GUIDANCE.
+- **Limits:** Current fees, statutory authority, exemptions and practical implementation require confirmation.
