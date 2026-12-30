@@ -97,6 +97,26 @@ Beauty is positioned as a professional education, enterprise and industry-develo
 | 2026-12-30 | Register created; Architecture authorised; specialist progression surfaces; public-platform requirement. |
 | 2026-12-30 | **Beauty Programme Complete Subject Architecture** committed. NAKEBUSEN case-study pointer committed. Priority domain registered under Subject Pathways workstream. |\n| 2026-12-30 | Curriculum decomposition added: Hair & Scalp Foundations and Loc Craft & Professional Practice working pathways; formative draft assessment criteria and explicit validation backlog. Review branches opened; no commercial facts or services changed. |
 
+
+## 10. Cross-repository programme index and source ownership verification · 30 December 2026
+
+The [FELOH Programme & Practicum Index](FELOH-PROGRAMME-AND-PRACTICUM-INDEX-2026-12-30.md) is now the shared discovery map. It routes to specialist-owned source materials and records maturity and outstanding evidence; it is not a parallel curriculum master.
+
+**Default-branch presence checked:**
+
+- Black-Afrika: `docs/subjects/SOURCE-TO-CLAIM-RESEARCH-PRACTICUM-2026-12-30.md`.
+- WARENA: `docs/learning/LOCAL-FIRST-REPRODUCIBLE-SYSTEMS-PRACTICUM-2026-12-30.md`.
+- GENJE: `docs/learning/MOVEMENT-AND-COMPUTE-PRACTICUM-2026-12-30.md`.
+- IKAI: `docs/learning/COMPUTE-MIRROR-RESEARCH-PRACTICUM-2026-12-30.md`.
+- NAKEBUSEN: `docs/learning/LOC-CARE-CRAFT-AND-SERVICE-QUALITY-PRACTICUM-2026-12-30.md`, `docs/HAIR-AND-SCALP-FOUNDATIONS-SUBJECT-PATHWAY-2026-12-30.md` and `docs/LOC-CRAFT-AND-PROFESSIONAL-PRACTICE-SUBJECT-PATHWAY-2026-12-30.md`.
+- Gallery: `docs/learning/ASSET-RIGHTS-AND-PUBLICATION-REVIEW-PRACTICUM-2026-12-30.md`.
+
+This is a source-presence check of the named artefacts, not a semantic audit of every file or proof that local index links, exercises, procedures or assessment have been validated. The specialist documentation indexes remain the local discovery surfaces and should continue to link to their own authoritative files.
+
+**Acceptance state:** source files present [x]; central cross-repository index added [x]; specialist ownership explicitly mapped [x]; learner/practitioner pilots and review [ ]; independent competence evidence [ ]; maintainer acceptance and review dates [ ].
+
+No service, price, payment, booking, location, credential, licence, publication right or institutional status is changed by this index. **ONLY NAKEBUSEN TRANSACTS.**
+
 ---
 
 **FELOH · Beautiful Roots. Sovereign Systems.**  

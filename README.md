@@ -91,6 +91,8 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 
 ## Progressive Knowledge
 
+- [**FELOH Programme & Practicum Index**](docs/FELOH-PROGRAMME-AND-PRACTICUM-INDEX-2026-12-30.md) — cross-repository map of authoritative programmes, specialist learning materials, maturity and evidence gates. The index routes to specialist sources; it does not duplicate them.
+
 - [FELOH Beauty Programme — Curriculum Decomposition & Implementation Plan](docs/FELOH-BEAUTY-PROGRAMME-CURRICULUM-DECOMPOSITION-AND-IMPLEMENTATION-PLAN-2026-12-30.md) — working Hair & Scalp and Loc Craft pathways, evidence gates and practitioner-review backlog. Architecture · 30 December 2026
 
 **Formal design requirement.** The programme moves from a collection of repositories and discovery pages to an integrated system of knowledge, practice, competence, independent production and institutional continuity.
