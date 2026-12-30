@@ -272,6 +272,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** [NAKEBUSEN PR #113](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/pull/113) adds a dated supersession notice, retains the old correction as history, identifies the current map pin, and preserves the entrance/landmark uncertainty.
 - **Acceptance:** The dated record clearly distinguishes the 6 December historical correction from the 27 December current destination anchor; no current document directs visitors to the retired map URL or states “Beside King's Square” as a verified entrance.
 
+### AUD-021 — Make shared source and claim registers discoverable and unambiguous
+
+- **Repository/path:** [Black-Afrika/docs/README.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/README.md); [Black-Afrika/research/README.md](https://github.com/donfelohke/Black-Afrika/blob/main/research/README.md); [Black-Afrika/research/claims/claim-ledger.md](https://github.com/donfelohke/Black-Afrika/blob/main/research/claims/claim-ledger.md); [Black-Afrika/docs/source-register.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/source-register.md); [Black-Afrika/docs/claim-register.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/claim-register.md).
+- **Class / severity:** Research-governance discoverability/control gap / P2.
+- **Evidence:** The shared source register and bounded initial claim register were not linked from the main docs index or research index. The separate generic research claim-ledger file contains only a placeholder row and is labelled a scaffold, but does not explain its relationship to the populated initial claim register. The research README does instruct contributors to extend existing source and claim identifiers rather than create parallel registers.
+- **Finding:** Contributors may not find the shared source/claim controls or may mistake the empty scaffold for the canonical populated register. The registers' different maturity and scope are not surfaced through navigation.
+- **Dependency:** Preserve the source register's PROPOSAL status and the initial claim register's bounded source-page scope; programme-specific claim ledgers remain locally owned.
+- **Remediation:** [Black-Afrika PR #322](https://github.com/donfelohke/Black-Afrika/pull/322) indexes the shared registers, labels the generic ledger as an empty template, and explains the boundaries without changing any research claims.
+- **Acceptance:** Both indexes expose the correct records and maturity caveats; the empty scaffold is clearly non-authoritative; contributors are directed to extend existing identifiers and programme-specific ledgers rather than create parallel registers.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
