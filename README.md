@@ -1,11 +1,12 @@
-# FELOH Corpus
+# Black-Afrika — Research & Knowledge Preservation
 
 
 <!-- Canonical repository identity -->
 **Canonical repository:** `donfelohke/Black-Afrika`  
-**Project identity:** FELOH Corpus  
-**Repository function:** Shared identity, governance, research methods, terminology, evidence and provenance  
-**Identity boundary:** The repository slug is Black-Afrika. FELOH Corpus is its public project title, not an alternate repository name or URL.
+**Project identity:** Black-Afrika  
+**Repository function:** Researching, recovering and documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity.  
+**Shared governance relationship:** FELOH Corpus maintains cross-ecosystem identity, terminology, evidence, provenance and governance records; this repository hosts its canonical documentation alongside Black-Afrika research.  
+**Identity boundary:** Black-Afrika is the research and knowledge-preservation practice. FELOH Corpus is the shared governance framework, not this repository’s project title or an alternate repository name.
 <!-- End canonical repository identity -->
 
 ## Featured programme · African Spiritual & Intellectual Inheritance
@@ -31,7 +32,8 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 | **GENJE ZA WARENA** | Creative, computational and embodied practice | Independent creative authorship; not a WARENA subsidiary |
 | **NAKEBUSEN** | Beauty and loc-care enterprise, customer relationships and service transactions | Sole commercial service transaction authority |
 | **IKAI** | Reflective computing, computational mirror, perception and spatial-interface research | Research / work in progress; not a released product, diagnostic authority or surveillance system |
-| **FELOH Corpus** | Shared identity, terminology, governance records, evidence, provenance and cross-project navigation | Shared source of record; does not replace specialist authorities |
+| **Black-Afrika** | Afrika research, recovery, preservation and documentation | Specialist Research & Knowledge Preservation practice; hosts canonical FELOH Corpus governance documentation |  
+| **FELOH Corpus** | Shared identity, terminology, governance records, evidence, provenance and cross-project navigation | Cross-ecosystem governance framework housed in Black-Afrika; not a separate repository or practice |
 | **Gallery** | Asset provenance, rights, consent and publication approval | Asset governance; asset presence does not grant publication rights |
 
 **Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
@@ -42,7 +44,7 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 
 **Status:** Consolidated discovery baseline / working architecture. It does not ratify the proposed FELOH Corpus Charter, create a legal institution, certify implementation or authorise deployment.
 
-**This repository's role:** Black-Afrika carries Afrika-focused research, recovery and documentation and houses the FELOH Corpus shared governance layer. Specialist repositories remain authoritative for their own engineering, enterprise, research, creative and asset records.
+**This repository's role:** Black-Afrika researches, recovers, preserves and documents Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems and contributions to humanity. It also hosts the canonical FELOH Corpus governance documentation, which serves the wider ecosystem without replacing specialist repository authority.
 
 **GitHub About (canonical):** Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru.
 
