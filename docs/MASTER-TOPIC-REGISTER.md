@@ -490,3 +490,20 @@ The [Africa and the Future International Order dossier](research/AFRICA-AND-THE-
 - **Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. Full-text review, archival case studies, community-led research and legal implementation assessment remain outstanding.
 
 **Method control:** epistemic equality is not truth equivalence. Claims must be assessed with methods appropriate to their subject, while recording institutional power, provenance, consent, uncertainty and knowledge-holder authority.
+
+
+## Collective Sovereignty programme integration · 30 December 2026
+
+The [Collective Sovereignty — Integrated Research & Institution-Building Programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) is a cross-cutting coordination architecture. It does not create a new T-topic or D-dossier ID and does not supersede existing records.
+
+| Workstream | Existing topic routing | Existing dossier / record routing |
+|---|---|---|
+| Collective economy, ownership and capital | T-03, T-14, T-17 | C-10; C-11; D-54; D-59 |
+| Independent creative works and creator rights | T-05, T-17, T-24, T-34, T-48 | D-71; D-72; GENJE and Gallery specialist records |
+| Diaspora, mobility, visas and cross-border work | T-01, T-03, T-14, T-15, T-17, T-36 | D-57; existing diaspora and regional integration records |
+| Reparations and restitution | T-02, T-03, T-14, T-16 | D-61; Africa justice / sovereignty baseline |
+| Territorial integrity, peace, deterrence and nuclear policy | T-11, T-13, T-14, T-16 | D-55, D-56, D-57; existing security and regional dossiers |
+| Energy, resources and technological sovereignty | T-04, T-14, T-17, T-21, T-22, T-25 | D-62, D-63; African economic sovereignty assessment |
+| Democratic accountability and ecological stewardship | T-10, T-11, T-14, T-15, T-21 | Existing constitutional, country, environment and governance records |
+
+**Routing rule:** C-10, C-11, C-19 and D-54/D-57/D-59/D-61/D-62/D-63 retain their own scope and evidence. This integration record is navigation and programme coordination only. Topic labels are routing hints, not a claim that every listed topic has already been researched.
