@@ -15,6 +15,7 @@ The civilian, peaceful research programme covers Earth observation, satellite in
 
 - [Programme architecture](programmes/african-civilian-aerospace-space-autonomous-systems/README.md)
 - [Initial research baseline and source register](programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md)
+- [Initial national institution profiles](programmes/african-civilian-aerospace-space-autonomous-systems/initial-national-institution-profiles-2026-12-30.md)
 - [55-country coverage register](programmes/african-civilian-aerospace-space-autonomous-systems/country-coverage-register.md)
 - [Country profile template](programmes/african-civilian-aerospace-space-autonomous-systems/country-profile-template.md)
 - [WARENA engineering research backlog](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-RESEARCH-BACKLOG-2026-12-30.md)
