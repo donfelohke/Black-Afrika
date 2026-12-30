@@ -49,3 +49,8 @@ Thank you for helping maintain the FELOH Sovereign Corpus.
 ## Conduct
 
 Treat contributors and affected people with dignity. Critique claims and implementations directly, without harassment or personal attacks. Do not publish another person's private information.
+
+
+## Licensing and rights review
+
+Before contributing, identify authorship, provenance and the exact rights you are authorised to grant. Follow [LICENSING.md](LICENSING.md) and the [shared FELOH copyleft policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Preserve upstream notices. Do not submit third-party, participant, customer, cultural or media material without the necessary rights and consent. A repository-level LICENSE is not proof that every file is covered. No blanket retroactive relicensing is authorised.
