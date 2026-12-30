@@ -137,7 +137,7 @@ A country's level in one domain must not be used to infer its level in another. 
 
 ## 6. Evidence and no-rumours doctrine
 
-The programme adopts the FELOH Corpus [Evidence and Provenance Method](../../EVIDENCE-AND-PROVENANCE-METHOD.md) and [Evidence and Editorial Standards](../../EVIDENCE-AND-EDITORIAL-STANDARDS.md).
+The programme adopts the FELOH Corpus [Evidence and Provenance Method](../EVIDENCE-AND-PROVENANCE-METHOD.md) and [Evidence and Editorial Standards](../EVIDENCE-AND-EDITORIAL-STANDARDS.md).
 
 ### 6.1 Record types
 Use SOURCE, FACT, INTERPRETATION, HYPOTHESIS, PROPOSAL, DECISION, IMPLEMENTATION, TEST and UNKNOWN. Attribute statements to their issuer. Do not silently convert announcements, plans, promotional language or generated summaries into verified facts.
