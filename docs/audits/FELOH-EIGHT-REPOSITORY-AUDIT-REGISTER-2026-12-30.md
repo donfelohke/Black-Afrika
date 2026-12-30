@@ -10,15 +10,15 @@
 **Change discipline:** Remediation must be delivered through focused, reviewable pull requests. Do not merge this register as evidence that its findings are resolved.
 
 
-> **Live reconciliation addendum — 30 December 2026, 17:50 UTC**
+> **Live reconciliation addendum — 30 December 2026, 17:56 UTC**
 >
 > This addendum supersedes the earlier snapshot where values differ. The eight default-branch trees were re-read at the exact SHAs in §2; all eight responses returned `truncated=false`. The current tracked-file inventory is **1,132 files** (Website 222; Founder profile 33; Black-Afrika 423; WARENA 159; GENJE 72; IKAI 109; NAKEBUSEN 76; Gallery 38). The previous 1,085-file total is superseded.
 >
-> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** is pending on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`; GitHub currently reports zero jobs materialized for that run, so no result is inferred. PR link-integrity run **#1011** passed local checkout/link/rendered-route checks on the audit branch, but its external URL audit was skipped. Neither result certifies external URL integrity on current main.
+> Current main SHAs are updated in §2. Current Black-Afrika ecosystem link-integrity run **#1014** is pending on main SHA `1e0b0a563341d7bcca790a4d857d8e34baf8c52a`; GitHub currently reports zero jobs materialized for that run, so no result is inferred. PR link-integrity run **#1018** passed local checkout/link/rendered-route checks on the audit branch, but its external URL audit was skipped. Neither result certifies external URL integrity on current main.
 >
-> Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
+> Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. Website PR #431 remains open with refreshed checks passing; Gallery PR #77 remains open with its governance-baseline check passing. AUD-015 is proposed in Website PR #434. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
 >
-> PR **#317** remains draft and is **3 commits behind / 5 commits ahead** of current Black-Afrika main. It must be reconciled with current main before review; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
+> PR **#317** remains draft and is **9 commits ahead / 0 commits behind** current Black-Afrika main. Branch reconciliation is complete; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
 
 ## 1. Purpose and interpretation
 
@@ -196,11 +196,11 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** Website `tests/test_design_and_integrity.py`, `tests/test_pages.py`, `tests/test_site.py`; WARENA `tests/test_maverik_source_audit.py`, `prototypes/maverik-historical/tools/maverik-source-audit.py`.
 - **Class / severity:** Verified source-header omission against the adopted policy / P2.
-- **Evidence:** Direct inspection of all five Python files found no `SPDX-License-Identifier` header. Their repository `LICENSING.md` guidance identifies controlled first-party software as `GPL-3.0-only`. The shared policy calls for exact SPDX identifiers in source headers where applicable.
-- **Finding:** These five first-party Python source/test files lack the explicit source-level identifier. No runtime or licence-grant defect is asserted; the root GPL text and local licensing guidance remain present.
-- **Dependency:** Confirm the files remain first-party and controlled by the licensor; preserve executable shebangs as line one.
-- **Remediation:** Add `SPDX-License-Identifier: GPL-3.0-only` immediately after each Python shebang in focused PRs. Keep code behavior unchanged.
-- **Acceptance:** [Website PR #431](https://github.com/donfelohke/donfelohke.github.io/pull/431) passes static validation, site checks and Pages build (deploy correctly skipped on PR); [WARENA PR #153](https://github.com/donfelohke/WARENA-Digital/pull/153) passes repository baseline and the standard-library regression suite; headers are verified on the final PR heads.
+- **Evidence:** Direct inspection of all five first-party Python files found no `SPDX-License-Identifier` header at the original snapshot. The WARENA pair is now corrected on current main by PR #153 (`3e081c5a`). The three Website test modules remain proposed in PR #431, whose refreshed static validation, site checks and Pages workflow all pass on the reconciled PR head.
+- **Finding:** WARENA's two omissions are resolved on main. The Website's three source-header additions remain unmerged; no runtime or licence-grant defect is asserted.
+- **Dependency:** Human review and merge decision for Website PR #431; preserve executable shebangs as line one.
+- **Remediation:** WARENA correction completed. Website correction remains isolated in PR #431; keep application behavior unchanged.
+- **Acceptance:** WARENA headers verified on current main; Website PR #431's three checks pass on its reconciled head and the diff contains only the three intended source-header additions.
 
 ### AUD-014 — Disable persisted checkout credentials in Gallery CI
 
@@ -231,9 +231,9 @@ A recursive Git tree read was completed for all eight default branches. All eigh
 | Website | 222 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
 | Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
 | Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 pending at read-back; PR run #1018 passed local checkout/link/rendered-route checks; external URL audit skipped |
-| WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
+| WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; SPDX source-header correction #153 is on main; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
-| IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 is resolved on current main; privacy implementation evidence remains open |
+| IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction #118 is on main; privacy implementation evidence remains open |
 | NAKEBUSEN | 76 | `.github/workflows/validate.yml` | Service-catalogue, price, payment-boundary and required-document assertions; no separate test directory | Baseline validation passed; public facts reconciliation still required |
 | Gallery | 38 | `.github/workflows/validate.yml` | Asset-manifest and governance assertions; no separate test directory | Governance baseline passed; checkout credential hardening proposed in PR #77; intake refresh and operational approval-state review open |
 
