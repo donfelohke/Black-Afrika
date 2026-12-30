@@ -16,7 +16,7 @@ A project, practice, brand, research programme, person or public-facing title ma
 |---|---|---|
 | `donfelohke` | F3L0H | Founder profile and portfolio orientation |
 | `donfelohke.github.io` | FELOH Public Platform | Public website and audience routing |
-| `Black-Afrika` | Black-Afrika / FELOH Corpus | Afrika-focused research, recovery and documentation; shared identity, governance, terminology, research methods, evidence, provenance and cross-project navigation |
+| `Black-Afrika` | Black-Afrika | Research & Knowledge Preservation; Afrika-focused research, recovery, preservation and documentation; hosts the shared FELOH Corpus governance framework without replacing specialist authority |
 | `NAKEBUSEN-The-Black-Pearl` | NAKEBUSEN — The Black Pearl | Loc-care enterprise, customer operations, service scope, prices and sole commercial transaction interface |
 | `WARENA-Digital` | WARENA | Systems engineering, infrastructure, libre-first computing and reproducibility |
 | `GENJE-Digital-Natives` | GENJE | Creative practice, sound, livecoding, movement, choreography and performance |
@@ -30,7 +30,7 @@ A project, practice, brand, research programme, person or public-facing title ma
 - **Practice/domain:** the work conducted by a project; it does not rename its repository.
 - **Historical identifier:** an old repository slug, URL or proposed name retained only where necessary to explain provenance or a dated decision.
 
-The short names NAKEBUSEN, WARENA, GENJE and IKAI remain valid project/practice identities. They must not be used as GitHub repository destinations. FELOH Corpus is the shared governance and knowledge-coordination layer housed in `Black-Afrika`; Black-Afrika is also the public-facing Afrika research programme. Do not link to or describe a separate `feloh-corpus` repository. Do not propose renaming `Black-Afrika` to `FELOH-Corpus` in current navigation or metadata.
+The short names NAKEBUSEN, WARENA, GENJE and IKAI remain valid project/practice identities. They must not be used as GitHub repository destinations. Black-Afrika is the Research & Knowledge Preservation practice. FELOH Corpus is the shared governance and knowledge-coordination framework housed in `Black-Afrika`; it is not a separate repository or alternate project title. Do not link to or describe a separate `feloh-corpus` repository. Do not propose renaming `Black-Afrika` to `FELOH-Corpus` in current navigation or metadata.
 
 ## 4. Canonical URL patterns
 
@@ -51,7 +51,7 @@ Where an old record remains useful, add a current canonical destination and clar
 ## 6. Cross-repository authority and information flow
 
 - `donfelohke.github.io` presents and routes; it does not supersede specialist sources.
-- `Black-Afrika` carries the Afrika research, recovery and documentation programme and houses the FELOH Corpus shared layer for identity, terminology, evidence, research method and portfolio coordination; it does not absorb specialist ownership.
+- `Black-Afrika` carries the Afrika research, recovery, preservation and documentation programme and hosts the FELOH Corpus shared governance documentation for identity, terminology, evidence, research method and portfolio coordination; it does not absorb specialist ownership.
 - `NAKEBUSEN-The-Black-Pearl` alone owns loc-care commercial facts and transactions. **ONLY NAKEBUSEN TRANSACTS.**
 - `WARENA-Digital` owns engineering and infrastructure implementation/research records.
 - `GENJE-Digital-Natives` owns creative practice and authorship records.
