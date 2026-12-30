@@ -441,3 +441,14 @@ The programme architecture is ready for substantive review when:
 ---
 
 **Governing rule:** Learn what exists. Understand how it works. Measure what is true. Repair what can be repaired. Build what is needed. Share what can be shared. Govern what affects people.
+
+
+## SUDO SCIENCE — execution documents · 30 December 2026
+
+- [Foundation Teaching Pack](SUDO-SCIENCE-FOUNDATION-TEACHING-PACK-2026-12-30.md) — detailed lesson sequences for CS-01–04, CS-09 and CS-11; diagnostic, practice, assessment and facilitator guidance. PROPOSED TEACHING MATERIAL; review and pilot evidence outstanding.
+- [Resource & Licence Verification Register](SUDO-SCIENCE-RESOURCE-AND-LICENCE-REGISTER-2026-12-30.md) — source discovery, per-resource rights review, asset-specific licensing and reuse controls. INITIAL DISCOVERY; rights review outstanding.
+- [Assessment, Portfolio & Competency Framework](SUDO-SCIENCE-ASSESSMENT-PORTFOLIO-AND-COMPETENCY-FRAMEWORK-2026-12-30.md) — competency dimensions, rubric, portfolio, moderation and Kenyan qualification/RPL boundary. PROPOSED INTERNAL FRAMEWORK; not a qualification.
+- [Laboratory, Workshop Safety & Equipment Baseline](SUDO-SCIENCE-LABORATORY-WORKSHOP-SAFETY-AND-EQUIPMENT-BASELINE-2026-12-30.md) — activity risk tiers, equipment baselines, stop-work procedure and facility readiness. PROPOSED BASELINE; site-specific approval required.
+- [Delivery Operations, Federation & Pilot Playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md) — federated node model, roles, decision rights, 16-week delivery sequence, workflows, cost model, MEL, risks and release gates. PROPOSED OPERATING MODEL; no delivery or partners claimed.
+
+These documents turn the curriculum architecture into a reviewable implementation package. They do not claim accreditation, facilities, staffing, funding, partnerships, course delivery or learner outcomes.
