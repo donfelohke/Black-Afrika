@@ -156,7 +156,7 @@ jobs:
           grep -Fq 'NAKEBUSEN — The Black Pearl. Beautiful Roots. Considered loc care inspired by Turkana heritage and Black beauty. Eldoret, Kenya.' repositories/NAKEBUSEN-The-Black-Pearl/README.md
           grep -Fq 'Creative-asset governance for provenance, rights, consent, attribution, integrity and human-approved publication.' repositories/Gallery/README.md
           grep -Fq 'Founder profile and source-linked portfolio for FELOH, connecting loc-care enterprise, systems engineering, reflective-computing research and creative practice.' repositories/donfelohke/README.md
-          grep -Fq 'Static, text-first public platform for FELOH, its distinct practices, research and the NAKEBUSEN customer journey.' repositories/donfelohke.github.io/README.md
+          grep -Fq '**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially.' repositories/donfelohke.github.io/README.md
           grep -Fq 'baseurl: "/IKAI-Reflective-Computing"' repositories/IKAI-Reflective-Computing/_config.yml
           grep -Fq 'https://github.com/donfelohke/IKAI-Reflective-Computing' repositories/IKAI-Reflective-Computing/_layouts/default.html
           if grep -Eq 'baseurl: "/Ikai"|github.com/donfelohke/Ikai(["/]|$)' repositories/IKAI-Reflective-Computing/_config.yml repositories/IKAI-Reflective-Computing/_layouts/default.html; then
@@ -202,6 +202,7 @@ jobs:
         with:
           args: >-
             --offline --verbose --no-progress
+            --root-dir repositories/donfelohke.github.io
             --config repositories/Black-Afrika/lychee.toml
             './repositories/Black-Afrika/**/*.md' './repositories/Black-Afrika/**/*.html' './repositories/Black-Afrika/**/*.org' './repositories/donfelohke.github.io/**/*.md' './repositories/donfelohke.github.io/**/*.html' './repositories/donfelohke.github.io/**/*.org' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.md' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.html' './repositories/NAKEBUSEN-The-Black-Pearl/**/*.org' './repositories/WARENA-Digital/**/*.md' './repositories/WARENA-Digital/**/*.html' './repositories/WARENA-Digital/**/*.org' './repositories/GENJE-Digital-Natives/**/*.md' './repositories/GENJE-Digital-Natives/**/*.html' './repositories/GENJE-Digital-Natives/**/*.org' './repositories/IKAI-Reflective-Computing/**/*.md' './repositories/Gallery/**/*.md' './repositories/Gallery/**/*.html' './repositories/Gallery/**/*.org' './repositories/donfelohke/**/*.md' './repositories/donfelohke/**/*.html' './repositories/donfelohke/**/*.org'
           fail: true
