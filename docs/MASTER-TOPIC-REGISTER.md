@@ -507,3 +507,8 @@ The [Collective Sovereignty — Integrated Research & Institution-Building Progr
 | Democratic accountability and ecological stewardship | T-10, T-11, T-14, T-15, T-21 | Existing constitutional, country, environment and governance records |
 
 **Routing rule:** C-10, C-11, C-19 and D-54/D-57/D-59/D-61/D-62/D-63 retain their own scope and evidence. This integration record is navigation and programme coordination only. Topic labels are routing hints, not a claim that every listed topic has already been researched.
+
+
+## 2026-12-30 — Kenya, Africa and the World programme routing
+
+[Kenya, Africa and the World — KNO-PROG-002](programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md) integrates existing subject coverage through T-13 (World Today), T-14 (Africa Today), T-15 (Kenya & East Africa), T-16 (UN/global governance) and T-17 (political economy), with other topics used where required by the research question. It introduces **no new T- or D-identifiers** and does not replace the [Kenya geopolitical atlas](research/KENYA-LOCAL-REGIONAL-CONTINENTAL-GEOPOLITICAL-ATLAS-2026-12-14.md), [World/Africa Today atlas](world-africa-today/README.md), master source register or master claim register. See the [Tranche 0 reconciliation register](research/KENYA-AFRICA-WORLD-TRANCHE-0-RECONCILIATION-2026-12-30.md) for file-level dispositions and remaining gates.

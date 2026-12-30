@@ -84,3 +84,8 @@ The Fourth Schedule, Articles 6, 10, 174, 186–189 and other relevant provision
 The public website may provide an index and learning pathway but must not host an unverified transcription as authoritative. The source record should point to official source editions and a preserved copy with provenance, version and checksum. Sensitive personal information in court or archival records requires privacy review.
 
 **Completion rule:** the standard is established by this document. The verbatim collection, article index, amendment history and implementation analysis remain separate deliverables and must not be described as complete until checked.
+
+
+## 7. Source intake record — 30 December 2026
+
+The first source screen and unresolved verification requirements are recorded in [Constitution of Kenya, 2010 — Source Intake and Verification Record](CONSTITUTION-OF-KENYA-2010-SOURCE-INTAKE-2026-12-30.md). The intake distinguishes the Presidential Library archival candidate, the Parliament-hosted NCLR reprint and the Kenya Law online source route. Do not treat these as byte-identical editions or label a transcription verified until the source binary, edition identity, checksum and independent page-level comparison are documented.

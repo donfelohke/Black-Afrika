@@ -187,3 +187,10 @@ No deadline, staffing, funding, legal review, partnership or delivery capacity i
 Maintain this baseline as a dated operational record. Update it only when a register, source, review, publication or repository integration changes state with evidence. Preserve previous versions and explain material status changes. Apply the [Timeless Knowledge and Maintenance Standard](../../programmes/african-knowledge-and-civilisation/TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md) to historical and time-sensitive claims.
 
 **Governing principle:** Kenya must understand itself; Africa must understand itself; and both must understand the world without outsourcing their intellectual agency.
+
+
+## 10. Tranche 0 reconciliation and constitutional source intake
+
+The first-pass file-level reconciliation is recorded in [KENYA-AFRICA-WORLD-TRANCHE-0-RECONCILIATION-2026-12-30.md](KENYA-AFRICA-WORLD-TRANCHE-0-RECONCILIATION-2026-12-30.md). It maps the existing Kenya atlas, 47-row county intake, 54-UN / 55-AU country registers, World/Africa Today tracker, source and claim registers, historical baseline, bilateral/G2G standard and proposed K-NKO federation boundary.
+
+The [Constitution of Kenya, 2010 source intake](CONSTITUTION-OF-KENYA-2010-SOURCE-INTAKE-2026-12-30.md) records three official source routes and an unresolved archive-catalogue/PDF page-count discrepancy. The binary has not yet been captured or checksummed; no verbatim transcription or current consolidated text is claimed. Tranche 0 remains a first-pass reconciliation until the complete relevant-file inventory and its acceptance gates are closed.
