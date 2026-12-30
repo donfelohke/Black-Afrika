@@ -89,3 +89,8 @@ Apply **as open as possible, as restricted as necessary**. Do not publish sacred
 6. Update status only when evidence exists.
 
 **Reference principles:** UNESCO defines OER by public-domain/open-licence permissions for reuse, adaptation and redistribution. UNESCO Open Science recognises justified limits for privacy, human rights, intellectual property and sacred/secret Indigenous knowledge. Neither principle overrides a particular work's licence or applicable law.
+
+
+## 7. Corpus source and claim traceability
+
+The official source-page findings used to establish the initial Kenya education and OER baseline are recorded in the shared [source register](source-register.md) as SRC-SUDO-20261230-001–005 and in the [claim register](claim-register.md) as CLM-SUDO-20261230-001–005. Those records are source-page bounded; they do not constitute a full legal review, a full course-content review or a rights clearance for every linked resource.
