@@ -205,3 +205,8 @@ Use the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/do
 This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
 
 **Founder identity standard:** [F3L0H Identity Consolidation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md). F3L0H is the single public founder identity; @donfelohke is the account handle; #HisGenjeness is the expressive signature.
+
+
+## Licensing and copyleft
+
+See [LICENSING.md](LICENSING.md) and the [FELOH Libre-Source and Copyleft Policy](docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). The existing adopted software decision remains GPL-3.0-only for controlled first-party software; GFDL-1.3-or-later is the default for new substantial instructional/reference documentation only where rights-holder authority is confirmed. Existing work, upstream material, data, media and cultural contributions are not blanket-relicensed.
