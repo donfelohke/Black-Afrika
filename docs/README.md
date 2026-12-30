@@ -1,5 +1,11 @@
 # Documentation Index
 
+## Current authority — 30 December 2026
+
+**GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE / GENJE-ness. ONLY NAKEBUSEN TRANSACTS.**
+
+Start with the [FELOH Canonical Authority & Supersession Register](FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) for current repository identities, source ownership, status vocabulary and supersession rules. Specialist repositories remain authoritative for their operational and domain-specific facts. This index contains dated working baselines; where an older entry conflicts with the register, the register controls until the entry is reconciled.
+
 ## Canonical identity
 
 - [FELOH Identity Consolidation — 29 December 2026](FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md) — F3L0H as the single public founder identity; handle, signature, retired aliases and historical-preservation rules.
