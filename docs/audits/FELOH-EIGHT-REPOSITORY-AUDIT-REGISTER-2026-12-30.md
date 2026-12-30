@@ -282,6 +282,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** [Black-Afrika PR #322](https://github.com/donfelohke/Black-Afrika/pull/322) indexes the shared registers, labels the generic ledger as an empty template, and explains the boundaries without changing any research claims.
 - **Acceptance:** Both indexes expose the correct records and maturity caveats; the empty scaffold is clearly non-authoritative; contributors are directed to extend existing identifiers and programme-specific ledgers rather than create parallel registers.
 
+## 4. Path-level inventory and review state
+
+The companion [eight-repository file inventory](FELOH-EIGHT-REPOSITORY-FILE-INVENTORY-2026-12-30.csv) records every tracked path from the eight observed default-branch trees, its repository SHA, initial artefact class and review state.
+
+- **1,132 paths inventoried** across eight repositories; all tree responses reported `truncated=false`.
+- **44 paths marked TARGETED_REVIEW**: selected authority/claim sections were inspected. This is not a full-file approval.
+- **1,088 paths marked INVENTORIED_NOT_REVIEWED**: path and artefact class recorded; individual content review remains pending.
+- Classification is an initial triage aid based on repository path and file type. It does not prove the file's content, security, rights, correctness, operational status or release suitability.
+- The inventory records the exact observed main SHA for each repository. Refresh it whenever any repository main changes.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
