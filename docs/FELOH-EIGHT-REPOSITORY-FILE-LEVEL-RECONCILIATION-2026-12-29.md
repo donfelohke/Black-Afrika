@@ -10,7 +10,8 @@
 - **GRIT · WARENA** — engineering, infrastructure and reproducible systems.
 - **GLORY · GENJE** — creative expression and embodied practice.
 - **IKAI** — research integrating NAKEBUSEN human practice and WARENA capability; not a released product or transaction channel.
-- **FELOH Corpus (Black-Afrika)** — shared identity, terminology, research governance, evidence standards and cross-project navigation.
+- **Black-Afrika** — Research & Knowledge Preservation: Afrika-focused research, recovery, preservation and documentation.
+- **FELOH Corpus** — shared identity, terminology, governance, evidence standards and cross-project navigation; its canonical documentation is maintained in Black-Afrika and does not replace specialist repository authority.
 - **Gallery** — asset provenance, rights, consent and channel-specific publication approval; not a fifth practice or public image CDN.
 - **FELOH / F3L0H** — human founder, author and connecting identity, not an additional practice.
 
@@ -386,3 +387,25 @@ Direct read-back verified the current ecosystem notice in all 15 targeted record
 Live GitHub API read-back on 29 December again confirms: five repository About descriptions are exact (Black-Afrika, WARENA, GENJE, IKAI, NAKEBUSEN); the founder profile About text remains the previous value; Gallery and the website About descriptions remain null; all eight topic arrays are empty; all eight homepage fields are empty. These settings cannot be changed through the available GitHub connector because it exposes no repository/profile administration write operation. README copies of all eight canonical About descriptions remain exact.
 
 The current source inventory remains 937 files (860 Markdown). This tranche improves targeted high-impact semantic consistency but does not complete a file-by-file semantic review of all 860 Markdown records. Overall status remains **PARTIALLY VERIFIED**.
+
+## Latest authenticated recursive-tree inventory · 30 December 2026
+
+This table supersedes earlier 29 December counts wherever they are described as the latest/current inventory. Historical addenda remain dated snapshots and are not rewritten. Each recursive Git tree was fetched from the repository's default branch (all were `main`); all eight responses reported `truncated=false`.
+
+| Repository | Main commit SHA | Recursive tree SHA | Files | Directories | Workflow files |
+|---|---|---|---:|---:|---:|
+| `donfelohke` | `7743620807f5d02a00e1171da2813e87f759ba00` | `1ca79e31dfef628c343bdd95c37b01d36a7a220b` | 32 | 3 | 1 |
+| `donfelohke.github.io` | `37400b3a72b73e52dd20b8332e7e5c34252756a4` | `567120bfaeb592d20a8af5e561ab33b97e078b2e` | 171 | 9 | 3 |
+| `Black-Afrika` | `f03dd6b4dc77f5c80e929d281ba9efa404168879` | `d695d66b5e428e5c80dc2c5225781e9ef359929c` | 384 | 53 | 2 |
+| `NAKEBUSEN-The-Black-Pearl` | `f0cc26fc188ac6ad0f604b276dba994d4d633be0` | `bdff22186d15cbe013e9fc8f9598499aff140429` | 75 | 4 | 1 |
+| `WARENA-Digital` | `e8038399a2ce0b152d5079fc8dbec8cae63b6b0b` | `0615f701f3ef95a46409325862d27c61bdf08feb` | 155 | 12 | 1 |
+| `IKAI-Reflective-Computing` | `15e323a80ed97ef00c6f7c2632636709fb1d8aec` | `e21345ca837793e404c481dc0ce839c3868223a8` | 105 | 18 | 1 |
+| `GENJE-Digital-Natives` | `00eec634d2787d4f92a70ac2deedb30e8703010c` | `bf7b7022a82ce088b5c12feaa4c7f8f76a8d628c` | 69 | 5 | 1 |
+| `Gallery` | `d04474d967483ce631fa44f725015665ba5c5fec` | `75f7465fbeaa2366064b85e0fb328748a71126ee` | 36 | 4 | 1 |
+| **Total** | **8 repositories** | — | **1,027** | **108** | **11** |
+
+The current tracked-file universe is **1,027 files** across the eight repositories. This is an authenticated recursive-tree count, not a semantic review or release certification. The increase from the earlier 937-file snapshot reflects subsequent repository changes, including the programme, documentation, research and reconciliation work merged on 30 December.
+
+The latest repository identities are: Black-Afrika — Research & Knowledge Preservation; WARENA-Digital — Engineering & Technology; GENJE-Digital-Natives — Creative Expression; IKAI-Reflective-Computing — Research & Experimentation; NAKEBUSEN-The-Black-Pearl — Commercial & Cultural Expression. FELOH Corpus is the shared governance framework housed in Black-Afrika; Gallery governs asset provenance and publication rights; the founder profile and website are presentation/discovery surfaces.
+
+**Semantic coverage remains partial.** The 1,027 files have not all been individually read and classified. Link validation, workflow success, inventory completeness and semantic review are separate evidence categories. Do not issue a 1,027-file completion certificate from this inventory.
