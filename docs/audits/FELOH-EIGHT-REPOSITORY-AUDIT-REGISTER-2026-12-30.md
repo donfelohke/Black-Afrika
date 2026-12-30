@@ -61,7 +61,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 pending; PR link run  #1009 passed local checks; external URL audit skipped on PR |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1014 pending; PR link run #1018 passed local checks; external URL audit skipped on PR |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
@@ -105,12 +105,12 @@ The following are the latest default-branch commits returned by GitHub commit se
 ### AUD-004 — Reconcile IKAI AI-assistance licensing wording with current policy
 
 - **Repository/path:** [IKAI/AI-ASSISTED-DEVELOPMENT.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/AI-ASSISTED-DEVELOPMENT.md); [IKAI/LICENSING.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/LICENSING.md); [shared FELOH copyleft policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md).
-- **Class / severity:** Verified wording inconsistency / P2.
-- **Evidence:** The IKAI AI-assistance document says the root GPL-3 grant covers original software and documentation released under it. Current local licensing guidance and the 30 December shared policy distinguish GPL software from substantial documentation under GFDL and separately governed research/media artefacts. The AI-assistance document labels itself a proposed research policy.
-- **Finding:** The older broad sentence can be read as collapsing the newer software/documentation distinction.
-- **Dependency:** Rights-holder review of the intended treatment of the existing document and any earlier documentation grants. Focused wording correction is proposed in [IKAI PR #118](https://github.com/donfelohke/IKAI-Reflective-Computing/pull/118); its portal validation/build passed on the PR head.
-- **Remediation:** Clarify that the root GPL text applies only to works actually released under that grant; distinguish software/code examples, documentation, datasets, participant material and third-party works. Do not retroactively relicense existing contributions.
-- **Acceptance:** IKAI AI-assistance guidance, local `LICENSING.md` and shared policy use compatible work-class language; the PR records the reviewed licence decision and preserves existing grants.
+- **Class / severity:** Verified wording inconsistency / P2 — **RESOLVED ON MAIN**.
+- **Evidence:** The earlier IKAI AI-assistance wording was corrected in PR #118, now represented by current main commit `bb62de96b3bdb83661f142a040de9e100674e2f8`. The current main workflow `Validate and build IKAI portal` passed on that commit.
+- **Finding:** Historical inconsistency is resolved; retain this entry as provenance and do not reopen unless a new contradiction appears.
+- **Dependency:** None for the recorded correction. Continue to preserve the work-class distinction in future changes.
+- **Remediation:** Completed by PR #118; no additional correction is proposed.
+- **Acceptance:** Current IKAI AI-assistance guidance, local `LICENSING.md` and shared policy use compatible work-class language; existing grants are not retroactively changed.
 
 ### AUD-005 — Evidence IKAI privacy controls in an implementation, not policy alone
 
@@ -176,11 +176,11 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** [Website/docs/RELEASE-CHECKLIST.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/RELEASE-CHECKLIST.md); [Website/docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/WEBSITE-AUDIT-DISCREPANCY-REGISTER.md); issues [#187](https://github.com/donfelohke/donfelohke.github.io/issues/187) and [#391](https://github.com/donfelohke/donfelohke.github.io/issues/391).
 - **Class / severity:** Release gate / P1.
-- **Evidence:** Static site validation and GitHub Pages workflow passed on observed commit `806cd0e8c8b7eb69b60c6a98d7bccff517e02d4c`. Issue #187 remains the real-browser/deployed-page acceptance gate; issue #391 records six secondary routes awaiting EN/SW parity and human Kiswahili review.
-- **Finding:** Automated source/build/deploy evidence is positive. Browser/device/accessibility acceptance and full bilingual parity remain unverified/outstanding.
-- **Dependency:** Tranches A–D, current deployed SHA, real browser/device and human Kiswahili review.
-- **Remediation:** After A–D, execute the full #187 viewport, keyboard, screen-reader, focus, contrast, zoom, reduced-motion, CTA and live-route matrix; complete all six secondary translations and human editorial review under #391.
-- **Acceptance:** Browser report identifies deployed SHA, routes, devices, viewport sizes, assistive technologies, results and defects; Kiswahili review is signed off; all critical and high defects are fixed and re-tested before closing the release gate.
+- **Evidence:** Static site validation, site checks and GitHub Pages deployment passed on main commit `806cd0e8c8b7eb69b60c6a98d7bccff517e02d4c`. The source-to-target parity audit records 13/13 route dictionaries and source-revision integrity, but only 0/13 routes fully mapped and 0/13 human editorial reviews complete. The inventory currently contains 662 mapped drafts, 249 locked terms and 77 genuinely unmapped units; all dictionaries remain DRAFT. Issue #187 remains the real-browser/deployed-page acceptance gate; issue #391 tracks remaining bilingual route work.
+- **Finding:** Build and deployment evidence is positive, but neither bilingual release acceptance nor real-browser/device/accessibility acceptance is complete. Draft mappings and locked terms are not approved translations.
+- **Dependency:** Resolve the 77 unmapped units; complete exact source-to-target mapping and semantic equivalence across all 13 routes; obtain fluent Kenyan Kiswahili editorial review and owner sign-off; test the current deployed SHA in real browsers and assistive technologies.
+- **Remediation:** Complete the translation inventory without promoting drafts or locked terms to approved translations; review visible text, metadata, accessible names, navigation and error/success states; execute the full #187 viewport, keyboard, screen-reader, focus, contrast, zoom, reduced-motion, CTA and live-route matrix.
+- **Acceptance:** All 13 routes have complete source-unit disposition and semantic parity, zero unmapped units, signed human editorial review and owner approval. Browser report identifies deployed SHA, routes, devices, viewport sizes, assistive technologies, results and defects; critical/high defects are fixed and re-tested before closing the release gate.
 
 ### AUD-012 — Establish enforceable main-branch review and status-check controls
 
@@ -214,13 +214,13 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ### AUD-015 — Align Kiswahili reviewer instructions with approved payment terminology
 
-- **Repository/path:** [Website/translations/KISWAHILI-HUMAN-REVIEW-PACK.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/translations/KISWAHILI-HUMAN-REVIEW-PACK.md); controlling sources: [NAKEBUSEN/docs/payments-and-support.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/payments-and-support.md) and [Website/docs/PUBLIC-FACTS-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) PF-045.
+- **Repository/path:** [Website/translations/KISWAHILI-HUMAN-REVIEW-PACK.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/translations/KISWAHILI-HUMAN-REVIEW-PACK.md), [Website/preview/README.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/preview/README.md), and [Website/preview/MIGRATION-MAP.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/preview/MIGRATION-MAP.md); controlling sources: [NAKEBUSEN/docs/payments-and-support.md](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl/blob/main/docs/payments-and-support.md) and [Website/docs/PUBLIC-FACTS-REGISTER.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/PUBLIC-FACTS-REGISTER.md) PF-045.
 - **Class / severity:** Verified editorial-control inconsistency / P2.
-- **Evidence:** The human-review pack instructs reviewers to preserve “M-PESA Buy Goods”, merchant FELIX LWOVA and Till 3511456. The controlling NAKEBUSEN payment record and website PF-045 approve the merchant name and Till but explicitly prohibit “Buy Goods” in customer-facing copy. The payment sticker may contain provider wording; that does not authorise reproducing it in public copy.
+- **Evidence:** The human-review pack, preview README and migration map retained “M-PESA Buy Goods” or “Buy Goods Till” wording. The controlling NAKEBUSEN payment record and website PF-045 approve merchant FELIX LWOVA and Till 3511456 but explicitly prohibit “Buy Goods” in customer-facing copy. The payment sticker may contain provider wording; that does not authorise reproducing it in public copy. The November native-experience document is explicitly historical and is intentionally not treated as active copy.
 - **Finding:** A translation reviewer could preserve wording that the commercial authority expressly excludes from customer-facing publication.
 - **Dependency:** Translation editorial pack and route-level copy review; no change to payment destination or transaction process.
-- **Remediation:** Correct the reviewer instruction to preserve merchant FELIX LWOVA and Till 3511456 while explicitly prohibiting “Buy Goods” in customer-facing copy. Focused correction is proposed in [Website PR #434](https://github.com/donfelohke/donfelohke.github.io/pull/434).
-- **Acceptance:** Reviewer pack, translation governance and NAKEBUSEN payment authority agree on exact customer-facing payment terminology; no draft or published route reintroduces the prohibited label.
+- **Remediation:** Corrected the reviewer instruction and both active preview/migration references to preserve merchant FELIX LWOVA and Till 3511456 while explicitly prohibiting “Buy Goods” in customer-facing copy. The three-file correction is proposed in [Website PR #434](https://github.com/donfelohke/donfelohke.github.io/pull/434).
+- **Acceptance:** Reviewer pack, preview README, migration map, translation governance and NAKEBUSEN payment authority agree on exact customer-facing payment terminology; no draft or published route reintroduces the prohibited label.
   
 ## 4. Repository-by-repository coverage ledger
 
@@ -230,10 +230,10 @@ A recursive Git tree read was completed for all eight default branches. All eigh
 |---|---:|---|---|---|
 | Website | 222 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
 | Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
-| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 pending at read-back; PR run #1009 passed local checks, external URL audit skipped |
+| Black-Afrika | 423 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1014 pending at read-back; PR run #1018 passed local checkout/link/rendered-route checks; external URL audit skipped |
 | WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
-| IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 open; privacy implementation evidence open |
+| IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 is resolved on current main; privacy implementation evidence remains open |
 | NAKEBUSEN | 76 | `.github/workflows/validate.yml` | Service-catalogue, price, payment-boundary and required-document assertions; no separate test directory | Baseline validation passed; public facts reconciliation still required |
 | Gallery | 38 | `.github/workflows/validate.yml` | Asset-manifest and governance assertions; no separate test directory | Governance baseline passed; checkout credential hardening proposed in PR #77; intake refresh and operational approval-state review open |
 
