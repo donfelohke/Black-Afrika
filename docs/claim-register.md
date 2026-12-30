@@ -922,3 +922,50 @@ These claims are bounded to the sources and screening levels recorded below. The
 - **Editorial status:** VERIFIED AS AN ATTRIBUTED STATEMENT IN THE OFFICIAL UN TRANSCRIPT.
 - **Scope/limits:** This records the Secretary-General's statement; it does not quantify the barriers or establish the effectiveness of any policy response.
 - **Next check:** Identify measurable national and regional indicators for rights, participation, discrimination and inclusive development.
+
+
+## Collective Sovereignty — bounded initial claims · 30 December 2026
+
+### CLM-CSOV-20261230-001 — Pelindaba establishes an African nuclear-weapon-free-zone treaty framework
+
+- **Claim:** The Treaty of Pelindaba entered into force on 15 July 2009. Its Article 3 prohibits parties from researching, developing, manufacturing, stockpiling, acquiring, possessing or controlling nuclear explosive devices; Article 8 recognises peaceful nuclear science and technology subject to the treaty's safeguards and security framework.
+- **Sources:** SRC-CSOV-20261230-001; SRC-CSOV-20261230-002.
+- **Editorial status:** VERIFIED AT TREATY-TEXT / AU SOURCE-PAGE LEVEL.
+- **Limits:** The treaty's obligations attach to parties and must be read with its protocols and current status list. This claim is not a country-by-country compliance assessment or legal opinion.
+
+### CLM-CSOV-20261230-002 — The AU Free Movement Protocol had not entered into force on the reviewed 21 December 2026 source page
+
+- **Claim:** The AU's 21 December 2026 migration update states that the continental Free Movement Protocol still lacked the 15 national ratifications required for entry into force; the AU treaty register lists the protocol as adopted on 29 January 2018 without an entry-into-force date in the reviewed listing.
+- **Sources:** SRC-CSOV-20261230-005; SRC-CSOV-20261230-006.
+- **Editorial status:** VERIFIED AT SOURCE-PAGE LEVEL, DATE-BOUNDED.
+- **Limits:** Re-check the depositary status before any current legal statement. This does not negate regional mobility rights already created by other instruments, including the EAC Common Market Protocol.
+
+### CLM-CSOV-20261230-003 — EAC Common Market instruments provide for regional movement and economic rights subject to treaty rules
+
+- **Claim:** The EAC describes its Common Market framework as covering free movement of persons and workers, rights of residence and establishment, and movement of services and capital, subject to treaty provisions and specified limitations.
+- **Source:** SRC-CSOV-20261230-007.
+- **Editorial status:** VERIFIED AS AN EAC INSTITUTIONAL DESCRIPTION.
+- **Limits:** Institutional description is not proof of uniform implementation. Country law, administrative practice, restrictions and remedies require separate review.
+
+### CLM-CSOV-20261230-004 — The AU defines an African diaspora for institutional engagement purposes
+
+- **Claim:** The AU Diaspora Division describes the African diaspora as people of African origin living outside the continent, irrespective of citizenship or nationality, and identifies diaspora participation in the building and development of the AU and continent.
+- **Source:** SRC-CSOV-20261230-008.
+- **Editorial status:** VERIFIED AS AN AU INSTITUTIONAL DEFINITION.
+- **Limits:** This definition is not a national citizenship rule, visa category, residence entitlement or proof of ancestry for an individual.
+
+### CLM-CSOV-20261230-005 — Official AU materials display an unresolved discrepancy in the stated reparations decade end-year
+
+- **Claim:** The AU AUCER/AULER meeting page describes the Decade of Justice for Africans and People of African Descent through Reparations as 2026–2035, while ACHPR Resolution 653 (2025) refers to an AU Decade spanning 2026–2036.
+- **Sources:** SRC-CSOV-20261230-003; SRC-CSOV-20261230-004.
+- **Editorial status:** DISPUTED / UNRESOLVED SOURCE CONFLICT.
+- **Limits:** Do not select or silently reconcile either end-year. Acquire the controlling Assembly or Executive Council decision and check whether the discrepancy reflects different instruments, inclusive counting or an editorial error.
+
+### CLM-CSOV-20261230-006 — WIPO describes collective management as one mechanism for administering copyright and related rights
+
+- **Claim:** WIPO describes collective management organisations as intermediaries that may monitor uses, negotiate licensing terms, license works and collect and distribute fees for represented rights holders.
+- **Source:** SRC-CSOV-20261230-009.
+- **Editorial status:** VERIFIED AT WIPO SOURCE-PAGE LEVEL.
+- **Limits:** National law, repertoire coverage, membership rules, mandates, tariffs, deductions, transparency and actual distributions must be examined before evaluating any particular CMO.
+
+These are bounded institutional and treaty-page claims, not a completed assessment of African mobility, reparations, creator income, nuclear policy or continental security outcomes.
