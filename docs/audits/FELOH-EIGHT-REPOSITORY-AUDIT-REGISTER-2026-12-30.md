@@ -292,6 +292,16 @@ The companion [eight-repository file inventory](FELOH-EIGHT-REPOSITORY-FILE-INVE
 - Classification is an initial triage aid based on repository path and file type. It does not prove the file's content, security, rights, correctness, operational status or release suitability.
 - The inventory records the exact observed main SHA for each repository. Refresh it whenever any repository main changes.
 
+### AUD-022 — Refresh Gallery curation provenance and canonical repository links
+
+- **Repository/path:** [Gallery/ASSET-MANIFEST.md](https://github.com/donfelohke/Gallery/blob/main/ASSET-MANIFEST.md); [Gallery/CURATION-QUEUE.md](https://github.com/donfelohke/Gallery/blob/main/CURATION-QUEUE.md); [Gallery/docs/PORTFOLIO-ALIGNMENT-2026-12-19.md](https://github.com/donfelohke/Gallery/blob/main/docs/PORTFOLIO-ALIGNMENT-2026-12-19.md).
+- **Class / severity:** Verified documentation freshness and canonical-link drift / P2.
+- **Evidence:** The Gallery manifest's last-review date is 6 December although the 30 December tree still contains no asset binaries and the candidate/approval state remains unchanged. The curation queue shows only its original 31 October date despite later content references and current prices. The manifest points to the retired `feloh-corpus` alias and both the manifest and queue link to the retired `Genje` alias. The portfolio alignment note still refers to the execution register in `feloh-corpus`. The aliases redirect, but the canonical repository names are Black-Afrika and GENJE-Digital-Natives.
+- **Finding:** Readers receive stale review metadata and non-canonical repository destinations. The content does correctly state that candidate assets are not approved and source binaries are not yet deposited; this finding does not assert an asset-rights or publication breach.
+- **Dependency:** Black-Afrika is the shared authority; GENJE-Digital-Natives owns its launch brief; Gallery retains asset-level rights and publication authority.
+- **Remediation:** [Gallery PR #79](https://github.com/donfelohke/Gallery/pull/79) refreshes the review dates, records the unchanged no-binary/no-approval state, and updates links to canonical repository paths while retaining original curation history.
+- **Acceptance:** The manifest and queue distinguish original curation from latest review; current authority and GENJE links use canonical slugs; no candidate is promoted to admitted, rights-cleared or approved by the documentation refresh.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
