@@ -1022,3 +1022,15 @@ The following institutional pages were screened as initial source anchors. “Sc
 | SRC-CSOV-20261230-009 | WIPO, Collective Management of Copyright and Related Rights, https://www.wipo.int/en/web/copyright/collective-management | Institutional guidance on collective rights administration and remuneration | Compare national law, specific CMO mandates, transparency, deductions and creator experience |
 
 Review status: SOURCE-PAGE SCREENED / FULL INSTRUMENT AND CLAIM REVIEW PENDING, except where an existing dossier records deeper review. Do not upgrade source maturity by copying this table into another document.
+
+
+### Political economy, Free Software and commons source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-CSOV-20261230-010 | Eric S. Raymond, *The Cathedral and the Bazaar*, version 3.0 (2002), https://www.catb.org/~esr/writings/cathedral-bazaar/ | First-person software-development essay; cathedral/bazaar development models | Author's software-project analysis, not a general theory of economic ownership or proof that bazaar methods always outperform |
+| SRC-CSOV-20261230-011 | GNU Project / Richard Stallman, “Why Open Source Misses the Point of Free Software,” https://www.gnu.org/philosophy/open-source-misses-the-point.html | Primary statement of the Free Software movement's freedom-centred distinction | Attributed movement argument; compare OSI's own definition and practical licence overlap; do not caricature either movement |
+| SRC-CSOV-20261230-012 | Yochai Benkler, *The Wealth of Networks: How Social Production Transforms Markets and Freedom*, Yale University Press, https://yalebooks.yale.edu/book/9780300127232/the-wealth-of-networks/ | Scholarly framework for social production and networked information economy | Publisher synopsis is not the full argument; consult the book and critical literature |
+| SRC-CSOV-20261230-013 | Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009), https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Primary lecture on commons governance and institutional design principles | Principles are analytical tools, not a universal template; examine scope conditions and critical reassessments |
+
+Review status: SOURCE-PAGE SCREENED / FULL TEXT AND CRITICAL LITERATURE REVIEW PENDING.
