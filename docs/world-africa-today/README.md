@@ -80,3 +80,15 @@ This is an initial source-led baseline. It does not yet constitute a full 54-cou
 ## East Africa country evidence batch · 24 December 2026
 
 - [East Africa country evidence batch](AFRICA-2026-EAST-AFRICA-COUNTRY-EVIDENCE-2026-12-24.md) — Kenya and Uganda country records plus regional indicators. Country-level evidence remains bounded by source geography and reporting period; this is not a complete East Africa survey.
+
+
+## Kenya–Africa–World programme integration · 30 December 2026
+
+The World Today · Africa Today atlas remains the shared baseline for global systems, African systems, country evidence and strategic futures. The new [Kenya–Africa–World Research Programme](../programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md) adds a Kenyan constitutional and diplomatic lens and formalises the following research routes:
+
+- [Africa with itself and Africa with the world](../research/AFRICA-WITH-ITSELF-AND-AFRICA-WITH-THE-WORLD-RESEARCH-PROGRAMME.md)
+- [Kenya bilateral and G2G diplomacy](../research/KENYA-BILATERAL-AND-G2G-DIPLOMACY-RESEARCH-STANDARD.md)
+- [CoK 2010 verbatim and implementation](../research/KENYA-CONSTITUTION-2010-VERBATIM-AND-IMPLEMENTATION-STANDARD.md)
+- [Registers and metadata](../research/KENYA-AFRICA-GLOBAL-RELATIONS-REGISTERS-AND-METADATA.md)
+
+The programme must reconcile its country and membership coverage with this atlas's existing country register and AU/UN membership distinction. Do not silently collapse the 54 African UN member states, the AU's 55-member composition and contested political status into one unqualified count.
