@@ -50,7 +50,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 |---|---|
 | Website | Static site validation: success; GitHub Pages: success |
 | Founder profile | Documentation link validation: success |
-| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1007 pending; PR link run #1009 in progress |
+| Black-Afrika | Knowledge base documentation validation: success; current-main ecosystem link run #1007 pending; PR link run  #1009 passed local checks; external URL audit skipped on PR |
 | WARENA | Validate repository baseline: success |
 | GENJE | Validate repository baseline: success |
 | IKAI | Validate and build IKAI portal: success |
@@ -65,11 +65,11 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 - **Repository/path:** [Black-Afrika/.github/workflows/ecosystem-link-integrity.yml](https://github.com/donfelohke/Black-Afrika/blob/main/.github/workflows/ecosystem-link-integrity.yml); cross-repository target set is the eight repositories in §2.
 - **Class / severity:** Control gap / P1 release-evidence dependency.
-- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #1003 on current snapshot `4898a9c6775dac737d6fa9fcef2cc87fadd09139` was pending at read-back.
+- **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #1007 on current snapshot `4898a9c6775dac737d6fa9fcef2cc87fadd09139` was pending at read-back.
 - **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
-- **Dependency:** Workflow #1003 completion and log review.
-- **Remediation:** Read back #1003 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
-- **Acceptance:** Run #1003 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
+- **Dependency:** Workflow #1007 completion and log review.
+- **Remediation:** Read back #1007 to completion. If it fails, isolate the failing step and open a narrowly scoped fix PR in the owning repository. Do not weaken URL or identity checks to obtain a green result.
+- **Acceptance:** Run #1007 (or a replacement run on a newer exact main SHA) concludes success; all intended local-route and external URL steps complete; report records SHA, run ID and any exclusions.
 
 ### AUD-002 — Complete the semantic, provenance and source-claim audit
 
@@ -209,7 +209,7 @@ A recursive Git tree read was completed for all eight default branches. All eigh
 |---|---:|---|---|---|
 | Website | 176 | `.github/workflows/html-check.yml`; `.github/workflows/pages.yml`; `.github/workflows/site-checks.yml` | `tests/test_design_and_integrity.py`; `tests/test_pages.py`; `tests/test_site.py` | Static validation and Pages deployment passed; browser and bilingual release gates open |
 | Founder profile | 33 | `.github/workflows/documentation-links.yml` | Offline local Markdown link check; no separate test suite | Link validation passed; account-level metadata not inspected |
-| Black-Afrika | 422 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1003 pending at read-back; PR run #988 passed local checks, external URL audit skipped |
+| Black-Afrika | 422 | `.github/workflows/ecosystem-link-integrity.yml`; `.github/workflows/knowledge-base-validation.yml` | Documentation assertions and cross-repository link checks; no separate unit-test suite | Knowledge-base validation passed; main link run #1007 pending at read-back; PR run #1009 passed local checks, external URL audit skipped |
 | WARENA | 159 | `.github/workflows/validate.yml` | `tests/test_maverik_source_audit.py`; `prototypes/maverik-historical/tools/maverik-source-audit.py` | Baseline validation passed; tested utility is a read-only historical archive metadata audit, not host/system reproducibility |
 | GENJE | 72 | `.github/workflows/validate.yml` | Documentation contract assertions; no separate test directory or executable test suite | Baseline validation passed; per-work rights/release ledger review open |
 | IKAI | 109 | `.github/workflows/validate.yml` | Static portal validation/build; no dedicated functional test suite for prototype data flows | Portal build passed; licensing wording correction PR #118 open; privacy implementation evidence open |
@@ -240,7 +240,7 @@ The **tracked-file inventory is complete for the eight default-branch tree snaps
 ## 5. Tranche plan and exit criteria
 
 ### Tranche A — Cross-repository integrity
-1. Complete current Black-Afrika run #1003 and review logs.
+1. Complete current Black-Afrika run #1007 and review logs.
 2. Confirm all eight canonical repository checkouts and local routes.
 3. Record external URL results and classify intentional archive/historical references.
 4. Fix only verified broken current destinations in focused PRs.
