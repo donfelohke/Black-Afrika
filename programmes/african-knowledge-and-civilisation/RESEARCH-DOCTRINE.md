@@ -69,3 +69,8 @@ AI may assist discovery, transcription, translation, coding and synthesis but is
 Use explicit maturity states: CONCEPT; DESIGNED; SOURCING; RESEARCH; REVIEW; PILOTED; PUBLISHED; MAINTAINED; SUPERSEDED; UNKNOWN.
 
 A curriculum architecture is not a completed course. A repository is not an institution with legal personality. A merged file is not proof of fieldwork, community approval, learner outcomes or deployment.
+
+
+## 12. Temporal integrity and knowledge continuity
+
+Classify each publication as enduring foundation, historical record, time-sensitive evidence or future-oriented scenario. For current claims, distinguish the date an event occurred, the source publication date, the legal effective date, observation date, retrieval date and review date. Record reference periods and methodologies for statistics. Preserve prior versions and contested interpretations; corrections must be traceable. Never use “current”, “latest”, “today” or “now” without a defensible as-of date. Apply the full [Timeless Knowledge and Maintenance Standard](TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md).
