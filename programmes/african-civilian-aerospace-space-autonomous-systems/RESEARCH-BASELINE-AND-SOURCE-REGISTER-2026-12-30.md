@@ -144,7 +144,7 @@ This is a domain-by-domain evidence snapshot, not a country ranking.
 
 ### 6.1 Coverage
 
-Build one evidence profile for each of the 55 African Union Member States. Maintain a separate list of regional institutions and cross-border systems. Use the AU membership list as the country universe; do not substitute a commercial country taxonomy.
+Build one evidence profile for each of the 55 African Union Member States. Maintain a separate list of regional institutions and cross-border systems. Use the AU membership list as the country universe; do not substitute a commercial country taxonomy. The initial five-region coverage register is [published here](country-coverage-register.md). The AU's current member-state page groups 55 members into five regions. Morocco's admission is separately documented in Assembly/AU/Dec.639(XXVIII); do not rely on older page text that predates the 2017 decision.
 
 ### 6.2 Entity types
 
@@ -221,6 +221,8 @@ All web sources below were accessed on 30 December 2026. Preserve page title, is
 |---|---|---|---|
 | SRC-AU-001 | African Union | [Statute of the African Space Agency](https://au.int/en/treaties/statute-african-space-agency) | Official treaty record; adoption and entry-into-force date |
 | SRC-AU-002 | African Union Archives | [Assembly/AU decisions and African Space Policy/Strategy history](https://archives.au.int/bitstream/handle/123456789/8860/EX%20CL%201081%20XXXIII_E.pdf?isAllowed=y&sequence=2) | Official archive; inspect complete instrument and relevant pages before detailed legal interpretation |
+| SRC-AU-003 | African Union Commission | [Member States, regional list](https://au.int/en/member_states/countryprofiles2) | Official 55-member coverage universe and regional groupings; preserve current names |
+| SRC-AU-004 | African Union Assembly | [Assembly/AU/Dec.639(XXVIII), admission of Morocco](https://archives.au.int/bitstream/handle/123456789/205/Assembly%20AU%20Dec%20621%20-%20641%20%28XXVIII%29%20_E.pdf?sequence=1#page=38) | Primary decision; resolves historical membership wording on older AU pages |
 | SRC-AFSA-001 | African Space Agency | [Inauguration](https://africanspaceagency.org/inauguration/) | Official agency record of inauguration |
 | SRC-AFSA-002 | African Space Agency | [Resources](https://africanspaceagency.org/resources/) | Official catalogue of policy and research resources; retrieve full reports before analysis |
 | SRC-AFSA-003 | African Space Agency | [African Space Leaders Summit](https://africanspaceagency.org/space-systems-engineering-training/) | Official report of inaugural summit, 8–10 December 2026; decisions and follow-through require separate evidence |
