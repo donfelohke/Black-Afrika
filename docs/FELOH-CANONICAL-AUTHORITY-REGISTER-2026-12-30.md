@@ -81,6 +81,7 @@ A merged policy is not proof of execution. Passing CI is not proof of browser be
 - Preserve privacy, human agency, consent, cultural provenance and asset rights.
 - No asset is approved merely because it exists in a repository; Gallery approval remains a separate publication gate.
 - **Subject design:** every subject should connect concepts, materials, tools, practice, assessment, real-world application and further references, supporting progression from curiosity to competence, independent work and institutions that sustain knowledge and productive capability. See the [Subject Design & Knowledge Progression Standard](FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md).
+- **Subject application evidence:** the [Portfolio Application & Completeness Audit](FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) and [Subject Review Record Template](FELOH-SUBJECT-REVIEW-RECORD-TEMPLATE-2026-12-30.md) record sampled findings, open remediation and review evidence; they do not certify completion.
 - **Progressive Knowledge Architecture:** the programme moves from a collection of repositories and discovery pages to an integrated system of knowledge, practice, competence, independent production and institutional continuity. See the [Progressive Knowledge Architecture](FELOH-PROGRESSIVE-KNOWLEDGE-ARCHITECTURE-2026-12-30.md) and its [Implementation Register](FELOH-PROGRESSIVE-KNOWLEDGE-IMPLEMENTATION-REGISTER-2026-12-30.md).
 
 ## 8. Reconciliation queue

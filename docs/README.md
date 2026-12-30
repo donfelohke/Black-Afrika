@@ -8,6 +8,8 @@ Start with the [FELOH Canonical Authority & Supersession Register](FELOH-CANONIC
 
 **Subject design & knowledge progression (new, 30 December 2026):** [FELOH Subject Design & Knowledge Progression Standard](FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — every subject must connect concepts, materials, tools, practice, assessment, real-world application and further references, so that a person can progress from curiosity to competence, independent work and institutions that sustain knowledge and productive capability. Reading without doing is insufficient; doing without understanding is fragile. Owner-directed working standard; specialist authority and commercial boundary unchanged.
 
+**Application records:** [Portfolio Application & Completeness Audit](FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md) · [Subject Review Record Template](FELOH-SUBJECT-REVIEW-RECORD-TEMPLATE-2026-12-30.md) · [Source-to-Claim Research Practicum](subjects/SOURCE-TO-CLAIM-RESEARCH-PRACTICUM-2026-12-30.md).
+
 ## Canonical identity
 
 - [FELOH Identity Consolidation — 29 December 2026](FELOH-IDENTITY-CONSOLIDATION-2026-12-29.md) — F3L0H as the single public founder identity; handle, signature, retired aliases and historical-preservation rules.
