@@ -457,7 +457,7 @@ The programme is ready for substantive research only when:
 **Guiding direction:** COLLECTIVE OWNERSHIP · CREATIVE FREEDOM · DIASPORA CONNECTION · REPARATORY JUSTICE · TERRITORIAL INTEGRITY · TECHNOLOGICAL SOVEREIGNTY · DEMOCRATIC ACCOUNTABILITY.
 
 
-### Additional political-economy and commons sources
+## 19. Additional political-economy and commons sources
 
 - Eric S. Raymond, *The Cathedral and the Bazaar* (version 3.0, 2002): https://www.catb.org/~esr/writings/cathedral-bazaar/ — software-development coordination model; not a general economic-system taxonomy.
 - Richard Stallman / GNU Project, “Why Open Source Misses the Point of Free Software”: https://www.gnu.org/philosophy/open-source-misses-the-point.html — Free Software's user-freedom framing; an attributed movement position, not a neutral definition of every Open Source advocate's views.
