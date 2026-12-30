@@ -18,7 +18,7 @@
 >
 > Remediation status changed since the original findings: IKAI PR **#118** is now represented in current main (`bb62de96`); WARENA PR **#153** is now represented in current main (`3e081c5a`). Website PR **#431** and Gallery PR **#77** remain open and unmerged. Website PR #431 remains open with refreshed checks passing; Gallery PR #77 remains open with its governance-baseline check passing. AUD-015 is proposed in Website PR #434. The corresponding findings must be tracked as completed-on-main, open-PR validation, or still outstanding—not as uniformly unresolved.
 >
-> PR **#317** remains draft and is **9 commits ahead / 0 commits behind** current Black-Afrika main. Branch reconciliation is complete; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
+> PR **#317** remains draft and is **12 commits ahead / 0 commits behind** current Black-Afrika main. Branch reconciliation is complete; this register update does not authorize merge. The semantic, rights, privacy, reproducibility, bilingual and browser acceptance work remains incomplete unless separately evidenced.
 
 ## 1. Purpose and interpretation
 
@@ -222,6 +222,16 @@ The following are the latest default-branch commits returned by GitHub commit se
 - **Remediation:** Corrected the reviewer instruction and both active preview/migration references to preserve merchant FELIX LWOVA and Till 3511456 while explicitly prohibiting “Buy Goods” in customer-facing copy. The three-file correction is proposed in [Website PR #434](https://github.com/donfelohke/donfelohke.github.io/pull/434).
 - **Acceptance:** Reviewer pack, preview README, migration map, translation governance and NAKEBUSEN payment authority agree on exact customer-facing payment terminology; no draft or published route reintroduces the prohibited label.
   
+### AUD-016 — Keep the flagship preview within the static HTML/CSS architecture
+
+- **Repository/path:** [Website/preview/README.md](https://github.com/donfelohke/donfelohke.github.io/blob/main/preview/README.md); [Website/preview/index.html](https://github.com/donfelohke/donfelohke.github.io/blob/main/preview/index.html); [Website/preview/assets/site.js](https://github.com/donfelohke/donfelohke.github.io/blob/main/preview/assets/site.js); the remaining preview routes share the same script.
+- **Class / severity:** Architecture and release-control gap / P1 before preview promotion; not a defect in the current root Pages site.
+- **Evidence:** The preview README identifies the directory as a standalone redesign proposal isolated from the existing root website. Its HTML loads `assets/site.js`; the script dynamically modifies route content and language controls and uses browser storage for a persistent language-preview preference. The current root website remains separately published. The approved website architecture is static HTML/CSS without an executable JavaScript runtime.
+- **Finding:** Promoting the preview unchanged would introduce a JavaScript runtime and persisted browser state that do not meet the approved static-site constraint. The isolation boundary currently prevents this from being a live-site defect.
+- **Dependency:** Preserve the no-runtime architecture while completing bilingual route design and the 13-route translation acceptance work in AUD-011.
+- **Remediation:** Replace the runtime language toggle with native, accessible links between explicit English and Kiswahili static routes; use correct document-language metadata and route-level navigation. Remove `site.js`, localStorage and executable inline handlers. Keep structured-data JSON-LD separate from executable code.
+- **Acceptance:** The promoted site has no executable JavaScript, no local/session storage, no remote runtime dependencies, and provides complete EN/SW navigation through ordinary links; keyboard and screen-reader tests pass on all published routes.
+
 ## 4. Repository-by-repository coverage ledger
 
 A recursive Git tree read was completed for all eight default branches. All eight responses reported `truncated=false`. The resulting inventory contains **1,132 tracked files** across the portfolio. These counts are a dated inventory snapshot, not a semantic review of every file.
