@@ -145,3 +145,21 @@ The website remains a navigation/publication layer. Subject content, methods, to
 - [ ] Assign maintainers and confirm a recurring review date for each programme.
 
 A link, document or successful CI run is not proof of learner competence, operational qualification or institutional readiness. Update this register only when corresponding evidence exists. **ONLY NAKEBUSEN TRANSACTS.**
+
+## 9. African Spiritual & Intellectual Inheritance Programme
+
+**Repository:** Black-Afrika / FELOH Corpus  
+**Programme path:** `programmes/african-spiritual-intellectual-inheritance/`  
+**Parent:** African Peoples & Homelands · Before Africa / Africa Today / Becoming Africa  
+**Status:** Architecture and working curriculum committed; pilots specified, not yet delivered or validated.
+
+| Artifact | Status | Purpose |
+|---|---|---|
+| [Programme architecture](../programmes/african-spiritual-intellectual-inheritance/README.md) | Established | Mission, scope, eight schools, outcomes, governance and boundaries |
+| [Eight-school curriculum](../programmes/african-spiritual-intellectual-inheritance/CURRICULUM.md) | Working curriculum | Units, learning outcomes, practice and assessment evidence |
+| [Research protocol](../programmes/african-spiritual-intellectual-inheritance/RESEARCH-PROTOCOL.md) | Governing working protocol | Evidence, source evaluation, oral-history ethics, sacred knowledge and publication gates |
+| [Pilot course specifications](../programmes/african-spiritual-intellectual-inheritance/PILOT-COURSES.md) | Specifications only | Ptahhotep/Ma'at; Ifá/Orunmila; African Christianity and Islam |
+
+**Cross-repository integration:** WARENA supports potential preservation infrastructure; IKAI may investigate provenance-aware knowledge navigation; GENJE may produce rights-cleared educational expression; NAKEBUSEN contributes only within its loc-care, beauty and cultural-expression authority; the public Research Atlas provides discovery. None of these links transfers historical authority away from Black-Afrika or relevant community and subject specialists.
+
+**Outstanding validation:** source pack selection; specialist and community review; translation and rights checks; lesson production; practical exercise and assessment review; accessibility/offline checks; learner pilot and revision. No accreditation, graduate outcome, completed course or operational archive is claimed.
