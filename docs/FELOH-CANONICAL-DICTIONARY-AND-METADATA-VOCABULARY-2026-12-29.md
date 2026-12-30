@@ -15,7 +15,7 @@ The five connected identity domains are:
 
 ### Canonical repository domain categories & statements
 
-The following four domain categories and statements are owner-supplied canonical copy. Reproduce them verbatim wherever the repository domain is described; do not paraphrase them into the GitHub About descriptions.
+The following five domain categories and statements are owner-supplied canonical copy. Reproduce them verbatim wherever the repository domain is described; do not paraphrase them into the GitHub About descriptions.
 
 ### 02 · WARENA-Digital
 
