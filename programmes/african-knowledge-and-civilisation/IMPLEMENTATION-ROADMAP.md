@@ -68,3 +68,8 @@ Do not optimise for raw page count, national rankings or superficial representat
 Uneven archive access and preservation; unequal availability of scholarship across languages and regions; political sensitivity and contested histories; translation loss and terminology disputes; extraction or unauthorised publication of community knowledge; inconsistent national statistics and time series; digital access and connectivity gaps; overclaiming course completion, institutional partnerships or accreditation.
 
 Mitigate with transparent gaps, local expertise, source triangulation, rights review, offline formats, versioned corrections and explicit maturity labels.
+
+
+## Evergreen stewardship and review
+
+The programme is maintained under the [Timeless Knowledge and Maintenance Standard](TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md). Foundational principles are durable but open to scrutiny; legal, institutional, statistical and contemporary claims are dated and reviewed against change triggers. Use stable identifiers, preserve superseded versions, publish corrections transparently and keep current records visibly overdue when they have not been reverified. The review intervals in the standard are service targets, not evidence that reviews have occurred.

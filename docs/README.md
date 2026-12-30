@@ -185,3 +185,8 @@ This programme extends the existing Kenya geopolitical atlas and World & Africa 
 - [Kenya National Knowledge Observatory interface](../programmes/african-knowledge-and-civilisation/KENYA-OBSERVATORY-INTERFACE.md)
 
 The continental programme links to existing specialist programmes and to Kenya's national knowledge work without copying or displacing their authoritative records. Course delivery, country dossiers, verification, community review and learner testing remain staged; no accreditation or formal partnership is implied.
+
+
+## Timeless Knowledge and Maintenance
+
+The programme is evergreen, not static: [Timeless Knowledge, Current Evidence, Continuous Practice](../programmes/african-knowledge-and-civilisation/TIMELESS-KNOWLEDGE-AND-MAINTENANCE.md) defines temporal metadata, source versioning, review cadence, correction handling and continuity requirements.
