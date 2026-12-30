@@ -148,3 +148,7 @@ The Corpus governs shared definitions and cross-project records. Specialist repo
 
 **FELOH · Beautiful Roots. Sovereign Systems.**  
 **AI suggests. The human decides.**
+
+## Licensing and copyleft
+
+See [LICENSING.md](LICENSING.md), the [FELOH Licensing & Rights Matrix](docs/LICENSING-AND-RIGHTS-MATRIX.md) and the [FELOH Libre-Source and Copyleft Policy](docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). No blanket retroactive relicensing is made; preserve upstream, contributor, participant and community rights.
