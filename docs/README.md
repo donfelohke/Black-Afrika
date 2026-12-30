@@ -74,6 +74,14 @@ These are the canonical domain definitions for the four specialist practice repo
 **Category:** Commercial & Cultural Expression  
 **Canonical domain statement:** Productive enterprise, loc culture, considered craft, commercial transactions, cultural identity and independent creative work.
 
+## Research evidence registers
+
+- [Source Register and Research Intake](source-register.md) — proposed source-management baseline and source records. Its status remains PROPOSAL; source presence or a row in the register does not imply that the source has been read or verified.
+- [Initial Claim Register — Source-Page Facts](claim-register.md) — bounded initial extraction of 22 source-page claims, not a comprehensive literature review or approval of all downstream claims.
+- [Research claim-ledger scaffold](../research/claims/claim-ledger.md) — empty template only; not a second populated master claim register. Programme-specific ledgers remain in their owning research directories.
+
+Use the shared source register for source identifiers and the bounded claim register for its stated initial scope. Extend existing identifiers; do not create parallel IDs or imply verification from indexing alone.
+
 ## Current canonical source set · 29–30 December 2026
 
 - [FELOH Subject Design & Knowledge Progression Standard](FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) — structural design rule for subjects and programmes; progression from curiosity → competence → independent work → institutions.
