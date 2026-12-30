@@ -63,7 +63,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ### AUD-001 — Refresh current cross-repository link-integrity evidence
 
-- **Repository/path:** `Black-Afrika/.github/workflows/` (exact workflow filename to be confirmed from the tracked-file inventory); cross-repository target set is the eight repositories in §2.
+- **Repository/path:** Black-Afrika workflow run #951 / #961 (workflow definition path not yet confirmed from the tracked-file inventory); cross-repository target set is the eight repositories in §2.
 - **Class / severity:** Control gap / P1 release-evidence dependency.
 - **Evidence:** Ecosystem link integrity run #951 passed on commit `829a4f8eee8f397994cfaf4635f0fff7871edd55`. The run included checkout identity, local Markdown/HTML/Org links, rendered IKAI local routes and external URL checks. Run #961 on current snapshot `a729cc2ce597b75d581d292cccf62f01e46a3956` was pending at read-back.
 - **Finding:** Prior successful coverage is established, but current-main acceptance is not yet established.
@@ -73,7 +73,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ### AUD-002 — Complete the semantic, provenance and source-claim audit
 
-- **Repository/path:** [Black-Afrika/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md](docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md); [Black-Afrika/docs/LICENSING-AND-RIGHTS-MATRIX.md](docs/LICENSING-AND-RIGHTS-MATRIX.md); [Black-Afrika/docs/README.md](docs/README.md); issue [#229](https://github.com/donfelohke/Black-Afrika/issues/229).
+- **Repository/path:** [Black-Afrika/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md); [Black-Afrika/docs/LICENSING-AND-RIGHTS-MATRIX.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md); [Black-Afrika/docs/README.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/README.md); issue [#229](https://github.com/donfelohke/Black-Afrika/issues/229).
 - **Class / severity:** Control gap / P1.
 - **Evidence:** The authority register explicitly assigns specialist source ownership. Issue #229 remains open and its latest recorded disposition says the full semantic, provenance, source-claim, external-link, workflow, runtime/security and reproducibility review is incomplete.
 - **Finding:** The current source-of-truth model is documented, but the full file-by-file review has not been completed.
@@ -83,7 +83,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ### AUD-003 — Verify licence application at artefact level
 
-- **Repository/path:** [Black-Afrika/docs/LICENSING-AND-RIGHTS-MATRIX.md](docs/LICENSING-AND-RIGHTS-MATRIX.md); [Black-Afrika/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md](docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md); `LICENSING.md` and `LICENSE` in Black-Afrika, WARENA, GENJE, IKAI and NAKEBUSEN; Gallery asset manifest and policy.
+- **Repository/path:** [Black-Afrika/docs/LICENSING-AND-RIGHTS-MATRIX.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md); [Black-Afrika/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md); `LICENSING.md` and `LICENSE` in Black-Afrika, WARENA, GENJE, IKAI and NAKEBUSEN; Gallery asset manifest and policy.
 - **Class / severity:** Control gap / P1 before redistribution of affected artefacts.
 - **Evidence:** The shared matrix correctly distinguishes software, substantial documentation, third-party dependencies, datasets, models, hardware, creative works and cultural knowledge. The five practice repositories have local licensing guidance. Root `LICENSE` files are GPL Version 3 texts; local `LICENSING.md` files state `GPL-3.0-only` for controlled first-party software and `GFDL-1.3-or-later` for qualifying substantial documentation.
 - **Finding:** The policy architecture is present. A complete artefact-level inventory, rights-holder authority check, SPDX metadata/header review and third-party compatibility review has not been evidenced across all tracked files. No claim is made that all files are incorrectly licensed.
@@ -93,7 +93,7 @@ The following are the latest default-branch commits returned by GitHub commit se
 
 ### AUD-004 — Reconcile IKAI AI-assistance licensing wording with current policy
 
-- **Repository/path:** [IKAI/AI-ASSISTED-DEVELOPMENT.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/AI-ASSISTED-DEVELOPMENT.md); [IKAI/LICENSING.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/LICENSING.md); [shared FELOH copyleft policy](policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md).
+- **Repository/path:** [IKAI/AI-ASSISTED-DEVELOPMENT.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/AI-ASSISTED-DEVELOPMENT.md); [IKAI/LICENSING.md](https://github.com/donfelohke/IKAI-Reflective-Computing/blob/main/LICENSING.md); [shared FELOH copyleft policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md).
 - **Class / severity:** Verified wording inconsistency / P2.
 - **Evidence:** The IKAI AI-assistance document says the root GPL-3 grant covers original software and documentation released under it. Current local licensing guidance and the 30 December shared policy distinguish GPL software from substantial documentation under GFDL and separately governed research/media artefacts. The AI-assistance document labels itself a proposed research policy.
 - **Finding:** The older broad sentence can be read as collapsing the newer software/documentation distinction.
