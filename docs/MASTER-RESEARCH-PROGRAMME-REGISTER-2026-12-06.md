@@ -395,3 +395,12 @@ The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDG
 - **Next gates:** full-text and methods review; country-specific colonial education and scientific-collection case studies; Kenyan statutory implementation research; community-led East African case studies; Africa-specific research funding and publication analysis.
 
 **Status:** RESEARCH / INITIAL SOURCE-BOUNDED SYNTHESIS. The existence of this dossier does not establish completion of any case study or implementation programme.
+
+
+## 2026-12-30 — Integrated sovereignty programme
+
+| Programme | Canonical record | Status | Existing topic / dossier authorities |
+|---|---|---|---|
+| Collective Sovereignty — economy, independent works, diaspora mobility, reparations, territorial and strategic security, technology and ecological stewardship | [Integrated programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) | PROPOSED PROGRAMME ARCHITECTURE / INITIAL SOURCE INTAKE | C-10, C-11, C-19; D-54, D-57, D-59, D-61, D-62, D-63; existing T-topic authorities |
+
+This is a cross-cutting integration layer, not a new research domain or identifier. Existing dossiers and specialist authorities remain controlling for their subjects.
