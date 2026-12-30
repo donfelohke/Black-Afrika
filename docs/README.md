@@ -523,3 +523,8 @@ This is the current public-facing repository identity. Older dated planning and 
 ## Collective sovereignty programme · 30 December 2026
 
 - [**Collective Sovereignty — Integrated Research & Institution-Building Programme**](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) — cross-pillar architecture connecting collective economy and ownership; independent works and cultural sovereignty; diaspora, mobility and belonging; reparations and restitution; territorial integrity, peace and strategic security; energy, resource and technological sovereignty; democratic accountability; and ecological stewardship. **PROPOSED PROGRAMME ARCHITECTURE / INITIAL SOURCE INTAKE.** Extends existing C-10, C-11, C-19, D-54, D-57, D-59, D-61, D-62 and D-63 and existing T-topic authorities; creates no new repository or canonical C-/D-/T-ID.
+
+
+### Collective Sovereignty execution frameworks — 30 December 2026
+
+The five connected research frameworks and their explicit maturity boundaries are indexed in the [research dossier catalogue](research/README.md) and [master programme register](MASTER-RESEARCH-PROGRAMME-REGISTER-2026-12-06.md). The AU mobility register represents all 55 Member States but has zero completed country legal assessments at this stage.
