@@ -160,7 +160,7 @@ Use the [Standard for Public Code](https://standardforpubliccode.org/), [Digital
 
 ## 6. Indigenous knowledge and community data sovereignty
 
-Use the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care) as a reference framework:
+Use the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples) as a reference framework:
 
 - **Collective Benefit**
 - **Authority to Control**
@@ -270,7 +270,7 @@ A learner may conclude that a proprietary service is the proportionate choice fo
 17. [Standard for Public Code](https://standardforpubliccode.org/).
 
 ### Community knowledge governance
-18. Global Indigenous Data Alliance, [CARE Principles](https://www.gida-global.org/care).
+18. Global Indigenous Data Alliance, [CARE Principles](https://www.gida-global.org/careprinciples).
 19. Local Contexts, [Traditional Knowledge Labels](https://localcontexts.org/labels/traditional-knowledge-labels/).
 
 ### Research-use requirements
