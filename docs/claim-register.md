@@ -1,7 +1,7 @@
 # Initial Claim Register — Source-Page Facts
 
 **Status:** INITIAL EXTRACTION / BOUNDED CLAIMS.  
-**Reviewed:** 2026-10-26.  
+**Reviewed:** 2026-10-26; identifier collision corrected 2026-12-30.  
 **Scope:** These records capture a small number of claims visible on official project/standards/statistics landing pages. They do not constitute full-document review or a comprehensive literature review. Re-check the source before using a claim in a public-facing decision.
 
 ## CLM-0001 — Definition of a reproducible build
@@ -127,7 +127,7 @@
 - **Next check:** Run a controlled VM reconfigure, inspect channel provenance, boot a prior generation and separately test user-data restoration before making a WARENA operational claim.
 
 
-## CLM-0013 — Cooperative digital infrastructure research is not a deployment record
+## CLM-0022 — Cooperative digital infrastructure research is not a deployment record
 
 - **Claim:** The current cross-domain cooperative infrastructure dossier explicitly classifies the work as research and states that no network build, radio survey, benchmark, deployment, provider integration or legal review is claimed.
 - **Sources:** [WARENA cooperative networking research](https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md); [FELOH Corpus cross-domain synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-DIGITAL-INFRASTRUCTURE-CROSS-DOMAIN-UPDATE-2026-11-23.md).
