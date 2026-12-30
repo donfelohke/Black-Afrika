@@ -402,5 +402,6 @@ The [D-60 Epistemic Sovereignty dossier](EPISTEMIC-SOVEREIGNTY-COLONIAL-KNOWLEDG
 | Programme | Canonical record | Status | Existing topic / dossier authorities |
 |---|---|---|---|
 | Collective Sovereignty — economy, independent works, diaspora mobility, reparations, territorial and strategic security, technology and ecological stewardship | [Integrated programme](COLLECTIVE-SOVEREIGNTY-PROGRAMME-2026-12-30.md) | PROPOSED PROGRAMME ARCHITECTURE / INITIAL SOURCE INTAKE | C-10, C-11, C-19; D-54, D-57, D-59, D-61, D-62, D-63; existing T-topic authorities |
+| SUDO SCIENCE — federated science, engineering, technical education and applied capability | [Programme architecture](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) | PROPOSED PROGRAMME ARCHITECTURE; curriculum and laboratory baselines outstanding | T-04, T-18, T-22–T-28 and specialist WARENA, IKAI, GENJE authorities |
 
 This is a cross-cutting integration layer, not a new research domain or identifier. Existing dossiers and specialist authorities remain controlling for their subjects.
