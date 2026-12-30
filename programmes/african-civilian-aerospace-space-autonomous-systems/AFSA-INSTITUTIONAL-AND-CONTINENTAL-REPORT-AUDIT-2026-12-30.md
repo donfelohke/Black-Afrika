@@ -212,6 +212,125 @@ Do not copy or republish proprietary report tables without checking licence and 
 
 **Non-duplication rule:** Before proposing a new institution, shared infrastructure, incubator, survey or platform, check AfSA, AU, RECs, national institutions and existing partner programmes. Document the unmet need, existing mandate, capability gap, lifecycle cost and governance case. A new body or facility is not the default answer.
 
+## 5A. Existing continental programmes and non-duplication map
+
+AfSA's published programme pages and AESPP description reveal an existing landscape that the programme must map before creating any new survey, incubator, data platform, infrastructure proposal or training scheme.
+
+### 5A.1 Africa–EU Space Partnership Programme (AESPP)
+
+AfSA describes AESPP as a co-owned Africa–Europe initiative with a stated European Commission commitment of €100 million under Global Gateway. Its two phases are published as:
+- Phase 1: 1 January 2025–31 December 2028; €45 million.
+- Phase 2: 1 January 2027–28 July 2031; €55 million.
+
+AfSA identifies African implementing partners as AfSA, the African Union Commission and ASECNA, and European implementing partners as ESA, EUMETSAT and ECMWF. The programme is embedded in the EU–AU Space Dialogue.
+
+**Evidence boundary:** These are AfSA's programme descriptions and published budget amounts, not audited expenditure or proof of delivery. Reconcile phase dates, commitments, funding flows and implementation arrangements against European Commission, AU, ASECNA, ESA, EUMETSAT and ECMWF records.
+
+Source: [AfSA — AESPP programme description](https://africanspaceagency.org/africa-eu-space-partnership-launched-advancing-collaboration-in-space-technologies/).
+
+### 5A.2 Satellite Navigation in Africa Support Programme IV / SatNav Africa Joint Programme Office
+
+AfSA's AESPP description identifies the SatNav Africa Joint Programme Office (JPO), headquartered in Dakar since 2013, as a pan-African specialist entity promoting the adoption and use of GNSS and SBAS services such as Galileo and EGNOS. The programme is described as supporting SBAS service development, GNSS adoption, applications, market development, capacity building, economic analysis, policy alignment and technical/institutional frameworks.
+
+**Non-duplication rule:** Distinguish GNSS/SBAS use and adoption, African augmentation services, national geodetic reference networks, timing infrastructure and any sovereign satellite-navigation system. Do not describe the JPO as an African-owned GNSS constellation or as proof of independent navigation infrastructure.
+
+Source: [AfSA — AESPP / SatNav Africa JPO](https://africanspaceagency.org/africa-eu-space-partnership-launched-advancing-collaboration-in-space-technologies/).
+
+### 5A.3 Strengthening Early Warning in Africa (SEWA)
+
+AfSA describes SEWA as jointly implemented by the AUC, ECMWF and EUMETSAT. Its stated purpose is to improve African institutions' access to and use of space-based data for early warning of hazardous weather and climate events. AfSA describes intended work on Copernicus and meteorological data access, impact-based forecasting, institutional coordination and an African Meteorological Satellite Application Facility (AMSAF).
+
+**Status boundary:** These are programme aims and planned outputs. Do not state that AMSAF is established, fully operational or delivering nationwide services without commissioning, governance, operator, service-level and user evidence.
+
+Source: [AfSA — AESPP / SEWA](https://africanspaceagency.org/africa-eu-space-partnership-launched-advancing-collaboration-in-space-technologies/).
+
+### 5A.4 Continental Innovation and Business Innovation Programme
+
+AfSA and ESA jointly implement the Continental Innovation activity, described as supporting African EO start-ups and SMEs through training, innovation support, mentorship and investor/partner connections. AfSA identifies GrowthAfrica, Novaspace, Planetek Italia and Caribou as the European-African consortium partners for this activity. Its Business Innovation Programme is described as recurring annually during 2026–2028.
+
+AfSA's 25 November 2026 notice states that the second cohort offers €20,000 in funding and mentorship to eligible sub-Saharan African satellite EO businesses, with a stated application deadline of 4 January 2027.
+
+**Status boundary:** Programme offer amounts and eligibility are published call terms, not awards made. The programme must distinguish call, application, selection, contract, disbursement, deliverable, revenue and impact. The 4 January 2027 deadline is time-sensitive and must be checked with the operator before redistribution.
+
+Sources:
+- [AfSA — AESPP / Continental Innovation](https://africanspaceagency.org/africa-eu-space-partnership-launched-advancing-collaboration-in-space-technologies/).
+- [AfSA — Business Innovation Programme second cohort](https://africanspaceagency.org/media/press-release/6b06ae12ce4be2c73afa7192).
+
+### 5A.5 Africa Business Innovation Lab (ABIL), Kenya
+
+AfSA describes ABIL as a Kenya-based AESPP initiative implemented by ESA in close cooperation with KSA. It aims to develop EO products and services through a physical innovation/incubation hub, open calls, technical mentoring, business coaching, technology transfer and investor networks.
+
+AfSA describes two tracks:
+- **ABIL Explore:** early-stage feasibility and technology development; selected projects may receive up to €50,000.
+- **ABIL Invest:** a nine-month incubation programme for market-oriented businesses, with support described as indicatively €20,000 per selected company.
+
+AfSA identifies an implementing consortium including STAM S.r.l., Planetek Italia, Corallia, LocateIT and Adanian Labs.
+
+**Status boundary:** A published programme description does not prove the hub is fully operational, calls have opened, awards have been selected, funding disbursed or companies have completed incubation. Obtain operator contracts, open-call documents, selection records, grant agreements, beneficiary lists and audited disbursements. Keep ABIL distinct from the wider Continental Innovation consortium and the Business Innovation Programme.
+
+Source: [AfSA — AESPP and ABIL programme description](https://africanspaceagency.org/republic-of-uganda/).
+
+### 5A.6 Africa Earth Observation Challenge (AEOC)
+
+AfSA describes AEOC as a programme with:
+- **AEOC Junior:** school-level LEARN, EXPLORE and BUILD pathways.
+- **AEOC The Challenge:** thematic support for entrepreneurs, start-ups, SMEs, researchers and innovators developing EO-based solutions.
+- **Continental collaboration:** mentorship, ecosystem engagement and a Continental Finale.
+
+**Status boundary:** Verify programme owner, partner roles, cohorts, selection criteria, prizes, intellectual-property terms, dates and completed outcomes. Do not confuse AEOC with ABIL or the Business Innovation Programme.
+
+Source: [AfSA — AESPP programme description](https://africanspaceagency.org/republic-of-uganda/).
+
+### 5A.7 Online Business Registry for African space actors
+
+AfSA describes an Online Business Registry funded by Global Gateway and being developed by EARSC and Space in Africa to identify African space actors and enablers and build connections with European counterparts.
+
+**Non-duplication rule:** This is directly relevant to the programme's planned African supplier and industry directory. Do not create a competing registry without first obtaining the data schema, entity definitions, country coverage, inclusion criteria, update process, licensing, API/access arrangements and governance. The programme may add a public-interest research layer for legal status, ownership, local value, public procurement and independent evidence, but should reuse or interoperate with the registry where permitted.
+
+Source: [AfSA — AESPP programme description](https://africanspaceagency.org/republic-of-uganda/).
+
+### 5A.8 GMES & Africa
+
+AfSA describes GMES & Africa as an AU–EU Earth-observation programme working through regional consortia, E-stations and Centres of Excellence. Its programme page reports first-phase activity from December 2016 to December 2021 and describes eight consortia in Phase 2, with coverage across 47 African countries. The same page gives inconsistent Phase 2 timing: it says Phase 2 began in January 2022, elsewhere says it launched in 2023, and states a planned end in December 2025.
+
+**Status boundary:** The page's dates are internally inconsistent and the stated end date is in the past relative to this research cut-off. Do not present GMES & Africa as currently active in December 2026 without an official extension, completion report or successor programme record. Retrieve the phase 2 implementation and completion documents, consortium lists, E-station inventory, service users and data-access arrangements.
+
+Source: [AfSA — GMES & Africa](https://africanspaceagency.org/programmes/gmes-africa).
+
+### 5A.9 EO Africa Initiative
+
+AfSA's programme navigation lists an **EO Africa Initiative**, but a substantive programme description and implementation record were not retrieved in this tranche.
+
+**Status:** PROGRAMME NAME LISTED; MANDATE, OWNER, DATES, FUNDING AND IMPLEMENTATION UNKNOWN. Do not infer its scope from its name.
+
+Source: [AfSA — Programmes](https://africanspaceagency.org/programmes).
+
+### 5A.10 AfSA–RASCOM MoU: expanded published cooperation areas
+
+In addition to the general cooperation areas in the press release, AfSA's published institutional page describes intended alignment of the AU Space Policy and Strategy with satellite communications initiatives; support to national and regional capabilities; coordination across geostationary, medium Earth and low Earth orbit infrastructure; shared ground infrastructure and gateway initiatives; greater African participation in satellite manufacturing, integration and mission planning; and training/technical exchanges using institutional resources including the RASCOM Academy.
+
+**Evidence boundary:** These are published descriptions of intended cooperation, not verified completed projects or proof of African manufacturing capacity. Obtain the signed MoU, workplan, asset and operator map, procurement records, financing, training outcomes and independent delivery evidence.
+
+Sources:
+- [AfSA–RASCOM press release, 10 December 2026](https://africanspaceagency.org/media/press-release/6b1ab6b2ce4be2c73afa71b1).
+- [AfSA institutional programme and partnership page](https://africanspaceagency.org/republic-of-kenya/).
+
+### 5A.11 Programme duplication gate
+
+Before proposing any new platform, directory, hub, training programme, navigation system, EO service or early-warning facility, require a one-page gap analysis that records:
+1. existing programme and mandate;
+2. lead and implementing institutions;
+3. country and user coverage;
+4. funded period and budget source;
+5. assets, datasets, facilities and services already available;
+6. legal and data-access terms;
+7. current delivery status and independent evidence;
+8. unmet public-interest need;
+9. interoperability and partnership options;
+10. why a new activity is necessary and how it will be sustained.
+
+A new programme should be recommended only when the documented gap cannot be filled by strengthening, extending or connecting an existing African or partner initiative.
+
 ## 6. Civilian public-interest alignment
 
 Use the AU policy domains to structure the research, then connect each to verified civilian outcomes:
