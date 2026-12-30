@@ -418,3 +418,16 @@ This is a cross-cutting integration layer, not a new research domain or identifi
 | Strategic sovereignty, peace, energy and security | [Strategic Sovereignty Framework](research/STRATEGIC-SOVEREIGNTY-PEACE-ENERGY-AND-SECURITY-FRAMEWORK-2026-12-30.md) | Policy research architecture; country capability, treaty implementation and system data pending |
 
 These five workstreams operationalise the Collective Sovereignty programme without creating new canonical topic identifiers or asserting institutional implementation. They are linked to the existing programme's C-, D- and T-topic authorities.
+
+
+### SUDO SCIENCE — execution package · 30 December 2026
+
+| Instrument | Record | Maturity |
+|---|---|---|
+| Foundation teaching | [Teaching pack](SUDO-SCIENCE-FOUNDATION-TEACHING-PACK-2026-12-30.md) | Draft lesson sequences for CS-01–04, CS-09 and CS-11; subject/teaching review outstanding |
+| Resource rights | [Resource and licence register](SUDO-SCIENCE-RESOURCE-AND-LICENCE-REGISTER-2026-12-30.md) | Initial discovery; item-by-item rights and edition checks outstanding |
+| Assessment | [Competency and portfolio framework](SUDO-SCIENCE-ASSESSMENT-PORTFOLIO-AND-COMPETENCY-FRAMEWORK-2026-12-30.md) | Proposed internal rubric; no qualification authority |
+| Labs and safety | [Workshop safety baseline](SUDO-SCIENCE-LABORATORY-WORKSHOP-SAFETY-AND-EQUIPMENT-BASELINE-2026-12-30.md) | Planning baseline; no facility audit or site approval |
+| Delivery | [Operations and pilot playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md) | Proposed federated operating model; no pilot delivered |
+
+This package supplements the 24-unit curriculum. Delivery, funding, facilities, staffing, formal recognition and outcomes remain unverified.
