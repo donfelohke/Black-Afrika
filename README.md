@@ -8,6 +8,18 @@
 **Identity boundary:** The repository slug is Black-Afrika. FELOH Corpus is its public project title, not an alternate repository name or URL.
 <!-- End canonical repository identity -->
 
+## Featured programme · African Spiritual & Intellectual Inheritance
+
+A complete eight-school programme to recover, document, interpret and transmit African spiritual, philosophical and intellectual traditions. It distinguishes indigenous traditions, African Christianity and African Islam; studies historical sages, scholars and knowledge custodians; and applies evidence, translation, provenance and community-consent standards.
+
+- [Programme architecture and entry point](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md)
+- [Eight-school curriculum](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/CURRICULUM.md)
+- [Research, evidence and community ethics protocol](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/RESEARCH-PROTOCOL.md)
+- [Three pilot course specifications](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/PILOT-COURSES.md)
+
+**Status:** programme architecture and working curriculum established; pilot courses remain specifications until sources, lessons, review and learner testing are evidenced.
+
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
