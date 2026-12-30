@@ -378,6 +378,11 @@ All source records below were accessed on 30 December 2026. The issuing institut
 | AFSA-SRC-013 | African Space Agency | [NewSpace Africa Conference 2028 announcement](https://africanspaceagency.org/media/press-release/6b182f43ce4be2c73afa71ab) | Future event announcement |
 | AFSA-SRC-014 | African Union | [African Union 2023 Handbook](https://au.int/sites/default/files/documents/31829-doc-African_Union_Handbook_2023_ENGLISH.pdf#page=26) | Historical institutional timeline and host decision context |
 | AFSA-SRC-015 | African Civil Aviation Commission | [AFCAC Safety](https://www.afcac.org/safety/) | Civil aviation coordination and safety role; complement national regulators |
+| AFSA-SRC-016 | African Space Agency | [AESPP, SatNav Africa JPO, SEWA and Continental Innovation](https://africanspaceagency.org/africa-eu-space-partnership-launched-advancing-collaboration-in-space-technologies/) | Official programme descriptions; validate delivery, current status and funding |
+| AFSA-SRC-017 | African Space Agency | [GMES & Africa](https://africanspaceagency.org/programmes/gmes-africa) | Official programme page; Phase 2 dates are inconsistent and stated end date is past |
+| AFSA-SRC-018 | African Space Agency | [Programme navigation](https://africanspaceagency.org/programmes) | Lists EO Africa Initiative; programme details not retrieved |
+| AFSA-SRC-019 | African Space Agency | [ABIL, AEOC and Online Business Registry descriptions](https://africanspaceagency.org/republic-of-uganda/) | Official programme descriptions; award and funding statements require disbursement verification |
+| AFSA-SRC-020 | African Space Agency | [AfSA–RASCOM published cooperation scope](https://africanspaceagency.org/republic-of-kenya/) | Additional stated cooperation areas; signed MoU and implementation evidence outstanding |
 
 ## 9. Audit conclusion
 
