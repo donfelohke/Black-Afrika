@@ -108,7 +108,7 @@ Do not rename repositories as part of this reconciliation. `Black-Afrika` is the
 3. `WARENA-Digital` — GRIT / systems engineering.
 4. `GENJE-Digital-Natives` — GLORY / creative practice.
 5. `IKAI-Reflective-Computing` — reflective-computing research.
-6. `Black-Afrika` — FELOH Corpus / shared research and governance.
+6. `Black-Afrika` — Research & Knowledge Preservation; hosts the shared FELOH Corpus governance framework.
 
 `Gallery` remains a supporting governance repository. The profile README is rendered automatically and need not consume a pin.
 
