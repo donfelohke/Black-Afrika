@@ -18,6 +18,12 @@ The eight THOUGHT & REFLECTION programmes are a thematic/editorial research port
 
 - [Twelve Research Areas (2026-10-30)](PROGRAMME-12-RESEARCH-AREAS-2026-10-30.md) — research work areas, source-discovery queue and specialist repository routing. These are not the four practice domains.
 
+## Shared source and claim controls
+
+- [Source Register and Research Intake](../docs/source-register.md) — proposed cross-domain source-management baseline; not evidence that every listed source has been read or verified.
+- [Initial Claim Register — Source-Page Facts](../docs/claim-register.md) — bounded source-page extraction; not a comprehensive claim ledger.
+- [Research claim-ledger scaffold](claims/claim-ledger.md) — empty template only. Extend the existing programme-specific claim ledgers rather than starting a parallel cross-domain register.
+
 ## Research records
 
 - [Black Heritage, Historical Identity & Knowledge Sovereignty](black-heritage-knowledge-sovereignty/README.md) — initial programme, annotated bibliography and bounded claim register; research only.
