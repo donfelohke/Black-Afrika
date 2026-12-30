@@ -843,3 +843,15 @@ A learner should be able to show, not merely claim:
 The programme succeeds when knowledge circulates, competence deepens, useful work becomes possible, and institutions learn to preserve and improve what people build.
 
 > **Final rule:** Do not worship the syllabus. Use it to become capable. Do not worship the tool. Understand what it does. Do not worship the prototype. Test it. Do not worship the expert. Learn from them and question them respectfully. And when the machine finally works, it is perfectly acceptable to dance.
+
+
+## 12. Execution companions
+
+The curriculum is supported by five operational documents:
+- [Foundation Teaching Pack](SUDO-SCIENCE-FOUNDATION-TEACHING-PACK-2026-12-30.md)
+- [Resource & Licence Verification Register](SUDO-SCIENCE-RESOURCE-AND-LICENCE-REGISTER-2026-12-30.md)
+- [Assessment, Portfolio & Competency Framework](SUDO-SCIENCE-ASSESSMENT-PORTFOLIO-AND-COMPETENCY-FRAMEWORK-2026-12-30.md)
+- [Laboratory, Workshop Safety & Equipment Baseline](SUDO-SCIENCE-LABORATORY-WORKSHOP-SAFETY-AND-EQUIPMENT-BASELINE-2026-12-30.md)
+- [Delivery Operations, Federation & Pilot Playbook](SUDO-SCIENCE-DELIVERY-OPERATIONS-FEDERATION-AND-PILOT-PLAYBOOK-2026-12-30.md)
+
+Their maturity is stated in each document. None establishes accreditation, delivery, equipment procurement, partner agreements or outcomes.
