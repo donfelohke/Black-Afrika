@@ -72,7 +72,7 @@ An agency's mandate is not automatically a complete national regulatory framewor
 1. Space Affairs Act 84 of 1993, commenced 6 September 1993 and amended by Space Affairs Amendment Act 64 of 1995, establishes the South African Council for Space Affairs (SACSA).
 2. The Act gives SACSA authorisation, supervision, licensing and regulatory functions for defined space activities, including launching and operation of spacecraft in outer space.
 3. South African National Space Agency Act 36 of 2008 establishes SANSA and commenced 3 December 2010. SANSA's role is agency/programme, research, capability and industrial-development oriented; it is not interchangeable with SACSA's statutory regulatory function.
-4. On 30 October 2026, the Department of Trade, Industry and Competition gazetted the **South African Space Industry Regulatory Draft Bill, 2026** for public comment for 60 days. The Department describes the draft as intended to replace the 1993 Act.
+4. On 30 October 2026, the Department of Trade, Industry and Competition gazetted the **South African Space Industry Regulatory Draft Bill, 2026** (General Notice 4223 of 2026, Government Gazette 55638) for public comment. The original 60-day period was due to close on 29 December 2026. SACSA subsequently republished the same draft text and extended the public-comment deadline to **31 January 2027**. The Department describes the draft as intended to replace the 1993 Act.
 
 **Sources**
 - [Space Affairs Act 84 of 1993 — South African Government](https://www.gov.za/documents/space-affairs-act).
@@ -81,8 +81,9 @@ An agency's mandate is not automatically a complete national regulatory framewor
 - [SACSA — statutory role](https://www.sacsa.gov.za/sacsa/).
 - [Department of Science, Technology and Innovation — appointment of SACSA, 2 March 2026](https://dst.gov.za/index.php/media-room/latest-news/4978-minister-appoints-new-south-african-council-for-space-affairs-sacsa).
 - [Department of Trade, Industry and Competition — Draft Bill gazetted 31 October 2026](https://www.thedtic.gov.za/minister-tau-gazettes-space-industry-regulatory-draft-bill-for-public-comment/).
+- [SACSA — republished draft Bill, comment deadline 31 January 2027](https://www.sacsa.gov.za/wp-content/uploads/2026/11/Bill-SASIR.pdf#page=1).
 
-**Assessment:** South Africa's legal architecture must be represented as at least two distinct institutions: SACSA (regulator) and SANSA (national space agency). The 2026 Draft Bill is not law merely because it was gazetted for public comment. As at the research cut-off, no enactment or commencement source has been retrieved. Check the Gazette, public-comment closure, Cabinet/Parliament status and subsequent legislation before describing the 1993 Act as replaced.
+**Assessment:** South Africa's legal architecture must be represented as at least two distinct institutions: SACSA (regulator) and SANSA (national space agency). The 2026 Draft Bill is not law merely because it was gazetted for public comment. As at 30 December 2026, no enactment or commencement source has been retrieved. The consultation is still open to 31 January 2027 under SACSA's republication. Check the final consultation record, Cabinet/Parliament status and subsequent legislation before describing the 1993 Act as replaced.
 
 ### 2.5 Kenya
 
@@ -207,7 +208,7 @@ Every country profile should separately record:
 | LAW-NGA-001 | NASRDA | [NASRDA Act 2010](https://nasrda.gov.ng/wp-content/uploads/2020/03/NASRDA-ACT-2010.pdf) | Agency and Space Council statutory powers |
 | LAW-ZAF-001 | South African Government | [Space Affairs Act 84 of 1993](https://www.gov.za/documents/space-affairs-act) | Statutory regulatory framework |
 | LAW-ZAF-002 | South African Government | [SANSA Act 36 of 2008](https://www.gov.za/nso/documents/south-african-national-space-agency-act) | National agency establishment |
-| LAW-ZAF-003 | Department of Trade, Industry and Competition | [Draft Space Industry Regulatory Bill 2026](https://www.thedtic.gov.za/minister-tau-gazettes-space-industry-regulatory-draft-bill-for-public-comment/) | Draft bill only; not enacted law |
+| LAW-ZAF-003 | Department of Trade, Industry and Competition / SACSA | [Draft Space Industry Regulatory Bill 2026](https://www.thedtic.gov.za/minister-tau-gazettes-space-industry-regulatory-draft-bill-for-public-comment/) and [republished draft PDF](https://www.sacsa.gov.za/wp-content/uploads/2026/11/Bill-SASIR.pdf#page=1) | Draft bill only; not enacted law; public comment extended to 31 January 2027 |
 | LAW-KEN-001 | Kenya Space Agency | [Legal Notice No. 22 of 2017 reference](https://ksa.go.ke/ksa-our-mandate.html) | Agency establishment and mandate summary; Gazette text outstanding |
 | LAW-RWA-001 | Rwanda Ministry of Justice | [Official Gazette, 30 April 2021, Law No. 022/2021](https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Official_gazettes_2/_________2021_Official_Gazettes/_________April/Official_Gazette_No_Special_of_30.04.2021_FEDA___Rwanda_Space_Agency___World_Vision___OPEC.pdf#page=109) | Primary published law establishing Rwanda Space Agency |
 | LAW-RWA-002 | Rwanda Space Agency | [Official agency site](https://www.space.gov.rw/) | Conflicting reference to Law No. 003/2020; discrepancy to resolve |
