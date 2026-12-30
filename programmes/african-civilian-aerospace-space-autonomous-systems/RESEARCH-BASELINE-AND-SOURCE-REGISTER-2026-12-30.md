@@ -67,6 +67,18 @@ Source: [AfSA — Resources](https://africanspaceagency.org/resources/).
 
 **Research instruction:** begin with AfSA's existing continental surveys, identify their coverage and methodology, then fill documented gaps. Do not recreate an existing census merely to produce a competing count.
 
+### 3.4 Recent continental coordination and implementation initiatives (2026)
+
+The following are official AfSA announcements and should be tracked as programme records, not treated as proof of completed delivery:
+
+- **VERIFIED ANNOUNCEMENT:** AfSA reports that it convened the inaugural African Space Leaders Summit in Accra from 8–10 December 2026. AfSA describes the summit as a platform for national space agencies, programmes and regional stakeholders to review progress and coordinate priorities. This establishes that the summit was announced/held according to the Agency's account; it does not by itself prove implementation of subsequent decisions. Source: [AfSA — African Space Leaders Summit](https://africanspaceagency.org/space-systems-engineering-training/).
+- **VERIFIED ANNOUNCEMENT:** AfSA reports that it and the Regional African Satellite Communications Organisation (RASCOM) signed a memorandum of understanding on 10 December 2026 to coordinate satellite-communications priorities. The programme should obtain the signed text, term, governance, workplan and deliverables before assessing legal effect or implementation. Source: [AfSA — RASCOM partnership announcement](https://africanspaceagency.org/republic-of-kenya/).
+- **OFFICIAL PROGRAMME DESCRIPTION:** AfSA describes the Africa–EU Space Partnership Programme (AESPP) as having a first phase running 1 January 2025–31 December 2028 with a stated €45 million budget, and a second phase described as 1 January 2027–28 July 2031 with a stated €55 million budget. These are programme-level published figures, not evidence of appropriations, disbursement, expenditure or country-level allocations. Verify against European Commission/AU financing and implementation documents. Source: [AfSA — AESPP programme description](https://africanspaceagency.org/republic-of-uganda/).
+- **OFFICIAL PROGRAMME DESCRIPTION:** AfSA describes a Kenya-based Africa Business Innovation Lab (ABIL) under AESPP, implemented by ESA in cooperation with KSA, with Explore and Invest tracks and technical/business support for Earth-observation ventures. The page describes physical hub and funding arrangements; independently verify site operation, call terms, selection decisions, grants, beneficiaries and disbursements before calling any facility or award operational. Source: [AfSA — AESPP and Africa Business Innovation Lab](https://africanspaceagency.org/republic-of-uganda/).
+- **TIME-SENSITIVE OPPORTUNITY LEAD:** The same AfSA page reports an application deadline of 4 January 2027 for a second Business Innovation Programme cohort, with €20,000 support described for selected EO businesses. This is an external opportunity lead, not a programme commitment or endorsement. Verify eligibility, official application portal, terms, selection and current deadline directly with the programme operator before acting.
+
+**Research implication:** The programme must map AfSA's active work, AESPP, ABIL, the Continental Innovation activity and RASCOM cooperation before proposing parallel EO incubation, satellite-navigation or communications infrastructure. The preferred role is to identify unmet public-interest needs, independent evidence gaps and complementary local capabilities.
+
 ## 4. Initial Kenya country case — source-backed findings
 
 ### 4.1 Institution and legal foundation
@@ -211,6 +223,9 @@ All web sources below were accessed on 30 December 2026. Preserve page title, is
 | SRC-AU-002 | African Union Archives | [Assembly/AU decisions and African Space Policy/Strategy history](https://archives.au.int/bitstream/handle/123456789/8860/EX%20CL%201081%20XXXIII_E.pdf?isAllowed=y&sequence=2) | Official archive; inspect complete instrument and relevant pages before detailed legal interpretation |
 | SRC-AFSA-001 | African Space Agency | [Inauguration](https://africanspaceagency.org/inauguration/) | Official agency record of inauguration |
 | SRC-AFSA-002 | African Space Agency | [Resources](https://africanspaceagency.org/resources/) | Official catalogue of policy and research resources; retrieve full reports before analysis |
+| SRC-AFSA-003 | African Space Agency | [African Space Leaders Summit](https://africanspaceagency.org/space-systems-engineering-training/) | Official report of inaugural summit, 8–10 December 2026; decisions and follow-through require separate evidence |
+| SRC-AFSA-004 | African Space Agency | [AfSA–RASCOM partnership announcement](https://africanspaceagency.org/republic-of-kenya/) | Official announcement of 10 December 2026 MoU; obtain signed text and implementation records |
+| SRC-AFSA-005 | African Space Agency | [AESPP / Africa Business Innovation Lab programme description](https://africanspaceagency.org/republic-of-uganda/) | Official programme description; published budgets and announced facilities are not proof of disbursement or operation |
 | SRC-AFCAC-001 | African Civil Aviation Commission | [AFCAC Overview](https://www.afcac.org/afcac_overview/) | Official institutional mandate and express regulator limitation |
 | SRC-KSA-001 | Kenya Space Agency | [Our Mandate](https://ksa.go.ke/ksa-our-mandate.html) | Official KSA mandate and legal establishment account |
 | SRC-KSA-002 | Kenya Space Agency | [FAQs](https://ksa.go.ke/ksa-faqs.html) | Official agency descriptions of Taifa-1 and Malindi; confirm mission performance independently |
