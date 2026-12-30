@@ -1034,3 +1034,20 @@ Review status: SOURCE-PAGE SCREENED / FULL INSTRUMENT AND CLAIM REVIEW PENDING, 
 | SRC-CSOV-20261230-013 | Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009), https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Primary lecture on commons governance and institutional design principles | Principles are analytical tools, not a universal template; examine scope conditions and critical reassessments |
 
 Review status: SOURCE-PAGE SCREENED / FULL TEXT AND CRITICAL LITERATURE REVIEW PENDING.
+
+
+## Kenya / EAC mobility source intake · 30 December 2026
+
+| Source ID | Source | Type / use | Limitations / next action |
+|---|---|---|---|
+| SRC-MOB-20261230-001 | Constitution of Kenya, 2010, https://www.klrc.go.ke/index.php/constitution-of-kenya/ | Constitutional citizenship and dual-nationality provisions | Read consolidated current text and implementing legislation |
+| SRC-MOB-20261230-002 | Kenya Directorate of Immigration Services — Dual Citizenship, https://immigration.go.ke/dual-citizenship/ | Official disclosure instruction and legal references | Verify current statutory provisions and portal process |
+| SRC-MOB-20261230-003 | Kenya Directorate of Immigration Services — Work Permits and Passes, https://immigration.go.ke/work-permits-and-passes/ | Permit/pass categories and statutory basis | Summary only; check current regulations and individual eligibility |
+| SRC-MOB-20261230-004 | Kenya eFNS — Permit Information Pack, https://fns.immigration.go.ke/infopack/permits/ | Class descriptions, application process and appeal route | Confirm current requirements, fees and changes |
+| SRC-MOB-20261230-005 | EAC — Common Market, https://www.eac.int/common-market | Common Market rights and freedoms; Protocol Articles 7, 10 and 24 | Framework is not proof of complete implementation |
+| SRC-MOB-20261230-006 | EAC — Working in East Africa, https://www.eac.int/working-in-east-africa | Operational worker entry, permit and pass guidance; stated Kenya/Rwanda fee exemption | Verify current national notices and practice |
+| SRC-MOB-20261230-007 | AU — Free Movement Protocol and status list, https://www.au.int/en/treaties/protocol-treaty-establishing-african-economic-community-relating-free-movement-persons | Treaty text and depositary status list | Retrieve and inspect status list at each update |
+| SRC-MOB-20261230-008 | AU — 21 December 2026 migration update, https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality | AU statement on 15-ratification threshold and then-current status | Date-bound; refresh depositary status |
+| SRC-MOB-20261230-009 | AU — AUCER/AULER Fourth Joint Meeting, 10 December 2026, https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and | Reparations machinery and 2026–2035 Decade wording | Does not resolve separate ACHPR 2026–2036 discrepancy |
+
+Review status: OFFICIAL SOURCE-PAGE SCREENED / FULL STATUTE, TREATY ANNEX AND COUNTRY IMPLEMENTATION REVIEW PENDING.
