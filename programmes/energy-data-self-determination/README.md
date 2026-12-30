@@ -12,7 +12,7 @@
 4. [Monitoring, evaluation, learning and impact framework](../../docs/programmes/ENERGY-DATA-SELF-DETERMINATION-MEL-FRAMEWORK.md)
 5. [Risk, rights and safeguards register](../../docs/programmes/ENERGY-DATA-SELF-DETERMINATION-RISK-AND-SAFEGUARDS-REGISTER.md)
 6. [Standards, licensing and engineering quality framework](../../docs/programmes/ENERGY-DATA-SELF-DETERMINATION-STANDARDS-AND-LICENSING.md)
-7. [Kenya country baseline and pilot-design workplan](./KENYA-COUNTRY-BASELINE-AND-PILOT-DESIGN.md) — proposed workplan currently under review in [PR #284](https://github.com/donfelohke/Black-Afrika/pull/284).
+7. [Kenya country baseline and pilot-design workplan (PR #284)](https://github.com/donfelohke/Black-Afrika/pull/284) — proposed workplan under review; its file is not yet part of the default branch.
 
 ## Repository authority
 
