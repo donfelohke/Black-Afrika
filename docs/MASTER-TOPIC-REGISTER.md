@@ -71,7 +71,7 @@ Pan-Africanism; African/Black nationalism and internationalism; anti-colonial mo
 
 ### T-04 · Black ingenuity & knowledge
 Science, mathematics, astronomy, medicine, engineering, architecture, agriculture, metallurgy, navigation, computing; inventions; indigenous technologies; knowledge transmission; inventors, scientists, engineers, entrepreneurs, institutions; contemporary innovation ecosystems.  
-**Status:** RESEARCH
+**Status:** RESEARCH · **Programme:** [SUDO SCIENCE](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) — scientific reasoning, research and engineering capability across the disciplines listed here.
 
 ### T-05 · Black expression & cultural production
 Music, dance, literature, oral traditions, theatre, film, visual arts, fashion, hair and aesthetics, architecture, photography, digital culture; cultural ownership and IP; preservation; creative economies.  
@@ -139,7 +139,7 @@ Capital, class, labour, production, distribution; industrial and trade policy; p
 
 ### T-18 · Education & intellectual development
 African and indigenous education systems; formal/informal/higher/technical education; curriculum; pedagogy; research institutions; literacy; open education; intellectual independence.  
-**Status:** RESEARCH
+**Status:** RESEARCH · **Programme:** [SUDO SCIENCE](SUDO-SCIENCE-FEDERATED-SCIENCE-ENGINEERING-AND-CAPABILITY-PROGRAMME-2026-12-30.md) — federated learning pathways, curriculum mapping, technical education, open courseware and applied laboratories.
 
 ### T-19 · Language, meaning & living memory
 African languages; Turkana; Swahili; English; semantics; oral history; naming systems; language politics; GENJE/WARENA terminology. Detailed dossier: [Turkana lexical records and NAKEBUSEN naming evidence](research/TURKANA-LANGUAGE-LEXICAL-AND-NAKEBUSEN-NAMING-EVIDENCE-2026-12-12.md).  
