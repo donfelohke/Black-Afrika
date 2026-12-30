@@ -845,7 +845,7 @@ The programme succeeds when knowledge circulates, competence deepens, useful wor
 > **Final rule:** Do not worship the syllabus. Use it to become capable. Do not worship the tool. Understand what it does. Do not worship the prototype. Test it. Do not worship the expert. Learn from them and question them respectfully. And when the machine finally works, it is perfectly acceptable to dance.
 
 
-## 12. Execution companions
+## 19. Execution companions
 
 The curriculum is supported by five operational documents:
 - [Foundation Teaching Pack](SUDO-SCIENCE-FOUNDATION-TEACHING-PACK-2026-12-30.md)
