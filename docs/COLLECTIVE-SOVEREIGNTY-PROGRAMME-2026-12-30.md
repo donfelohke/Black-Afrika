@@ -472,3 +472,22 @@ The programme is ready for substantive research only when:
 The [Kenya & EAC Mobility, Diaspora and Independent-Works Legal Baseline](research/KENYA-EAC-DIASPORA-MOBILITY-INDEPENDENT-CREATORS-BASELINE-2026-12-30.md) begins country-level execution for diaspora mobility and independent creators. It establishes a Kenya-first official-source baseline, an eight-Partner-State EAC comparison register, creator activity/legal-regime matrix and a repeatable evidence schema for all 55 AU member states.
 
 The EAC Common Market framework is distinct from the continental AU Free Movement Protocol. Kenya's constitutional dual-citizenship provisions and published immigration permit categories are recorded as an initial baseline, not personalised legal advice. Country-level status for the other seven EAC Partner States remains explicitly NOT YET VERIFIED IN THIS REGISTER; that is an evidence gap, not a conclusion about their laws or compliance.
+
+
+## 11. Five connected execution frameworks — 30 December 2026
+
+The programme is now operationalised through five linked research deliverables:
+
+1. **Continental mobility:** [AU 55-State Mobility, Citizenship & Diaspora Register](research/AU-55-STATE-MOBILITY-AND-DIASPORA-REGISTER-2026-12-30.md). It represents all 55 AU Member States and defines country-level research fields for entry, residence, work, establishment, citizenship, diaspora, creator mobility and implementation. It is a coverage schema, not 55 completed legal assessments.
+2. **Independent works:** [Independent Works & Creator Sovereignty Framework](research/INDEPENDENT-WORKS-CREATOR-SOVEREIGNTY-FRAMEWORK-2026-12-30.md). It addresses creator rights, licensing by asset class, cooperative production, collective management, touring, cross-border remuneration and creator welfare.
+3. **Reparations:** [Reparations & Reparatory Justice Framework](research/REPARATIONS-REPARATORY-JUSTICE-FRAMEWORK-2026-12-30.md). It separates historical, moral, political and legal responsibility and examines restitution, compensation, rehabilitation, satisfaction, guarantees of non-repetition, institutional reform and Africa–Caribbean cooperation.
+4. **Collective economy:** [Collective Economy, Ownership & Commons Framework](research/COLLECTIVE-ECONOMY-OWNERSHIP-COMMONS-FRAMEWORK-2026-12-30.md). It compares economic traditions and ownership models without collapsing them; includes cooperative capital, public institutions, private enterprise, commons governance, industrial ownership, Cathedral/Bazaar, Ostrom, Free Software and Open Source.
+5. **Strategic sovereignty:** [Strategic Sovereignty Framework](research/STRATEGIC-SOVEREIGNTY-PEACE-ENERGY-AND-SECURITY-FRAMEWORK-2026-12-30.md). It connects territorial integrity, peaceful dispute resolution, collective security, non-nuclear deterrence, Pelindaba-compliant civilian nuclear science, energy security, digital sovereignty and industrial resilience.
+
+### Delivery status and safeguards
+
+- All five framework documents have been created on the programme branch.
+- The AU register contains 55 named member-state rows. **Coverage is 55/55; completed legal assessments are 0/55.** Eight EAC countries have an initial source-screened baseline in the companion dossier; this does not equal a completed assessment.
+- The frameworks are research architecture and policy options. They do not establish new legal entitlements, continental visa schemes, reparations awards, funds, cooperatives, defence institutions or implementation outcomes.
+- Source and claim registers must retain date-bounded evidence, distinguish primary law from administrative guidance, and preserve unresolved discrepancies.
+- Pelindaba, non-proliferation, safeguards, human rights, civilian oversight and peaceful dispute settlement remain explicit constraints.
