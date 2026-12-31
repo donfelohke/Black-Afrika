@@ -30,7 +30,7 @@ jobs:
           grep -q "LIMS" docs/research-briefs/laban-bartenieff-resource-map.md
           grep -q "Q347 canonical identity baseline" README.md || { echo "README missing the Q347 identity baseline"; exit 1; }
           grep -Fq "WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects." README.md || { echo "README missing the Q347 operating relationship"; exit 1; }
-          grep -Fq "**GLORY** | **GENJE / GENJENESS**" README.md || { echo "README missing the canonical GLORY · GENJE practice mapping"; exit 1; }
+          grep -Fq "| **GLORY** | **GENJE** |" README.md || { echo "README missing the canonical GLORY · GENJE practice mapping"; exit 1; }
           grep -qi "ONLY NAKEBUSEN TRANSACTS" README.md || { echo "README missing the canonical NAKEBUSEN transaction boundary"; exit 1; }
           grep -Fq "https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl" README.md || { echo "Corpus README must route detailed service facts to the NAKEBUSEN source of truth."; exit 1; }
           echo "Canonical transaction boundary is present."
