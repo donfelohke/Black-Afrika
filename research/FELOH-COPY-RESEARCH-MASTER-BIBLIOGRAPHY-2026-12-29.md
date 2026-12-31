@@ -285,6 +285,18 @@ Research informs every stage; it does not replace specialist review or human app
 - Record broken links, withdrawn sources, revised editions and unresolved source conflicts.
 - Review the bibliography at least quarterly and whenever a significant claim, standard or project boundary changes.
 
+## 10A. First-person, narrative and editorial operating standards
+
+The 31 December 2026 companion standards make the existing research and production doctrine executable:
+
+- [First-Person Voice & Authorship Standard](../standards/communication/FELOH-FIRST-PERSON-VOICE-AND-AUTHORSHIP-STANDARD.md) — accountable use of I / we / FELOH / specialist project voice.
+- [Copy Research & Validation Protocol](FELOH-COPY-RESEARCH-AND-VALIDATION-PROTOCOL.md) — research questions, methods, evidence classes, claim traceability, validation and publication gates.
+- [Narrative & Messaging Architecture](../standards/communication/FELOH-NARRATIVE-AND-MESSAGING-ARCHITECTURE.md) — portfolio narrative, audience-specific messages, project narratives and channel architecture.
+- [Editorial Style & Expression Guide](../standards/communication/FELOH-EDITORIAL-STYLE-AND-EXPRESSION-GUIDE.md) — voice, sentence craft, naming, evidence language, bilingual and accessibility rules.
+- [Copy Patterns & Exemplars](../standards/communication/FELOH-COPY-PATTERNS-AND-EXEMPLARS.md) — reusable patterns and illustrative ecosystem examples.
+
+These documents extend the 29 December 2026 SHOW, DON'T TELL system. They are owner-directed working standards for review; specialist repositories retain authority for their facts and operations. Illustrative examples are not approved claims or evidence of implementation.
+
 ## 11. Governing communication doctrine
 
 The controlling production standard is the [FELOH SHOW, DON'T TELL Communication & Production System](../standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md). This bibliography supplies research inputs; it does not supersede that standard or specialist repository authority.

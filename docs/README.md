@@ -102,6 +102,18 @@ Use the shared source register for source identifiers and the bounded claim regi
 
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
+## Communication operating standards · 31 December 2026
+
+The following companion standards operationalise first-person authorship, research validation, narrative architecture, editorial practice and reusable copy patterns. They extend—not replace—the owner-approved SHOW, DON'T TELL system and specialist repository authority.
+
+- [FELOH First-Person Voice & Authorship Standard](../standards/communication/FELOH-FIRST-PERSON-VOICE-AND-AUTHORSHIP-STANDARD.md) — when to speak as I, we, FELOH or a specialist project; attribution, accountability and first-person claim discipline.
+- [FELOH Copy Research & Validation Protocol](../research/FELOH-COPY-RESEARCH-AND-VALIDATION-PROTOCOL.md) — question design, source hierarchy, evidence classes, claim traceability, research methods, testing and publication gates.
+- [FELOH Narrative & Messaging Architecture](../standards/communication/FELOH-NARRATIVE-AND-MESSAGING-ARCHITECTURE.md) — portfolio narrative, audience routing, practice-specific narratives and format architecture.
+- [FELOH Editorial Style & Expression Guide](../standards/communication/FELOH-EDITORIAL-STYLE-AND-EXPRESSION-GUIDE.md) — voice, sentence craft, naming, evidence language, bilingual and accessibility rules.
+- [FELOH Copy Patterns & Exemplars](../standards/communication/FELOH-COPY-PATTERNS-AND-EXEMPLARS.md) — first-person patterns, ecosystem examples, show/tell/prove transformations and README/page structures. Examples are illustrative drafts, not publication approvals.
+
+These are owner-directed working standards for review. Their creation does not constitute institutional ratification, implementation across specialist repositories, approval of every example, or website deployment.
+
 ## Communication and design doctrine · 27–29 December 2026
 
 - [FELOH Communication & Design Doctrine](FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — consolidated framework for Designcopy, Techcopy, Webcopy, Adcopy, Brandcopy and Creative copy.
