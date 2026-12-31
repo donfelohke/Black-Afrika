@@ -3,6 +3,7 @@
 **Research & Knowledge Preservation · BEFORE AFRICA · AFRICA TODAY · BECOMING AFRICA**
 
 **Canonical repository:** `donfelohke/Black-Afrika`  
+**Repository function:** Shared identity, governance, research methods, terminology, evidence and provenance  
 **Public project identity:** Black-Afrika  
 **Shared governance framework:** FELOH Corpus  
 **Founder and author:** F3L0H · [@donfelohke](https://github.com/donfelohke)
