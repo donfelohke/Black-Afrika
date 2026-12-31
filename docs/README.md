@@ -104,7 +104,7 @@ Use the shared source register for source identifiers and the bounded claim regi
 
 ## Public GitHub identity and repository metadata
 
-- [FELOH GitHub Profile & Repository Metadata Register](FELOH-GITHUB-PROFILE-AND-REPOSITORY-METADATA-REGISTER-2026-12-31.md) — proposed profile bio, six pinned repositories, repository About descriptions and topic sets. This is a specification, not evidence that GitHub account or repository settings have been changed.
+- [FELOH GitHub Profile & Repository Metadata Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PROFILE-AND-REPOSITORY-METADATA-REGISTER-2026-12-31.md) — proposed profile bio, six pinned repositories, repository About descriptions and topic sets. This is a specification, not evidence that GitHub account or repository settings have been changed.
 
 ## Communication operating standards · 31 December 2026
 
