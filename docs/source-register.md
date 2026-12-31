@@ -29,6 +29,10 @@ Create one record per source or stable source collection. Include as many fields
 
 Do not invent missing authors, dates, page numbers, URLs, or source characteristics. Use UNKNOWN where needed.
 
+## Source identifier integrity
+
+Source IDs are globally unique, immutable identifiers within this register. Never reuse an ID for a different work, edition, institution or source record. When a record is duplicated, consolidate it under one ID and preserve the richer metadata and limitations. When a source is replaced or corrected, retain the prior ID and mark its status/supersession explicitly; assign a new ID only to a genuinely distinct source record. Before committing an update, check the complete register for duplicate IDs and references to renamed IDs.
+
 ## Source quality checks
 
 1. Prefer primary sources for direct claims about laws, policy, datasets, project behaviour, official specifications, and original testimony.
@@ -108,19 +112,6 @@ These entries are research sources, not claims that every source has been fully 
 
 These sources are indexed for the Oruka research dossier. Indexing does not imply exhaustive reading of every primary text or complete verification of every claim. Preserve this distinction in future bibliography work.
 
-
-## African Sage Philosophy and philosophic sagacity — 2026-11-20
-
-| Source ID | Source | Supports | Limits / use |
-|---|---|---|---|
-| SRC-SAGE-001 | Stanford Encyclopedia of Philosophy, “African Sage Philosophy,” archived Spring 2026 edition, https://plato.stanford.edu/archives/spr2026/entries/african-sage/ | Oruka project, oral reasoning, Eurocentric bias, literacy, four trends and philosophical criteria | Secondary reference; entry's substantive revision is dated 22 February 2016 |
-| SRC-SAGE-002 | Internet Encyclopedia of Philosophy, “African Sage Philosophy,” https://iep.utm.edu/african-sage/ | Project history, Oruka's intellectual setting, folk/philosophic sage distinction, criticisms and later scholarship | Secondary reference; verify primary claims against Oruka's own publications |
-| SRC-SAGE-003 | Oruka, H. Odera (ed.), *Sage Philosophy: Indigenous Thinkers and Modern Debate on African Philosophy* (1990) | Primary dialogues and Oruka's presentation of individual sages | Consult exact edition; verify page numbers and quotation context before reuse |
-| SRC-SAGE-004 | Azenabor, Godwin, “Odera Oruka’s Philosophic Sagacity: Problems and Challenges of Conversation Method in African Philosophy,” *Thought and Practice* 1(1), 2009, pp. 69–86, https://www.ajol.info/index.php/tp/article/download/46307/32705/0 | Conversation method and methodological challenges | Critical secondary analysis; interpret within wider debate |
-| SRC-SAGE-005 | Kazeem, Fayemi Ademola, “H. Odera Oruka and the Question of Methodology in African Philosophy: A Critique,” *Thought and Practice* 4(2), 2012, https://doi.org/10.5840/tap20124211 | Methodological critique and scholarly reception | Secondary article; obtain full text for detailed claims |
-| SRC-SAGE-006 | Mosima, Pius Maija, *Philosophic Sagacity and Intercultural Philosophy: Beyond Henry Odera Oruka*, African Studies Centre Leiden, 2016, https://www.ascleiden.nl/publications/philosophic-sagacity-and-intercultural-philosophy-beyond-henry-odera-oruka | Later comparative and intercultural scholarship | Book-level record and abstract; full text review required for detailed interpretation |
-
-These sources are indexed for the Oruka research dossier. Indexing does not imply exhaustive reading of every primary text or complete verification of every claim. Preserve this distinction in future bibliography work.
 
 ## Agentic operating systems and GNU Hurd — 2026-11-20
 
@@ -370,8 +361,8 @@ These records were checked against the linked institutional, standards-body or p
 | SRC-KEN-AI-STRATEGY-2025 | Republic of Kenya, Kenya Artificial Intelligence Strategy 2025–2030 (March 2025), https://www.ict.go.ke/sites/default/files/2025-06/National-AI-Strategy_IMPLEMENTATION.pdf | National AI policy context, local-language research, local context and data-governance priorities | Strategy, not an AI statute or proof of implementation. Read the specific section/table for each claim. |
 | SRC-ODPC-KEN-LAW-001 | Office of the Data Protection Commissioner, Kenya data-protection laws index, https://www.odpc.go.ke/data-protection-laws-kenya/ | Data Protection Act 2019 and 2021 General, Registration, and Complaints Handling and Enforcement Regulations | Official entry point; read current legal text and applicable guidance before operational decisions. |
 | SRC-NACOSTI-NSERS-001 | NACOSTI National Scientific and Ethics Review System, Guidelines & SOPs, https://nsers.nacosti.go.ke/guidelines-sops/ | Research licensing, ethics review, research quality and relevant STI Act / 2014 regulations | Official index; applicability depends on activity and researcher/institution status. Seek NACOSTI/ethics-body guidance where uncertain. |
-| SRC-AAD-TRACTION-001 | American Academy of Dermatology, “Hairstyles that pull can lead to hair loss”, https://www.aad.org/public/diseases/hair-loss/causes/hairstyles | Public dermatology guidance on traction alopecia risk from tight styles, including locs | Professional public guidance, not a diagnosis or Kenya-specific clinical protocol. Do not turn it into a blanket claim that locs cause hair loss. |
-| SRC-TRACTION-ALOPECIA-2008 | “Determinants of marginal traction alopecia in African girls and women,” PubMed record, https://pubmed.ncbi.nlm.nih.gov/18694677/ | Observational research on hairstyle-related symptoms and traction alopecia risk | Study population, design and limitations matter; do not generalise beyond the studied population or claim causation from association alone. |
+| SRC-AAD-TRACTION-001 | American Academy of Dermatology, “Hairstyles that pull can lead to hair loss”, https://www.aad.org/public/diseases/hair-loss/causes/hairstyles | Public dermatology guidance on traction alopecia risk from tight hairstyles, including locs | General professional guidance, not a diagnosis or Kenya-specific clinical protocol; it does not establish that all locs cause hair loss. |
+| SRC-TRACTION-ALOPECIA-2008 | “Determinants of marginal traction alopecia in African girls and women,” PubMed record, https://pubmed.ncbi.nlm.nih.gov/18694677/ | Observational research on hairstyle-related symptoms and traction alopecia risk | Review study population, design and limitations; do not generalise beyond the studied population, infer diagnosis or claim causation from association alone. |
 | SRC-KEN-OSH-2007 | Kenya Ministry of Labour, Occupational Safety and Health Act 2007 entry, https://www.labour.go.ke/laws-regulations | Official access point for workplace safety legislation | Read the Act and relevant regulations; this record does not establish a salon-specific licence or complete premises checklist. |
 | SRC-KEN-PH-1986-2020 | Kenya Public Health Act, Cap. 242 (revised 2020 copy), https://extranet.who.int/cpcd/sites/default/files/public_file_repository/KEN_Kenya_Public-Health-Act_1986asof2020.pdf | Public-health and sanitation statutory framework | Secondary-hosted copy of Kenyan legislation; verify current legal text through Kenya Law / official gazette before compliance advice. |
 
@@ -408,8 +399,6 @@ The following sources were inspected for a first specialist extraction pass. The
 | SRC-KEN-COUNTY-LICENSING-ACT-2024 | Republic of Kenya, [County Licensing (Uniform Procedures) Act, 2024](https://new.kenyalaw.org/akn/ke/act/2024/8/eng%402024-12-28/publication) | Uniform procedural principles for county licensing | Read with current regulations and county legislation; does not set an individual business's category or prove a licence has been issued. |
 | SRC-KEN-COUNTY-LICENSING-REGS-2025 | Republic of Kenya, [County Licensing (Uniform Procedures) Regulations, 2025, Legal Notice 91](https://new.kenyalaw.org/akn/ke/act/ln/2025/91/eng%402025-05-30/source) | Regulations associated with county licensing procedures | Verify current consolidated text and relevant procedural provisions before legal reliance. |
 | SRC-KEN-PUBLIC-HEALTH-CAP242-2022 | Republic of Kenya, [Public Health Act, Cap. 242](https://new.kenyalaw.org/akn/ke/act/1921/38/eng%402022-12-31) | National public-health statutory framework | Use current Kenyan text and relevant county rules. Do not substitute an unrelated “Public Health Act 2009” source with salon-specific provisions. |
-| SRC-AAD-TRACTION-001 | American Academy of Dermatology, [Hairstyles that pull can lead to hair loss](https://www.aad.org/public/diseases/hair-loss/causes/hairstyles) | Professional public guidance on traction risk | General professional guidance, not a diagnosis, Kenya-specific clinical protocol or proof that all locs cause hair loss. |
-| SRC-TRACTION-ALOPECIA-2008 | “Determinants of marginal traction alopecia in African girls and women,” [PubMed record](https://pubmed.ncbi.nlm.nih.gov/18694677/) | Study-specific research on marginal traction alopecia | Study population/design must be reviewed; do not generalise beyond the evidence or infer diagnosis. |
 
 ### Specialist research outputs linked to this intake
 
@@ -1028,10 +1017,10 @@ Review status: SOURCE-PAGE SCREENED / FULL INSTRUMENT AND CLAIM REVIEW PENDING, 
 
 | Source ID | Source | Type / use | Limitations / next action |
 |---|---|---|---|
-| SRC-CSOV-20261230-010 | Eric S. Raymond, *The Cathedral and the Bazaar*, version 3.0 (2002), https://www.catb.org/~esr/writings/cathedral-bazaar/ | First-person software-development essay; cathedral/bazaar development models | Author's software-project analysis, not a general theory of economic ownership or proof that bazaar methods always outperform |
-| SRC-CSOV-20261230-011 | GNU Project / Richard Stallman, “Why Open Source Misses the Point of Free Software,” https://www.gnu.org/philosophy/open-source-misses-the-point.html | Primary statement of the Free Software movement's freedom-centred distinction | Attributed movement argument; compare OSI's own definition and practical licence overlap; do not caricature either movement |
-| SRC-CSOV-20261230-012 | Yochai Benkler, *The Wealth of Networks: How Social Production Transforms Markets and Freedom*, Yale University Press, https://yalebooks.yale.edu/book/9780300127232/the-wealth-of-networks/ | Scholarly framework for social production and networked information economy | Publisher synopsis is not the full argument; consult the book and critical literature |
-| SRC-CSOV-20261230-013 | Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009), https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Primary lecture on commons governance and institutional design principles | Principles are analytical tools, not a universal template; examine scope conditions and critical reassessments |
+| SRC-CSOV-PE-20261230-001 | Eric S. Raymond, *The Cathedral and the Bazaar*, version 3.0 (2002), https://www.catb.org/~esr/writings/cathedral-bazaar/ | First-person software-development essay; cathedral/bazaar development models | Author's software-project analysis, not a general theory of economic ownership or proof that bazaar methods always outperform |
+| SRC-CSOV-PE-20261230-002 | GNU Project / Richard Stallman, “Why Open Source Misses the Point of Free Software,” https://www.gnu.org/philosophy/open-source-misses-the-point.html | Primary statement of the Free Software movement's freedom-centred distinction | Attributed movement argument; compare OSI's own definition and practical licence overlap; do not caricature either movement |
+| SRC-CSOV-PE-20261230-003 | Yochai Benkler, *The Wealth of Networks: How Social Production Transforms Markets and Freedom*, Yale University Press, https://yalebooks.yale.edu/book/9780300127232/the-wealth-of-networks/ | Scholarly framework for social production and networked information economy | Publisher synopsis is not the full argument; consult the book and critical literature |
+| SRC-CSOV-PE-20261230-004 | Elinor Ostrom, Nobel Prize Lecture, “Beyond Markets and States: Polycentric Governance of Complex Economic Systems” (2009), https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf | Primary lecture on commons governance and institutional design principles | Principles are analytical tools, not a universal template; examine scope conditions and critical reassessments |
 
 Review status: SOURCE-PAGE SCREENED / FULL TEXT AND CRITICAL LITERATURE REVIEW PENDING.
 

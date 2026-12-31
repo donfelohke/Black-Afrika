@@ -1,7 +1,7 @@
 # Initial Claim Register — Source-Page Facts
 
 **Status:** INITIAL EXTRACTION / BOUNDED CLAIMS.  
-**Reviewed:** 2026-10-26.  
+**Reviewed:** 2026-10-26; identifier collision corrected 2026-12-30.  
 **Scope:** These records capture a small number of claims visible on official project/standards/statistics landing pages. They do not constitute full-document review or a comprehensive literature review. Re-check the source before using a claim in a public-facing decision.
 
 ## CLM-0001 — Definition of a reproducible build
@@ -126,15 +126,6 @@
 - **Scope/limits:** This does not prove that a WARENA host has been configured, rebuilt, booted or recovered. System generations do not replace backup of mutable user data or external state.
 - **Next check:** Run a controlled VM reconfigure, inspect channel provenance, boot a prior generation and separately test user-data restoration before making a WARENA operational claim.
 
-
-## CLM-0013 — Cooperative digital infrastructure research is not a deployment record
-
-- **Claim:** The current cross-domain cooperative infrastructure dossier explicitly classifies the work as research and states that no network build, radio survey, benchmark, deployment, provider integration or legal review is claimed.
-- **Sources:** [WARENA cooperative networking research](https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md); [FELOH Corpus cross-domain synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-DIGITAL-INFRASTRUCTURE-CROSS-DOMAIN-UPDATE-2026-11-23.md).
-- **Source type:** First-party project research records.
-- **Editorial status:** VERIFIED AS A STATEMENT IN THE REFERENCED PROJECT DOCUMENTS.
-- **Scope/limits:** This verifies what the documents declare, not the absence of unrecorded activity outside the repositories or the technical correctness of every cited external source.
-- **Next check:** Record any later site survey, hardware selection, test protocol, observed result, provider agreement or legal review as a separate dated evidence record.
 
 ## CLM-0014 — Shared brand platform assigns specialist domain authority
 
@@ -1209,3 +1200,13 @@ These claims establish a Kenya/EAC research baseline only. They do not amount to
 - **Source:** SRC-KNO-20261230-011.
 - **Editorial status:** VERIFIED AS A PAGE-LEVEL PUBLICATION-STATUS OBSERVATION.
 - **Limits:** This does not establish that no bilateral instruments exist or that they are not published by the Ministry, Presidency, Uganda or another official repository.
+
+
+## CLM-0022 — Cooperative digital infrastructure research is not a deployment record
+
+- **Claim:** The current cross-domain cooperative infrastructure dossier explicitly classifies the work as research and states that no network build, radio survey, benchmark, deployment, provider integration or legal review is claimed.
+- **Sources:** [WARENA cooperative networking research](https://github.com/donfelohke/WARENA/blob/main/docs/research/cooperative-networking-and-self-hosted-services-2026-11-23.md); [FELOH Corpus cross-domain synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-DIGITAL-INFRASTRUCTURE-CROSS-DOMAIN-UPDATE-2026-11-23.md).
+- **Source type:** First-party project research records.
+- **Editorial status:** VERIFIED AS A STATEMENT IN THE REFERENCED PROJECT DOCUMENTS.
+- **Scope/limits:** This verifies what the documents declare, not the absence of unrecorded activity outside the repositories or the technical correctness of every cited external source.
+- **Next check:** Record any later site survey, hardware selection, test protocol, observed result, provider agreement or legal review as a separate dated evidence record.
