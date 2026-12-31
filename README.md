@@ -34,6 +34,16 @@ The shared communication doctrine belongs here; specialist repositories apply it
 
 **Research discipline:** question → source → method → finding → interpretation → copy decision → validation → review. Preserve provenance, counter-evidence, uncertainty and correction history. Never present a research architecture as completed research.
 
+## Q347 canonical identity baseline
+
+The retained Q347 relationship shorthand is: **WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.** This short-form relationship does not replace the current specialist repository remits or the Grace · Grit · Glory expression triad.
+
+| Expression | Practice | Canonical repository |
+|---|---|---|
+| **GRACE** | **NAKEBUSEN** | [NAKEBUSEN-The-Black-Pearl](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) |
+| **GRIT** | **WARENA** | [WARENA-Digital](https://github.com/donfelohke/WARENA-Digital) |
+| **GLORY** | **GENJE** | [GENJE-Digital-Natives](https://github.com/donfelohke/GENJE-Digital-Natives) |
+
 ## Practice architecture
 
 | Canonical identity | Responsibility | Source of authority |
