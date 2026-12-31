@@ -23,7 +23,7 @@ The **FELOH Corpus** is the shared governance, terminology, evidence, provenance
 
 ## GitHub profile and repository metadata
 
-- [GitHub Profile & Repository Metadata Register](docs/FELOH-GITHUB-PROFILE-AND-REPOSITORY-METADATA-REGISTER-2026-12-31.md) — profile bio, pinned-repository order, repository About descriptions and topics. The register is a publication specification; GitHub settings have not yet been changed.
+- [GitHub Profile & Repository Metadata Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PROFILE-AND-REPOSITORY-METADATA-REGISTER-2026-12-31.md) — profile bio, pinned-repository order, repository About descriptions and topics. The register is a publication specification; GitHub settings have not yet been changed.
 
 ## Communication and research standards
 
