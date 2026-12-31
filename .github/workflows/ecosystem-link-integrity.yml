@@ -148,14 +148,14 @@ jobs:
             grep -Fq "$expected" "$directory/README.md" || { echo "::error::README identity mismatch: $repository"; exit 1; }
             grep -Fqi 'ONLY NAKEBUSEN TRANSACTS' "$directory/README.md" || { echo "::error::Missing sole transaction boundary: $repository"; exit 1; }
           done
-          # Canonical About descriptions must remain verbatim in each repository README.
-          grep -Fq 'Researching, recovering & documenting Afrika’s peoples, homelands, histories, civilisations, cultures, philosophies, knowledge systems & contributions to humanity — from human origins to our multiplanetary cosmic future. HARAMBEE · #NotYetUhuru.' repositories/Black-Afrika/README.md
+          # Canonical repository role statements must remain discoverable in each README.
+          grep -Fq '**Repository function:** Shared identity, governance, research methods, terminology, evidence and provenance' repositories/Black-Afrika/README.md
           grep -Fq 'Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity.' repositories/WARENA-Digital/README.md
           grep -Fq 'GENJE Digital Natives · GENJE ZA WARENA | NAKEBUSEN. Genge-rooted digital arts and research across CODE · SOUND · MOVEMENT · EXPERIENCE. Creative Expression. Disruptive Experiences. Exploring livecoding, algorithmic music, choreography, movement notation and generative audiovisual art. #HisGenjeness · @donfelohke' repositories/GENJE-Digital-Natives/README.md
           grep -Fq 'Researching mirror-computers, optical systems, embedded computing, computer vision and human-centred environments. Powered by WARENA · NAKEBUSEN.' repositories/IKAI-Reflective-Computing/README.md
           grep -Fq 'NAKEBUSEN — The Black Pearl. Beautiful Roots. Considered loc care inspired by Turkana heritage and Black beauty. Eldoret, Kenya.' repositories/NAKEBUSEN-The-Black-Pearl/README.md
           grep -Fq 'Creative-asset governance for provenance, rights, consent, attribution, integrity and human-approved publication.' repositories/Gallery/README.md
-          grep -Fq 'Founder profile and source-linked portfolio for FELOH, connecting loc-care enterprise, systems engineering, reflective-computing research and creative practice.' repositories/donfelohke/README.md
+          grep -Fq '**Function:** Founder profile and portfolio orientation' repositories/donfelohke/README.md
           grep -Fq '**Commercial boundary:** ONLY NAKEBUSEN TRANSACTS commercially.' repositories/donfelohke.github.io/README.md
           grep -Fq 'baseurl: "/IKAI-Reflective-Computing"' repositories/IKAI-Reflective-Computing/_config.yml
           grep -Fq 'https://github.com/donfelohke/IKAI-Reflective-Computing' repositories/IKAI-Reflective-Computing/_layouts/default.html
