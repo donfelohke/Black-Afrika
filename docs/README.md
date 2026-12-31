@@ -102,6 +102,10 @@ Use the shared source register for source identifiers and the bounded claim regi
 
 **Purpose:** a concise entry point to the shared constitution, programme status, evidence rules and specialist work. This page is navigation, not a second canonical source.
 
+## Public GitHub identity and repository metadata
+
+- [FELOH GitHub Profile & Repository Metadata Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PROFILE-AND-REPOSITORY-METADATA-REGISTER-2026-12-31.md) — proposed profile bio, six pinned repositories, repository About descriptions and topic sets. This is a specification, not evidence that GitHub account or repository settings have been changed.
+
 ## Communication operating standards · 31 December 2026
 
 The following companion standards operationalise first-person authorship, research validation, narrative architecture, editorial practice and reusable copy patterns. They extend—not replace—the owner-approved SHOW, DON'T TELL system and specialist repository authority.
