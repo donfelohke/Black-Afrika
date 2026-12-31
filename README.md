@@ -20,6 +20,10 @@ The **FELOH Corpus** is the shared governance, terminology, evidence, provenance
 - [Beauty Programme — Complete Subject Architecture](docs/FELOH-BEAUTY-PROGRAMME-COMPLETE-SUBJECT-ARCHITECTURE-2026-12-30.md) — craft, care, culture and enterprise; NAKEBUSEN remains the sole commercial route.
 - [Canonical glossary](docs/glossary.md) · [Terminology & Translation Register](docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md).
 
+## GitHub profile and repository metadata
+
+- [GitHub Profile & Repository Metadata Register](docs/FELOH-GITHUB-PROFILE-AND-REPOSITORY-METADATA-REGISTER-2026-12-31.md) — profile bio, pinned-repository order, repository About descriptions and topics. The register is a publication specification; GitHub settings have not yet been changed.
+
 ## Communication and research standards
 
 The shared communication doctrine belongs here; specialist repositories apply it to their own work.
